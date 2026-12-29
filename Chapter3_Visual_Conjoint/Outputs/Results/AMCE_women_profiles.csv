@@ -1,0 +1,13 @@
+outcome,statistic,feature,level,estimate,std.error,z,p,lower,upper,label,Outcome
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented
+chosen_fobr,amce,att1,att1_General topic,0.1688781396423078,0.011862086769348978,14.236798543632325,5.415158624113653e-46,0.1456288767928947,0.1921274024917209,General topic,Feeling represented
+chosen_fobr,amce,att1,att1_Women topic,0.2006298419954873,0.011876931382329339,16.89239716362992,5.11806141598243e-64,0.17735148423926828,0.22390819975170634,Women's topic,Feeling represented
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented
+chosen_fobr,amce,att2,att2_Depict men,0.13416711051256236,0.01182718810651151,11.343956763374388,7.946831867575697e-30,0.11098624778541932,0.1573479732397054,Depicts men,Feeling represented
+chosen_fobr,amce,att2,att2_Depict women,0.1395451691463088,0.011809896857280362,11.815951555943048,3.228724164778691e-32,0.11639819664490653,0.16269214164771106,Depicts women,Feeling represented
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness
+chosen_trust,amce,att1,att1_General topic,0.1710743289426969,0.011866321808706021,14.416795001900587,4.0575135100701136e-47,0.1478167655686709,0.19433189231672288,General topic,Trustworthiness
+chosen_trust,amce,att1,att1_Women topic,0.19511618748035395,0.012063494306660615,16.174102007295225,7.680949669905377e-59,0.17147217311159516,0.21876020184911274,Women's topic,Trustworthiness
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness
+chosen_trust,amce,att2,att2_Depict men,0.14101623280576162,0.01181759760886285,11.932732647793287,7.990661141081524e-33,0.11785416710860377,0.16417829850291946,Depicts men,Trustworthiness
+chosen_trust,amce,att2,att2_Depict women,0.1434011046696085,0.011843173039258335,12.108334835120237,9.541143693121197e-34,0.12018891204998641,0.1666132972892306,Depicts women,Trustworthiness

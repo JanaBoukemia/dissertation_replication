@@ -1,0 +1,542 @@
+# ============================================================================
+# SEED DICTIONARY v6 — WOMEN-SPECIFIC PARLIAMENTARY QUESTIONS CLASSIFICATION
+# ============================================================================
+# v6 changes from v5 (29.11.2026): terms without documented evidence of a
+# female majority
+# - REMOVED "bereavement service", "bereaved parent"
+# - REMOVED "adult education", "higher education student",
+#   "students in higher education"
+# - REMOVED "personal safety", "below-living wage"
+# - REMOVED "People at the Heart of Care" (services, not workers, rule R2)
+# - REMOVED "GP retention", "primary medical services", "paramedic"
+# - REMOVED "digitally excluded", "digital poverty", "digital divide",
+#   "access to online and mobile banking", "internet connection"
+# - REMOVED "garment", "fashion industry"
+# - MOVED "gender-based violence" to cat1_vawg
+#
+# v5 changes from v4 (06.11.2026), following the final coding rules
+# (Coding_Rules_PQs_final.docx) and development samples 1 and 2:
+# - REMOVED "NHS Trusts" (matched questions about hospitals in general)
+# - REMOVED "hate crime", "human trafficking", "trafficking victim",
+#   "trafficked", "family reunion", "rare disease" (no documented female
+#   majority, rule R1)
+# - ADDED "sexual abuse" (cat1_vawg), "gender recognition"
+#   (cat1_gender_equality)
+# - ADDED cat3_food_affordability (household food prices); does not count with
+#   neg_food_market (agriculture, food industry, foreign policy)
+# - MOVED school building and RAAC terms to cat4_workplaces and ADDED hospital
+#   buildings; workplace terms do not count with neg_students_learning (effect
+#   on pupils' learning or exams)
+# - ADDED police stations, prisons and courts to neg_male_dominated_sectors
+# - ADDED neg_animals (reproductive terms used for animals)
+# Not changed: references to earlier questions by title stay in the text
+# (removing them lost more correct hits than it fixed).
+#
+# v4 changes from v3 (06.11.2026), after validation on the 2023-24 session.
+# Coding rules: claude/pq_coding_rules_2026-11-06.md (project), D1-D7.
+# - REMOVED "civil servant", "civil service" (D2: civil service below 60% women)
+# - REMOVED "hospice" (D6: service funding, not workers, rule R2)
+# - REMOVED "freelance", "modern slavery" (D7: no documented female majority)
+# - REMOVED "digital exclusion", "Shared Prosperity Fund" (D7)
+# - CHANGED "abduction" to "child abduction" (matched cat theft)
+# - ADDED neg_male_groups (D4: veterans and armed forces in housing questions)
+# - REMOVED "rough sleep" (D8: most rough sleepers are men, rule R4;
+#   "homeless" stays)
+# Changes in the matching code (03_Seeded_Dictionary.R, 05_Appendix.R):
+# - terms match only at the start of a word ("rape" no longer matches
+#   "therapeutic")
+# - the addressee "Minister for Women and Equalities" is ignored (D5)
+# - requests for figures broken down by sex ("(a) men and (b) women") do not
+#   count when "women"/"girls" is the only hit (D3)
+#
+# Earlier history:
+# v3 changes from v2:
+# - REMOVED bare "school" and "schools" (over-matched child-focused questions)
+# - REMOVED "paediatric", "SEND", "special educational needs", "EHCP" 
+#   (over-matched child-focused SEND questions)
+# - REMOVED "hospitality" alone (over-matched spending/business questions)
+# - REMOVED "temporary accommodation" alone (over-matched stats questions)
+# - REMOVED "malnutrition", "bullying" alone (over-matched generic)
+# - ADDED specific child-welfare workforce terms (school pupil referral, 
+#   alternative provision settings, which are still workforce-focused)
+# - ADDED missing female-majority health conditions (asthma, cystic fibrosis, 
+#   hospice, cosmetic aesthetics)
+# - ADDED specific NHS workforce terms (paramedic, pharmacist, 
+#   ITU, intensive therapy)
+# - ADDED policy paper titles coded 1 (Stable Homes Built on Love, 
+#   People at the Heart of Care, Shared Prosperity Fund)
+# - MOVED "veterinary nurse" to negative filter
+# - ADDED "forced install" to catch force-fit PPM context
+# ============================================================================
+
+cat1_reproductive_health:
+  - pregnan
+  - maternit
+  - maternal
+  - miscarriage
+  - stillbirth
+  - baby loss
+  - foetal
+  - fetal
+  - neonatal death
+  - neonatal bereavement
+  - perinatal
+  - postnatal
+  - postpartum
+  - midwi
+  - obstetric
+  - breastfeed
+  - breast feed
+  - breast milk
+  - infant feeding
+  - contracept
+  - IVF
+  - in vitro fertilisation
+  - in vitro fertilization
+  - fertility treatment
+  - assisted reproduction
+  - surrogacy
+  - hysterectom
+  - abortion
+  - termination of pregnancy
+  - safe access zone
+  - Offences Against the Person Act
+  - buffer zone
+  - Healthy Start
+  - birthing
+  - labour ward
+  - labor ward
+  - delivery ward
+  - antenatal
+  - prenatal
+  - sexual and reproductive health
+  - reproductive health service
+
+cat1_womens_health:
+  - cervical cancer
+  - cervical screen
+  - cervical smear
+  - smear test
+  - HPV
+  - breast cancer
+  - mammogra
+  - breast screen
+  - ovarian cancer
+  - uterine cancer
+  - endometrial cancer
+  - gynaecolog
+  - gynecolog
+  - endometriosis
+  - adenomyosis
+  - PCOS
+  - polycystic ovary
+  - menopaus
+  - perimenopaus
+  - HRT
+  - hormone replacement
+  - menstrual
+  - menstruation
+  - period poverty
+  - period product
+  - sanitary product
+  - osteoporosis
+  - group B strep
+  - neonatal herpes
+  - vaginal mesh
+  - pelvic mesh
+  - surgical mesh
+  - female genital schistosomiasis
+  - women's health hub
+  - sexual health clinic
+  - sexual health service
+
+cat1_vawg:
+  - gender-based violence
+  - domestic abuse
+  - domestic violence
+  - domestic homicide
+  - intimate partner
+  - coercive control
+  - controlling behaviour
+  - controlling behavior
+  - sexual violence
+  - sexual assault
+  - sexual offence
+  - sexual exploitation
+  - sexual behaviour
+  - sexual behavior
+  - rape
+  - femicide
+  - misogyn
+  - VAWG
+  - violence against women
+  - stalking
+  - harassment of women
+  - street harassment
+  - sexual harassment
+  - sexual abuse
+  - FGM
+  - female genital mutilation
+  - forced marriage
+  - child marriage
+  - forced sterilis
+  - forced steriliz
+  - honour-based
+  - honor-based
+  - honour based
+  - virginity test
+  - hymenoplasty
+  - upskirt
+  - revenge porn
+  - image-based abuse
+  - non-consensual intimate
+  - cyberflash
+  - spiking
+  - grooming
+  - child sexual exploitation
+  - Sarah Everard
+  - Ockenden
+  - Cumberlege
+  - IICSA
+
+cat1_gender_equality:
+  - gender pay gap
+  - equal pay
+  - women's representation
+  - paternity leave
+  - paternity pay
+  - parental leave
+  - parental pay
+  - shared parental
+  - International Women's Day
+  - suffrag
+  - Equal Pay Act
+  - gender equality
+  - gender discrimination
+  - gender recognition
+
+# ============================================================================
+# CATEGORY 2 — WOMEN AS PRIMARY SUBJECT
+# ============================================================================
+
+cat2_women_as_subject:
+  - women
+  - woman
+  - women's
+  - girls
+  - girl's
+  - mothers
+  - mother's
+  - motherhood
+  - Women's Institute
+  - Girlguiding
+  - Girl Guides
+  - WASPI
+
+# ============================================================================
+# CATEGORY 3 — DOCUMENTED DISPROPORTIONATE IMPACT
+# ============================================================================
+
+cat3_single_parents:
+  - single parent
+  - single mother
+  - lone parent
+  - lone mother
+
+cat3_widows:
+  - widow
+  - widows
+  - widowhood
+  - bereavement benefit
+  - bereaved partner
+
+cat3_cms:
+  - Child Maintenance Service
+  - child maintenance
+  - receiving parent
+  - paying parent
+
+cat3_pension_credit:
+  - Pension Credit
+
+cat3_long_covid:
+  - long covid
+  - long-covid
+  - post-covid syndrome
+  - post-acute covid
+
+cat3_female_majority_conditions:
+  - eating disorder
+  - anorexia
+  - bulimia
+  - ARFID
+  - ME/CFS
+  - chronic fatigue syndrome
+  - myalgic encephalomyelitis
+  - fibromyalgia
+  - lupus
+  - rheumatoid arthritis
+  - multiple sclerosis
+  - Rett syndrome
+  - postural tachycardia
+  - PoTS
+  - coeliac
+  - celiac
+  - dementia
+  - Alzheimer
+  - self-harm
+
+cat3_parenting_childcare:
+  - childcare
+  - child care
+  - nursery place
+  - nursery fees
+  - nursery cost
+  - free childcare
+  - 30 hours free
+  - thirty hours free
+  - working parent
+  - working mother
+  - working families
+  - parent of a child
+  - parents of children
+  - parents' employment
+  - parents of students
+  - parents receive
+  - family justice
+  - family court
+  - joint custody
+  - shared custody
+  - child benefit
+  - child element
+  - child-related benefit
+  - High Income Child Benefit
+  - childcare support
+  - children's services
+  - Children and Family Court
+
+cat3_employment_housing:
+  - fuel poverty
+  - fuel poor
+  - energy poverty
+  - pre-payment meter
+  - prepayment meter
+  - force-fit
+  - force fit
+  - forced install
+  - part-time work
+  - casual work
+  - insecure work
+  - cost of living
+  - cost-of-living
+  - warm home discount
+  - affordable housing
+  - social housing
+  - social rent
+  - evict
+  - homeless
+  - food insecurity
+  - food poverty
+  - food bank
+  - hunger
+  - kinship care
+  - foster care
+  - foster parent
+  - children in care
+  - looked-after children
+  - care leaver
+  - carer's allowance
+  - unpaid carer
+  - primary carer
+  - young carer
+  - full-time carer
+  - debt advice
+  - Stable Homes Built on Love
+
+cat3_food_affordability:
+  - food prices
+  - food price
+  - price of food
+  - cost of food
+  - food inflation
+  - affordable food
+  - food is affordable
+  - food affordability
+
+# ============================================================================
+# CATEGORY 4 — FEMALE-DOMINATED WORKFORCES (≥60% FEMALE)
+# ============================================================================
+
+cat4_education_workforce:
+  - teacher
+  - teachers
+  - teaching staff
+  - teaching assistant
+  - school staff
+  - school workforce
+  - qualified teacher status
+  - QTS
+  - early years workforce
+  - early years staff
+  - early years practitioner
+  - early years educator
+  - early years sector
+  - nursery staff
+  - nursery workforce
+  - childminder
+  - headteacher
+  - head teacher
+  - supply teacher
+  - initial teacher training
+  - alternative provision
+  - Senior Mental Health Lead
+
+cat4_workplaces:
+  - School Rebuilding Programme
+  - school rebuilding
+  - RAAC
+  - reinforced autoclaved
+  - autoclaved aerated
+  - school building
+  - school estate
+  - portacabin
+  - hospital building
+  - hospital estate
+  - NHS estate
+  - NHS maintenance backlog
+
+cat4_health_care_workforce:
+  - nurse
+  - nurses
+  - nursing staff
+  - nursing workforce
+  - midwife
+  - midwives
+  - midwifery
+  - care worker
+  - care staff
+  - social care worker
+  - social care staff
+  - social care workforce
+  - domiciliary care
+  - home care worker
+  - healthcare assistant
+  - health visitor
+  - NHS staff
+  - NHS workforce
+  - NHS Bank staff
+  - NHS pay
+  - "NHS: Agency Workers"
+  - occupational therap
+  - speech and language therap
+  - dietitian
+  - radiographer
+  - dental nurse
+  - dental hygienist
+  - pharmacy technician
+  - pharmacist
+  - social worker
+  - children and family social
+
+cat4_other_workforce:
+  - retail worker
+  - retail staff
+  - shop worker
+  - cleaner
+  - cleaners
+  - cleaning staff
+  - beauty sector
+  - beauty and aesthetic
+  - beauty therap
+  - hairdress
+  - cosmetic practitioner
+  - non-surgical cosmetic
+  - public sector worker
+  - Agenda for Change
+
+# ============================================================================
+# NEGATIVE FILTERS
+# ============================================================================
+
+neg_male_dominated_sectors:
+  - armed forces
+  - military personnel
+  - service personnel
+  - service family
+  - service families
+  - service family accommodation
+  - police officer
+  - firefight
+  - construction worker
+  - prison officer
+  - prison estate
+  - prison staff
+  - prison service
+  - police station
+  - prisons
+  - court estate
+  - courts
+  - Ministry of Justice buildings
+
+neg_generic_equalities:
+  - equality and diversity training
+  - equality impact assessment
+  - protected characteristic
+  - ethnicity pay gap
+  - Public Sector Equality Duty
+  - PSED
+
+neg_veterinary:
+  - veterinary nurse
+  - veterinary surgeon
+  - RCVS
+
+neg_male_groups:
+  - veteran
+  - armed forces
+  - service personnel
+  - service leaver
+  - military personnel
+
+neg_students_learning:
+  - learning
+  - exams
+  - GCSE
+  - A-level
+  - Ofqual
+  - qualifications
+
+neg_food_market:
+  - farmer
+  - farming
+  - agricultur
+  - food producer
+  - food production
+  - food manufactur
+  - food supply chain
+  - Foreign, Commonwealth
+  - Minister of State, Foreign
+
+# Terms match at the start of a word and as stems, so short words that
+# start other words (e.g., "cat" in "category", "exam" in "example") are
+# avoided in the filters.
+neg_animals:
+  - dog
+  - dogs
+  - puppy
+  - puppies
+  - cats
+  - kitten
+  - livestock
+  - cattle
+  - sheep
+  - pigs
+  - horse
+  - horses
+  - animal
+  - animals
+  - breeding
+
+# ============================================================================
+# END OF DICTIONARY v6
+# ============================================================================

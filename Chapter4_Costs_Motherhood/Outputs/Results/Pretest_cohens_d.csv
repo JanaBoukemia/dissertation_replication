@@ -1,0 +1,27 @@
+"stimulus","image","compared_with","rating","n","d","ci_low","ci_high"
+"Feminine image","fprof_teeth_pi","mprof_ser_su","Femininity",202,0.790540439524917,0.631725282824241,0.947836213380959
+"Feminine image","fprof_teeth_pi","mprof_ser_su","Professionalism",202,-0.814610755733128,-0.973056214339736,-0.654620935144641
+"Feminine image","fprof_teeth_pi","mprof_ser_su","Likeability",202,0.441544592907642,0.296550610381815,0.58553382691026
+"Maternal appeal (home)","b_teeth_pi","mprof_ser_su","Femininity",202,0.817508892432577,0.657375918405726,0.976094577969794
+"Maternal appeal (home)","b_teeth_pi","mprof_ser_su","Professionalism",202,-1.2428658900552,-1.42569777123571,-1.05822657003791
+"Maternal appeal (home)","b_teeth_pi","mprof_ser_su","Likeability",202,0.573168071137532,0.423714299369121,0.72138857876556
+"Maternal appeal (work)","bprof_teeth_pi","mprof_ser_su","Femininity",201,0.837477175297112,0.675945265902736,0.99743438981756
+"Maternal appeal (work)","bprof_teeth_pi","mprof_ser_su","Professionalism",201,-1.13684674325798,-1.31346086676023,-0.958454277480901
+"Maternal appeal (work)","bprof_teeth_pi","mprof_ser_su","Likeability",201,0.319137559241815,0.177022964352164,0.460491688221448
+NA,"fprof_teeth_pi","b_ser_pi","Professionalism",202,0.776929601707808,0.618767181972834,0.933587283232179
+NA,"fprof_teeth_pi","b_smile_pi","Professionalism",202,0.813245233182451,0.653322745671513,0.971624759944601
+NA,"fprof_teeth_pi","b_teeth_pi","Professionalism",202,0.840093125962132,0.678832090934389,0.999784790196955
+NA,"fprof_teeth_pi","b_ser_bl","Professionalism",202,0.719609122327414,0.564102162598847,0.873677754192839
+NA,"fprof_teeth_pi","b_smile_bl","Professionalism",202,0.606585310783628,0.45584719892116,0.756038804948982
+NA,"fprof_teeth_pi","b_teeth_bl","Professionalism",202,0.620880612304139,0.469575114846615,0.770880375242812
+NA,"fprof_teeth_pi","fpriv_smile_pi","Professionalism",202,0.50928057948009,0.362113643867984,0.655320006949607
+NA,"fprof_teeth_pi","fpriv_teeth_pi","Professionalism",202,0.455446226916939,0.310027998972392,0.59983361003575
+NA,"fprof_teeth_pi","fpriv_smile_bl","Professionalism",202,0.466459835457257,0.320697435149517,0.611171081802142
+NA,"fprof_teeth_pi","b_smile_sh","Professionalism",202,0.566589892011836,0.417381900005575,0.714575044328596
+NA,"fprof_teeth_pi","fprof_ser_pi","Professionalism",202,0.216490583548864,0.0767123795695937,0.355742342604226
+NA,"fprof_teeth_pi","fprof_teeth_bl","Professionalism",202,-0.593632721744814,-0.742600950426639,-0.443399457516412
+NA,"fprof_teeth_pi","bprof_ser_pi","Professionalism",202,0.653599604348887,0.50095577822152,0.80489114241163
+NA,"fprof_teeth_pi","bprof_smile_bl","Professionalism",202,0.60371160874934,0.453086266048875,0.753056626959726
+NA,"fprof_teeth_pi","bprof_ser_su","Professionalism",202,0.712086189979097,0.556916285018263,0.865827084705604
+NA,"fprof_teeth_pi","mprof_ser_su","Professionalism",202,-0.814610755733128,-0.973056214339736,-0.654620935144641
+NA,"fprof_teeth_pi","bprof_teeth_pi","Professionalism",201,0.667070692767505,0.513477348760671,0.819286384092297

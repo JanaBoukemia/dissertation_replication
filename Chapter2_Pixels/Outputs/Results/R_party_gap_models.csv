@@ -1,0 +1,7 @@
+"term";"estimate";"std.error";"statistic";"p.value";"model";"n"
+"(Intercept)";0,432691748807814;0,0109101012040575;39,659737404351;2,18439589068568e-129;"Visual share ~ gender + party commitment";342
+"gender_polM";-0,0642572345266338;0,0127287536104487;-5,04819532950081;7,2940229959859e-07;"Visual share ~ gender + party commitment";342
+"party_commitmentLow";-0,0346533603026603;0,0127178696806171;-2,72477711856683;0,00676821590233426;"Visual share ~ gender + party commitment";342
+"(Intercept)";0,140615017457638;0,00772209684033916;18,2094346088856;2,36588454241718e-58;"Women-specific PQ share ~ gender + party commitment";554
+"gender_polM";-0,0531002749571026;0,00922200106125711;-5,75799922428811;1,41524050027631e-08;"Women-specific PQ share ~ gender + party commitment";554
+"party_commitmentLow";-0,0219393226957792;0,0088573364971361;-2,47696615149181;0,0135493963008962;"Women-specific PQ share ~ gender + party commitment";554

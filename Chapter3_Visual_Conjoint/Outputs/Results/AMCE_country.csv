@@ -1,0 +1,85 @@
+outcome,statistic,feature,level,estimate,std.error,z,p,lower,upper,label,Outcome,Group,MP
+chosen_fobr,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Feeling represented,Switzerland,NA
+chosen_fobr,amce,gender,gender_female,0.08104436350551662,0.012594977959029443,6.434657033076843,1.237524384722742e-10,0.056358660319743126,0.10573006669129012,Women MPs,Feeling represented,Switzerland,NA
+chosen_trust,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Trustworthiness,Switzerland,NA
+chosen_trust,amce,gender,gender_female,0.08821155211484723,0.012422221912606758,7.101109023444933,1.2375969545729983e-12,0.06386444455817372,0.11255865967152073,Women MPs,Trustworthiness,Switzerland,NA
+chosen_fobr,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Feeling represented,Germany,NA
+chosen_fobr,amce,gender,gender_female,0.11230845504806013,0.012269026833272557,9.153819335001302,5.495543852387359e-20,0.0882616043294904,0.13635530576662985,Women MPs,Feeling represented,Germany,NA
+chosen_trust,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Trustworthiness,Germany,NA
+chosen_trust,amce,gender,gender_female,0.11123373299017675,0.012309617182509421,9.036327559254024,1.6202365457119695e-19,0.08710732664898288,0.13536013933137062,Women MPs,Trustworthiness,Germany,NA
+chosen_fobr,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Feeling represented,United Kingdom,NA
+chosen_fobr,amce,gender,gender_female,0.13693989071039386,0.012088931424883605,11.327708454737335,9.567513218403178e-30,0.11324602050604753,0.1606337609147402,Women MPs,Feeling represented,United Kingdom,NA
+chosen_trust,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Trustworthiness,United Kingdom,NA
+chosen_trust,amce,gender,gender_female,0.1291147540983718,0.012136514168359536,10.638536923145532,1.972014724151184e-26,0.10532762343052704,0.15290188476621658,Women MPs,Trustworthiness,United Kingdom,NA
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Switzerland,Women MPs
+chosen_fobr,amce,att1,att1_General topic,0.1645111916760847,0.02065206628398903,7.965846584737413,1.6409642426552496e-15,0.12403388555313224,0.20498849779903713,General topic,Feeling represented,Switzerland,Women MPs
+chosen_fobr,amce,att1,att1_Women topic,0.19060801652166698,0.02049310332592617,9.301081124230002,1.3902476607529908e-20,0.1504422720713937,0.23077376097194024,Women's topic,Feeling represented,Switzerland,Women MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Switzerland,Women MPs
+chosen_fobr,amce,att2,att2_Depict men,0.10145291186096068,0.02092751466400215,4.847824191731278,1.2482294373630116e-6,0.06043573683358263,0.14247008688833873,Depicts men,Feeling represented,Switzerland,Women MPs
+chosen_fobr,amce,att2,att2_Depict women,0.10791208258440226,0.020526442892237755,5.257222751693139,1.4624713250357898e-7,0.06768099378489809,0.14814317138390642,Depicts women,Feeling represented,Switzerland,Women MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Switzerland,Women MPs
+chosen_trust,amce,att1,att1_General topic,0.16537530441613638,0.02090247681022539,7.911756387416997,2.537826389752097e-15,0.12440720268041094,0.2063434061518618,General topic,Trustworthiness,Switzerland,Women MPs
+chosen_trust,amce,att1,att1_Women topic,0.17079121211139195,0.021042810309397367,8.116368945031997,4.803389137491147e-16,0.12954806177146497,0.21203436245131893,Women's topic,Trustworthiness,Switzerland,Women MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Switzerland,Women MPs
+chosen_trust,amce,att2,att2_Depict men,0.12290818333729925,0.020845096128245564,5.896263686246856,3.7182462385876642e-9,0.08205254567166262,0.16376382100293588,Depicts men,Trustworthiness,Switzerland,Women MPs
+chosen_trust,amce,att2,att2_Depict women,0.1268187805167309,0.020757582415044985,6.1095159340334995,9.99337787983371e-10,0.08613466657712078,0.16750289445634103,Depicts women,Trustworthiness,Switzerland,Women MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Germany,Women MPs
+chosen_fobr,amce,att1,att1_General topic,0.17318283083267927,0.020505227174359916,8.445789425304685,3.019976340754837e-17,0.13299332407612183,0.2133723375892367,General topic,Feeling represented,Germany,Women MPs
+chosen_fobr,amce,att1,att1_Women topic,0.19689546979909184,0.02019806864758649,9.748232528292712,1.877077866646614e-22,0.1573079826925547,0.23648295690562898,Women's topic,Feeling represented,Germany,Women MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Germany,Women MPs
+chosen_fobr,amce,att2,att2_Depict men,0.1299987245288916,0.020130210744582076,6.457891880932244,1.0617154779040561e-10,0.09054423646830953,0.16945321258947368,Depicts men,Feeling represented,Germany,Women MPs
+chosen_fobr,amce,att2,att2_Depict women,0.13866101607460454,0.020689001407199203,6.702160889522407,2.0535974295905224e-11,0.09811131844039561,0.17921071370881347,Depicts women,Feeling represented,Germany,Women MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Germany,Women MPs
+chosen_trust,amce,att1,att1_General topic,0.15986011050109208,0.02043980551473108,7.821019157245896,5.239736914469856e-15,0.119798827841216,0.19992139316096819,General topic,Trustworthiness,Germany,Women MPs
+chosen_trust,amce,att1,att1_Women topic,0.1970304228635987,0.02051232273709829,9.605466206284495,7.58140525791623e-22,0.156827009059624,0.23723383666757342,Women's topic,Trustworthiness,Germany,Women MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Germany,Women MPs
+chosen_trust,amce,att2,att2_Depict men,0.13691388537210653,0.019930246930803287,6.869653238490418,6.435815125757293e-12,0.09785131918474213,0.17597645155947092,Depicts men,Trustworthiness,Germany,Women MPs
+chosen_trust,amce,att2,att2_Depict women,0.14181354888483133,0.02060505931335907,6.882462541269563,5.882663709165186e-12,0.10142837473133595,0.1821987230383267,Depicts women,Trustworthiness,Germany,Women MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,United Kingdom,Women MPs
+chosen_fobr,amce,att1,att1_General topic,0.16829181756940703,0.020489630136234314,8.213511734982276,2.148117230732774e-16,0.12813288044584126,0.2084507546929728,General topic,Feeling represented,United Kingdom,Women MPs
+chosen_fobr,amce,att1,att1_Women topic,0.21441260184160268,0.021009586480708616,10.205465111770774,1.874210075100908e-24,0.17323456900933418,0.25559063467387116,Women's topic,Feeling represented,United Kingdom,Women MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,United Kingdom,Women MPs
+chosen_fobr,amce,att2,att2_Depict men,0.17340541469211912,0.02035734541539077,8.518075964905492,1.6222578767483132e-17,0.13350575085711164,0.2133050785271266,Depicts men,Feeling represented,United Kingdom,Women MPs
+chosen_fobr,amce,att2,att2_Depict women,0.17245994780370616,0.020023629666949743,8.61282148502587,7.128404918044141e-18,0.13321435481671692,0.2117055407906954,Depicts women,Feeling represented,United Kingdom,Women MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,United Kingdom,Women MPs
+chosen_trust,amce,att1,att1_General topic,0.18914917454003163,0.020318740918448874,9.309099185781204,1.2892108363968354e-20,0.14932517412867155,0.22897317495139172,General topic,Trustworthiness,United Kingdom,Women MPs
+chosen_trust,amce,att1,att1_Women topic,0.21810030000811403,0.02111142564021427,10.330912924831752,5.107217371594241e-25,0.17672266609099863,0.25947793392522944,Women's topic,Trustworthiness,United Kingdom,Women MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,United Kingdom,Women MPs
+chosen_trust,amce,att2,att2_Depict men,0.16462439794842137,0.020653988906615548,7.97058615131199,1.5792352831380919e-15,0.12414332355436511,0.20510547234247764,Depicts men,Trustworthiness,United Kingdom,Women MPs
+chosen_trust,amce,att2,att2_Depict women,0.16100588724749912,0.02011358901164621,8.004831318481907,1.196305426195211e-15,0.12158397718483197,0.20042779731016627,Depicts women,Trustworthiness,United Kingdom,Women MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Switzerland,Men MPs
+chosen_fobr,amce,att1,att1_General topic,0.15915970231023643,0.020787544587058546,7.656493610569215,1.9107825752084308e-14,0.11841686359258113,0.19990254102789173,General topic,Feeling represented,Switzerland,Men MPs
+chosen_fobr,amce,att1,att1_Women topic,0.2146755900707027,0.020207077224710077,10.623782335437815,2.310071379311579e-26,0.17507044647745135,0.25428073366395404,Women's topic,Feeling represented,Switzerland,Men MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Switzerland,Men MPs
+chosen_fobr,amce,att2,att2_Depict men,0.061627524404961505,0.020715216186294454,2.974988233322679,0.0029299978645867027,0.021026446747863213,0.1022286020620598,Depicts men,Feeling represented,Switzerland,Men MPs
+chosen_fobr,amce,att2,att2_Depict women,0.11605259492692627,0.020205799891869648,5.7435288653741035,9.272354867705098e-9,0.07644995486003844,0.1556552349938141,Depicts women,Feeling represented,Switzerland,Men MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Switzerland,Men MPs
+chosen_trust,amce,att1,att1_General topic,0.17313540781438266,0.02050407729524257,8.443950211529595,3.0678990839812004e-17,0.1329481547794818,0.21332266084928353,General topic,Trustworthiness,Switzerland,Men MPs
+chosen_trust,amce,att1,att1_Women topic,0.2168387166921153,0.020093870286656098,10.791286775455756,3.784530144404278e-27,0.1774554546202498,0.2562219787639808,Women's topic,Trustworthiness,Switzerland,Men MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Switzerland,Men MPs
+chosen_trust,amce,att2,att2_Depict men,0.05301504902937078,0.0206359483779891,2.5690628828049484,0.01019739512782961,0.012569333421684405,0.09346076463705716,Depicts men,Trustworthiness,Switzerland,Men MPs
+chosen_trust,amce,att2,att2_Depict women,0.11841006056397928,0.020092059281415147,5.893376030077056,3.7838400129910465e-9,0.07903034799716188,0.15778977313079667,Depicts women,Trustworthiness,Switzerland,Men MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Germany,Men MPs
+chosen_fobr,amce,att1,att1_General topic,0.2063279835828325,0.019882218992410956,10.377512875277548,3.138448620471612e-25,0.1673595504249688,0.2452964167406962,General topic,Feeling represented,Germany,Men MPs
+chosen_fobr,amce,att1,att1_Women topic,0.18634155415190876,0.02017744356264951,9.23514188372435,2.5794392757614645e-20,0.14679449146902618,0.22588861683479133,Women's topic,Feeling represented,Germany,Men MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Germany,Men MPs
+chosen_fobr,amce,att2,att2_Depict men,0.11476804360906638,0.02013175274421333,5.700847068174693,1.192135510451904e-8,0.07531053328474287,0.15422555393338988,Depicts men,Feeling represented,Germany,Men MPs
+chosen_fobr,amce,att2,att2_Depict women,0.1608629949437103,0.019439011678973103,8.27526612979576,1.281690285079293e-16,0.12276323215786955,0.19896275772955108,Depicts women,Feeling represented,Germany,Men MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Germany,Men MPs
+chosen_trust,amce,att1,att1_General topic,0.19887979137093895,0.019716972509141763,10.086730672202766,6.3240768727210084e-24,0.16023523536885476,0.23752434737302314,General topic,Trustworthiness,Germany,Men MPs
+chosen_trust,amce,att1,att1_Women topic,0.1834293176085539,0.020120309731829215,9.116624945309807,7.750023775894207e-20,0.1439942351763779,0.2228644000407299,Women's topic,Trustworthiness,Germany,Men MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Germany,Men MPs
+chosen_trust,amce,att2,att2_Depict men,0.1353321899894258,0.020160705253414946,6.712671421378099,1.910931007851186e-11,0.09581793378980506,0.17484644618904654,Depicts men,Trustworthiness,Germany,Men MPs
+chosen_trust,amce,att2,att2_Depict women,0.17598562086195169,0.019554143522559783,8.99991455309283,2.2589342372846673e-19,0.13766020380920735,0.21431103791469602,Depicts women,Trustworthiness,Germany,Men MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,United Kingdom,Men MPs
+chosen_fobr,amce,att1,att1_General topic,0.19928536896570395,0.019741061971444943,10.094966990831917,5.815063517685579e-24,0.1605935984850986,0.2379771394463093,General topic,Feeling represented,United Kingdom,Men MPs
+chosen_fobr,amce,att1,att1_Women topic,0.20757059651949636,0.01991036144560723,10.425255065637803,1.9014845809565073e-25,0.16854700516693136,0.24659418787206136,Women's topic,Feeling represented,United Kingdom,Men MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,United Kingdom,Men MPs
+chosen_fobr,amce,att2,att2_Depict men,0.10156686560351985,0.02021088427571389,5.025354864139525,5.025024753276224e-7,0.06195426032741374,0.14117947087962596,Depicts men,Feeling represented,United Kingdom,Men MPs
+chosen_fobr,amce,att2,att2_Depict women,0.1402353658180889,0.019971202997771217,7.021878743796212,2.1890448098352216e-12,0.10109252721451897,0.17937820442165883,Depicts women,Feeling represented,United Kingdom,Men MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,United Kingdom,Men MPs
+chosen_trust,amce,att1,att1_General topic,0.19844441212350286,0.01981454914237503,10.015085919826118,1.3084816579702516e-23,0.1596086094345488,0.23728021481245692,General topic,Trustworthiness,United Kingdom,Men MPs
+chosen_trust,amce,att1,att1_Women topic,0.19773938053141463,0.019845785820630263,9.963796965190408,2.1951528154675527e-23,0.15884235507808364,0.2366364059847456,Women's topic,Trustworthiness,United Kingdom,Men MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,United Kingdom,Men MPs
+chosen_trust,amce,att2,att2_Depict men,0.09829024015022365,0.02026048528709628,4.851327041649087,1.2263812974917738e-6,0.0585804186782113,0.138000061622236,Depicts men,Trustworthiness,United Kingdom,Men MPs
+chosen_trust,amce,att2,att2_Depict women,0.14007685311433207,0.019856643795372005,7.054407308599646,1.7333795102095683e-12,0.10115854642156222,0.17899515980710193,Depicts women,Trustworthiness,United Kingdom,Men MPs

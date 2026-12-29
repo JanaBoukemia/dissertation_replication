@@ -1,0 +1,309 @@
+parl_id,firstName_pol,lastName_pol,gender_pol,party,party_commitment,prop_female_visual,total_pqs,sub_broad,n_strict,sub_strict,group,group_strict
+76,Damian,Green,M,Con,Low commitment,0.267361111111111,81,0.0617283950617284,1,0.012345679012345678,Group 3: Non-Actors,Group 3: Non-Actors
+114,Tim,Loughton,M,Con,Low commitment,0.305882352941176,161,0.0559006211180124,8,0.049689440993788817,Group 3: Non-Actors,Group 1: Working for Women
+117,Peter,Bottomley,M,Con,Low commitment,0.407407407407407,85,0.0941176470588235,6,0.07058823529411765,Group 2: Critical Actors,Group 2: Critical Actors
+152,Iain,Duncan-Smith,M,Con,Low commitment,0.343949044585987,87,0.0114942528735632,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+155,Geraint,Davies,M,Lab,High commitment,0.263888888888889,326,0.0766871165644172,7,0.02147239263803681,Group 3: Non-Actors,Group 3: Non-Actors
+172,Diane,Abbott,F,Lab,High commitment,0.416666666666667,19,0.0526315789473684,0,0,Group 4: Showing Women,Group 4: Showing Women
+185,Jeremy,Corbyn,M,Ind,NA,0.370466321243523,29,0.241379310344828,7,0.2413793103448276,Group 1: Working for Women,Group 1: Working for Women
+188,Ed,Davey,M,LD,High commitment,0.375,31,0.193548387096774,3,0.0967741935483871,Group 1: Working for Women,Group 1: Working for Women
+193,Siobhain,McDonagh,F,Lab,High commitment,0,223,0.0896860986547085,14,0.06278026905829596,Group 1: Working for Women,Group 1: Working for Women
+223,Liam,Fox,M,Con,Low commitment,0.232183908045977,33,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+249,Geoffrey,Clifton-Brown,M,Con,Low commitment,0.333333333333333,27,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+280,Michael,Fabricant,M,Con,Low commitment,0.365591397849462,70,0.0428571428571429,2,0.02857142857142857,Group 3: Non-Actors,Group 3: Non-Actors
+298,Steve,McCabe,M,Lab,High commitment,0.483870967741935,592,0.155405405405405,34,0.057432432432432436,Group 2: Critical Actors,Group 2: Critical Actors
+345,Edward,Leigh,M,Con,Low commitment,0.335260115606936,32,0.25,6,0.1875,Group 1: Working for Women,Group 1: Working for Women
+373,David,Davis,M,Con,Low commitment,0.541666666666667,163,0.0184049079754601,2,0.012269938650306749,Group 4: Showing Women,Group 4: Showing Women
+400,John,Healey,M,Lab,High commitment,0.44578313253012,3545,0.0160789844851904,29,0.008180535966149507,Group 4: Showing Women,Group 4: Showing Women
+410,Jon,Trickett,M,Lab,High commitment,0.4,287,0.0174216027874564,4,0.013937282229965157,Group 4: Showing Women,Group 4: Showing Women
+1171,Liam,Byrne,M,Lab,High commitment,0.305343511450382,144,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+1211,Andrew,Mitchell,M,Con,Low commitment,0.333333333333333,24,0.125,0,0,Group 1: Working for Women,Group 3: Non-Actors
+1440,Pete,Wishart,M,SNP,High commitment,0.244186046511628,15,0.133333333333333,0,0,Group 1: Working for Women,Group 3: Non-Actors
+1446,Chris,Bryant,M,Lab,High commitment,0.333333333333333,130,0.0538461538461538,2,0.015384615384615385,Group 3: Non-Actors,Group 3: Non-Actors
+1482,Graham,Stuart,M,Con,Low commitment,0.236363636363636,5,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+1487,Tobias,Ellwood,M,Con,Low commitment,0.345794392523364,339,0.056047197640118,13,0.038348082595870206,Group 3: Non-Actors,Group 1: Working for Women
+1489,Dawn,Butler,F,Lab,High commitment,0.529411764705882,80,0.15,7,0.0875,Group 2: Critical Actors,Group 2: Critical Actors
+1500,Theresa,Villiers,F,Con,Low commitment,0.274410774410774,186,0.112903225806452,11,0.05913978494623656,Group 1: Working for Women,Group 1: Working for Women
+1506,Andrew,Gwynne,M,Lab,High commitment,0.421052631578947,439,0.116173120728929,10,0.022779043280182234,Group 2: Critical Actors,Group 4: Showing Women
+1512,David,Mundell,M,Con,Low commitment,0.28361858190709,57,0.087719298245614,3,0.05263157894736842,Group 1: Working for Women,Group 1: Working for Women
+1514,Stewart,Hosie,M,SNP,High commitment,0.359550561797753,40,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+1533,Diana,Johnson,F,Lab,High commitment,0.406749555950266,497,0.219315895372233,61,0.1227364185110664,Group 2: Critical Actors,Group 2: Critical Actors
+1536,Emily,Thornberry,F,Lab,High commitment,0.478365384615385,1506,0.0245683930942895,23,0.015272244355909695,Group 4: Showing Women,Group 4: Showing Women
+1541,Nia,Griffith,F,Lab,High commitment,0.467289719626168,89,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+1546,Angus-Brendan,MacNeil,M,SNP,High commitment,0.222222222222222,64,0.015625,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+1548,Jessica,Morden,F,Lab,High commitment,0.46084142394822,316,0.0664556962025316,1,0.0031645569620253164,Group 4: Showing Women,Group 4: Showing Women
+1559,James,Duddridge,M,Con,Low commitment,0.5,14,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+1560,Jeremy,Wright,M,Con,Low commitment,0.412162162162162,1,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+1565,Philip,Davies,M,Con,Low commitment,0.25,212,0.0424528301886792,6,0.02830188679245283,Group 3: Non-Actors,Group 3: Non-Actors
+1584,John,Penrose,M,Con,Low commitment,0.401639344262295,128,0.0390625,2,0.015625,Group 4: Showing Women,Group 4: Showing Women
+1587,Pat,McFadden,M,Lab,High commitment,0.375661375661376,123,0.016260162601626,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+1588,Barbara,Keeley,F,Lab,High commitment,0.636363636363636,218,0.0917431192660551,15,0.06880733944954129,Group 2: Critical Actors,Group 2: Critical Actors
+1591,Tim,Farron,M,LD,High commitment,0.553846153846154,323,0.0495356037151703,6,0.018575851393188854,Group 4: Showing Women,Group 4: Showing Women
+1604,Virendra,Sharma,M,Lab,High commitment,0.355648535564854,410,0.107317073170732,16,0.03902439024390244,Group 1: Working for Women,Group 1: Working for Women
+3922,Conor,Burns,M,Ind,NA,0.195652173913043,16,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+3924,Yasmin,Qureshi,F,Lab,High commitment,0.265822784810127,172,0.133720930232558,13,0.0755813953488372,Group 1: Working for Women,Group 1: Working for Women
+3928,Nick,Smith,M,Lab,High commitment,0.397058823529412,108,0.00925925925925926,1,0.009259259259259259,Group 4: Showing Women,Group 4: Showing Women
+3930,Caroline,Lucas,F,Green,High commitment,0.458333333333333,1053,0.104463437796771,48,0.045584045584045586,Group 2: Critical Actors,Group 2: Critical Actors
+3934,George,Eustice,M,Con,Low commitment,0.25,35,0.0571428571428571,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+3943,Jonathan,Edwards,M,Ind,NA,0.296052631578947,126,0.0317460317460317,2,0.015873015873015872,Group 3: Non-Actors,Group 3: Non-Actors
+3945,Sajid,Javid,M,Con,Low commitment,0.5,2,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+3950,Tracey,Crouch,F,Con,Low commitment,0.370967741935484,100,0.13,6,0.06,Group 1: Working for Women,Group 1: Working for Women
+3952,Toby,Perkins,M,Lab,High commitment,0.439252336448598,259,0.0733590733590734,11,0.04247104247104247,Group 4: Showing Women,Group 2: Critical Actors
+3953,Jason,McCartney,M,Con,Low commitment,0.292792792792793,9,0.111111111111111,1,0.1111111111111111,Group 1: Working for Women,Group 1: Working for Women
+3966,Ian,Murray,M,Lab,High commitment,0.326530612244898,73,0.0273972602739726,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+3985,Robert,Halfon,M,Con,Low commitment,0.212765957446809,21,0.238095238095238,4,0.19047619047619047,Group 1: Working for Women,Group 1: Working for Women
+3987,Rehman,Chishti,M,Con,Low commitment,0.294241277847835,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4005,Bob,Blackman,M,Con,Low commitment,0.277551020408163,100,0.16,8,0.08,Group 1: Working for Women,Group 1: Working for Women
+4007,Dominic,Raab,M,Con,Low commitment,0.214689265536723,6,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4008,Caroline,Dinenage,F,Con,Low commitment,0.50185873605948,59,0.135593220338983,3,0.05084745762711865,Group 2: Critical Actors,Group 2: Critical Actors
+4009,Brandon,Lewis,M,Con,Low commitment,0.30054644808743203,42,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4015,Iain,Stewart,M,Con,Low commitment,0,16,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4020,George,Freeman,M,Con,Low commitment,0.265700483091787,1,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4025,Pauline,Latham,F,Con,Low commitment,0.5,73,0.219178082191781,2,0.0273972602739726,Group 2: Critical Actors,Group 4: Showing Women
+4031,Rachel,Reeves,F,Lab,High commitment,0.423076923076923,32,0.15625,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4046,Bridget,Phillipson,F,Lab,High commitment,0.418803418803419,982,0.519348268839104,305,0.3105906313645621,Group 2: Critical Actors,Group 2: Critical Actors
+4048,Caroline,Nokes,F,Con,Low commitment,0.64,149,0.194630872483221,23,0.15436241610738255,Group 2: Critical Actors,Group 2: Critical Actors
+4053,Heather,Wheeler,F,Con,Low commitment,0.5,6,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4060,Jake,Berry,M,Con,Low commitment,0.355140186915888,3,0.333333333333333,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4061,Bill,Esterson,M,Lab,High commitment,0.1,709,0.0550070521861777,6,0.00846262341325811,Group 3: Non-Actors,Group 3: Non-Actors
+4064,Steve,Baker,M,Con,Low commitment,0.267254038179148,31,0.0967741935483871,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4065,Jackie,Doyle-Price,F,Con,Low commitment,0.363636363636364,9,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4066,Priti,Patel,F,Con,Low commitment,0.425141242937853,187,0.0267379679144385,2,0.0106951871657754,Group 4: Showing Women,Group 4: Showing Women
+4067,Steve,Brine,M,Con,Low commitment,0.260869565217391,19,0.263157894736842,2,0.10526315789473684,Group 1: Working for Women,Group 1: Working for Women
+4070,Matt,Hancock,M,Ind,NA,0.357142857142857,180,0.0611111111111111,5,0.027777777777777776,Group 3: Non-Actors,Group 3: Non-Actors
+4076,Valerie,Vaz,F,Lab,High commitment,0.230769230769231,85,0.117647058823529,9,0.10588235294117647,Group 1: Working for Women,Group 1: Working for Women
+4082,Lisa,Nandy,F,Lab,High commitment,0.552631578947368,247,0.182186234817814,32,0.12955465587044535,Group 2: Critical Actors,Group 2: Critical Actors
+4083,Alison,McGovern,F,Lab,High commitment,0.412746585735964,466,0.0901287553648069,26,0.055793991416309016,Group 2: Critical Actors,Group 2: Critical Actors
+4084,Esther,McVey,F,Con,Low commitment,0.373033707865169,93,0.0645161290322581,4,0.043010752688172046,Group 3: Non-Actors,Group 1: Working for Women
+4086,Alun,Cairns,M,Con,Low commitment,0.433333333333333,72,0.0277777777777778,0,0,Group 4: Showing Women,Group 4: Showing Women
+4088,Stella,Creasy,F,Lab,High commitment,0.493150684931507,360,0.158333333333333,50,0.1388888888888889,Group 2: Critical Actors,Group 2: Critical Actors
+4090,Jonathan,Lord,M,Con,Low commitment,0.571428571428571,80,0.0875,3,0.0375,Group 2: Critical Actors,Group 2: Critical Actors
+4097,Elizabeth,Truss,F,Con,Low commitment,0.339449541284404,16,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4098,Therese,Coffey,F,Con,Low commitment,0.333333333333333,120,0.175,12,0.1,Group 1: Working for Women,Group 1: Working for Women
+4099,Jacob,Rees-Mogg,M,Con,Low commitment,0.458333333333333,16,0.125,2,0.125,Group 2: Critical Actors,Group 2: Critical Actors
+4106,Robert,Buckland,M,Con,Low commitment,0.334177215189873,124,0.0806451612903226,3,0.024193548387096774,Group 1: Working for Women,Group 3: Non-Actors
+4107,Harriett,Baldwin,F,Con,Low commitment,0.328,68,0.0735294117647059,1,0.014705882352941176,Group 3: Non-Actors,Group 3: Non-Actors
+4108,Gavin,Williamson,M,Con,Low commitment,0.445454545454545,119,0.0504201680672269,1,0.008403361344537815,Group 4: Showing Women,Group 4: Showing Women
+4117,Andrea,Leadsom,F,Con,Low commitment,0.416666666666667,44,0.0227272727272727,0,0,Group 4: Showing Women,Group 4: Showing Women
+4119,Jonathan,Reynolds,M,Lab,High commitment,0.30952380952381,77,0.025974025974026,1,0.012987012987012988,Group 3: Non-Actors,Group 3: Non-Actors
+4122,Alex,Cunningham,M,Lab,High commitment,0.386904761904762,478,0.100418410041841,29,0.060669456066945605,Group 2: Critical Actors,Group 2: Critical Actors
+4124,Chi,Onwurah,F,Lab,High commitment,0.52132701421801,1072,0.0699626865671642,38,0.03544776119402985,Group 4: Showing Women,Group 2: Critical Actors
+4125,Catherine,McKinnell,F,Lab,High commitment,0.480851063829787,76,0.486842105263158,15,0.19736842105263158,Group 2: Critical Actors,Group 2: Critical Actors
+4139,Ian,Lavery,M,Lab,High commitment,0.315436241610738,137,0.138686131386861,6,0.043795620437956206,Group 1: Working for Women,Group 1: Working for Women
+4212,Debbie,Abrahams,F,Lab,High commitment,0.416666666666667,40,0.3,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4244,Jonathan,Ashworth,M,Lab,High commitment,0.377319587628866,715,0.13986013986014,27,0.03776223776223776,Group 2: Critical Actors,Group 2: Critical Actors
+4253,Seema,Malhotra,F,Lab,High commitment,0.36,730,0.0698630136986301,30,0.0410958904109589,Group 3: Non-Actors,Group 1: Working for Women
+4263,Lucy,Powell,F,Lab,High commitment,0.345679012345679,75,0.04,3,0.04,Group 3: Non-Actors,Group 1: Working for Women
+4264,Stephen,Doughty,M,Lab,High commitment,0.359223300970874,159,0.00628930817610063,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4268,Steve,Reed,M,Lab,High commitment,0.421052631578947,575,0.12695652173913,68,0.11826086956521739,Group 2: Critical Actors,Group 2: Critical Actors
+4277,Emma,Lewell-Buck,F,Lab,High commitment,0.413687436159346,195,0.225641025641026,40,0.20512820512820512,Group 2: Critical Actors,Group 2: Critical Actors
+4320,Robert,Jenrick,M,Con,Low commitment,0.240384615384615,10,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4356,Angela,Rayner,F,Lab,High commitment,0.390532544378698,343,0.0116618075801749,4,0.011661807580174927,Group 4: Showing Women,Group 4: Showing Women
+4358,Wendy,Morton,F,Con,Low commitment,0.325732899022801,44,0.0454545454545455,2,0.045454545454545456,Group 3: Non-Actors,Group 1: Working for Women
+4359,Stephen,Kinnock,M,Lab,High commitment,0.39647577092511,393,0.0356234096692112,9,0.022900763358778626,Group 4: Showing Women,Group 4: Showing Women
+4368,Neil,Coyle,M,Ind,NA,0.555555555555556,240,0.104166666666667,8,0.03333333333333333,Group 2: Critical Actors,Group 2: Critical Actors
+4370,Jess,Phillips,F,Lab,High commitment,0.478260869565217,75,0.466666666666667,30,0.4,Group 2: Critical Actors,Group 2: Critical Actors
+4371,Brendan,O'Hara,M,SNP,High commitment,0.25,61,0.0655737704918033,4,0.06557377049180328,Group 3: Non-Actors,Group 1: Working for Women
+4374,Martin,Docherty-Hughes,M,SNP,High commitment,0.428571428571429,36,0.25,5,0.1388888888888889,Group 2: Critical Actors,Group 2: Critical Actors
+4380,Jo,Churchill,F,Con,Low commitment,0.52991452991453,9,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4384,Mike,Wood,M,Con,Low commitment,0.306451612903226,1,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4389,Ruth,Cadbury,F,Lab,High commitment,0.291666666666667,841,0.0760998810939358,35,0.041617122473246136,Group 3: Non-Actors,Group 1: Working for Women
+4393,Stuart,McDonald,M,SNP,High commitment,0.294117647058824,131,0.0687022900763359,4,0.030534351145038167,Group 3: Non-Actors,Group 3: Non-Actors
+4396,Rebecca,Long-Bailey,F,Lab,High commitment,0.666666666666667,117,0.256410256410256,10,0.08547008547008547,Group 2: Critical Actors,Group 2: Critical Actors
+4398,"
+Chris",Green,M,Con,Low commitment,0.5,108,0.101851851851852,4,0.037037037037037035,Group 2: Critical Actors,Group 2: Critical Actors
+4399,Victoria,Atkins,F,Con,Low commitment,0.338983050847458,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4402,Douglas,Chapman,M,SNP,High commitment,0.425101214574899,62,0.032258064516129,0,0,Group 4: Showing Women,Group 4: Showing Women
+4409,Naz,Shah,F,Lab,High commitment,0.416666666666667,70,0.157142857142857,4,0.05714285714285714,Group 2: Critical Actors,Group 2: Critical Actors
+4412,Lisa,Cameron,F,SNP,High commitment,0.833333333333333,63,0.0634920634920635,3,0.047619047619047616,Group 4: Showing Women,Group 2: Critical Actors
+4413,Kirsten,Oswald,F,SNP,High commitment,0.398510242085661,230,0.169565217391304,18,0.0782608695652174,Group 2: Critical Actors,Group 2: Critical Actors
+4415,John,Nicolson,M,SNP,High commitment,0,12,0.166666666666667,2,0.16666666666666666,Group 1: Working for Women,Group 1: Working for Women
+4418,Justin,Madders,M,Lab,High commitment,0.377483443708609,678,0.125368731563422,28,0.04129793510324484,Group 2: Critical Actors,Group 2: Critical Actors
+4420,Gavin,Newlands,M,SNP,High commitment,0.403973509933775,75,0.0666666666666667,3,0.04,Group 4: Showing Women,Group 2: Critical Actors
+4423,Will,Quince,M,Con,Low commitment,0.441767068273092,3,0.666666666666667,2,0.6666666666666666,Group 2: Critical Actors,Group 2: Critical Actors
+4425,Jo,Stevens,F,Lab,High commitment,0.367751060820368,83,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4429,William,Wragg,M,Con,Low commitment,0.4375,3,0.333333333333333,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4430,Alison,Thewliss,F,SNP,High commitment,0.5,201,0.0597014925373134,6,0.029850746268656716,Group 4: Showing Women,Group 4: Showing Women
+4433,Thangam,Debbonaire,F,Lab,High commitment,0.419354838709677,178,0.112359550561798,12,0.06741573033707865,Group 2: Critical Actors,Group 2: Critical Actors
+4436,Cat,Smith,F,Lab,High commitment,0.475336322869955,398,0.150753768844221,32,0.08040201005025126,Group 2: Critical Actors,Group 2: Critical Actors
+4437,Anne,McLaughlin,F,SNP,High commitment,0.627450980392157,78,0.192307692307692,2,0.02564102564102564,Group 2: Critical Actors,Group 4: Showing Women
+4440,Marion,Fellows,F,SNP,High commitment,0.596153846153846,43,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4441,Oliver,Dowden,M,Con,Low commitment,0.346534653465347,17,0.0588235294117647,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4442,Huw,Merriman,M,Con,Low commitment,0.385185185185185,2,0.5,1,0.5,Group 2: Critical Actors,Group 2: Critical Actors
+4446,Marcus,Fysh,M,Con,Low commitment,0.666666666666667,1,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4453,Tommy,Sheppard,M,SNP,High commitment,0.473684210526316,44,0.0681818181818182,3,0.06818181818181818,Group 4: Showing Women,Group 2: Critical Actors
+4460,Nusrat,Ghani,F,Con,Low commitment,0.416382252559727,11,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4467,Drew,Hendry,M,SNP,High commitment,0.369491525423729,321,0.059190031152648,8,0.024922118380062305,Group 3: Non-Actors,Group 3: Non-Actors
+4471,Rachael,Maskell,F,Lab,High commitment,0.418604651162791,4548,0.143139841688654,280,0.06156552330694811,Group 2: Critical Actors,Group 2: Critical Actors
+4473,Louise,Haigh,F,Lab,High commitment,0.401785714285714,491,0.0203665987780041,0,0,Group 4: Showing Women,Group 4: Showing Women
+4476,James,Davies,M,Con,Low commitment,0.332480818414322,16,0.0625,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4479,Gareth,Thomas,M,Lab,High commitment,0.383534136546185,122,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4480,Carolyn,Harris,F,Lab,High commitment,0.464285714285714,64,0.375,18,0.28125,Group 2: Critical Actors,Group 2: Critical Actors
+4482,Owen,Thompson,M,SNP,High commitment,1,239,0.167364016736402,15,0.06276150627615062,Group 2: Critical Actors,Group 2: Critical Actors
+4485,Johnny,Mercer,M,Con,Low commitment,0.392561983471074,3,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4486,Hannah,Bardell,F,SNP,High commitment,0.504032258064516,4,0.75,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4487,Kelly,Tolhurst,F,Con,Low commitment,0.534883720930233,5,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4488,Martyn,Day,M,SNP,High commitment,0.316546762589928,428,0.114485981308411,8,0.018691588785046728,Group 1: Working for Women,Group 3: Non-Actors
+4490,Andrea,Jenkyns,F,Con,Low commitment,0.371900826446281,66,0.0454545454545455,3,0.045454545454545456,Group 3: Non-Actors,Group 1: Working for Women
+4491,Vicky,Foxcroft,F,Lab,High commitment,0,745,0.0791946308724832,18,0.024161073825503355,Group 3: Non-Actors,Group 3: Non-Actors
+4492,Maria,Caulfield,F,Con,Low commitment,0.494736842105263,1,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4493,Richard,Burgon,M,Lab,High commitment,0.356983240223464,77,0.116883116883117,3,0.03896103896103896,Group 1: Working for Women,Group 1: Working for Women
+4495,Kit,Malthouse,M,Con,Low commitment,0.318918918918919,1,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4498,Ranil,Jayawardena,M,Con,Low commitment,0.227848101265823,174,0.0517241379310345,7,0.040229885057471264,Group 3: Non-Actors,Group 1: Working for Women
+4500,Clive,Lewis,M,Lab,High commitment,0.483516483516484,108,0.0462962962962963,2,0.018518518518518517,Group 4: Showing Women,Group 4: Showing Women
+4501,Gerald,Jones,M,Lab,High commitment,0.41563055062167,64,0.15625,4,0.0625,Group 2: Critical Actors,Group 2: Critical Actors
+4504,Wes,Streeting,M,Lab,High commitment,0.319444444444444,571,0.131348511383538,30,0.05253940455341506,Group 1: Working for Women,Group 1: Working for Women
+4505,Peter,Kyle,M,Lab,High commitment,0.272727272727273,91,0.032967032967033,3,0.03296703296703297,Group 3: Non-Actors,Group 1: Working for Women
+4509,Craig,Tracey,M,Con,Low commitment,0.576923076923077,4,0.5,2,0.5,Group 2: Critical Actors,Group 2: Critical Actors
+4510,Helen,Hayes,F,Lab,High commitment,0.50863213811421,547,0.449725776965265,198,0.3619744058500914,Group 2: Critical Actors,Group 2: Critical Actors
+4512,Caroline,Ansell,F,Con,Low commitment,0.40990990990991,68,0.25,9,0.1323529411764706,Group 2: Critical Actors,Group 2: Critical Actors
+4515,Kate,Osamor,F,Lab,High commitment,0.361904761904762,381,0.118110236220472,30,0.07874015748031496,Group 1: Working for Women,Group 1: Working for Women
+4518,Tulip,Siddiq,F,Lab,High commitment,0.462019660411081,347,0.121037463976945,18,0.05187319884726225,Group 2: Critical Actors,Group 2: Critical Actors
+4519,James,Cartlidge,M,Con,Low commitment,0.409836065573771,14,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4521,Liz,Saville-Roberts,F,PC,High commitment,0.329787234042553,272,0.0661764705882353,8,0.029411764705882353,Group 3: Non-Actors,Group 3: Non-Actors
+4527,Helen,Whately,F,Con,Low commitment,0.260869565217391,7,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4530,Michelle,Donelan,F,Con,Low commitment,0.381578947368421,23,0.0869565217391304,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4532,Nick,Thomas-Symonds,M,Lab,High commitment,0.293333333333333,201,0.0746268656716418,9,0.04477611940298507,Group 3: Non-Actors,Group 1: Working for Women
+4572,Chris,Elmore,M,Lab,High commitment,0.317460317460317,73,0.164383561643836,1,0.0136986301369863,Group 1: Working for Women,Group 3: Non-Actors
+4573,Rosena,Allin-Khan,F,Lab,High commitment,0.436619718309859,511,0.0939334637964775,23,0.04500978473581213,Group 2: Critical Actors,Group 2: Critical Actors
+4589,Robert,Courts,M,Con,Low commitment,0.326923076923077,23,0.0434782608695652,1,0.043478260869565216,Group 3: Non-Actors,Group 1: Working for Women
+4592,Caroline,Johnson,F,Con,Low commitment,0.423357664233577,10,0.1,1,0.1,Group 2: Critical Actors,Group 2: Critical Actors
+4598,Mohammad,Yasin,M,Lab,High commitment,0.411214953271028,80,0.0875,6,0.075,Group 2: Critical Actors,Group 2: Critical Actors
+4601,Andrew,Bowie,M,Con,Low commitment,0.223709369024857,4,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4602,Wera,Hobhouse,F,LD,High commitment,0.430379746835443,432,0.0833333333333333,26,0.06018518518518518,Group 2: Critical Actors,Group 2: Critical Actors
+4603,Preet,Kaur-Gill,F,Lab,High commitment,0.519736842105263,600,0.101666666666667,33,0.055,Group 2: Critical Actors,Group 2: Critical Actors
+4606,David,Duguid,M,Con,Low commitment,0.4,22,0.0454545454545455,0,0,Group 4: Showing Women,Group 4: Showing Women
+4608,John,Lamont,M,Con,Low commitment,0.410764872521246,7,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4610,Bambos,Charalambous,M,Lab,High commitment,0.479166666666667,74,0.0675675675675676,2,0.02702702702702703,Group 4: Showing Women,Group 4: Showing Women
+4612,Jamie,Stone,M,LD,High commitment,0.479166666666667,68,0.0735294117647059,0,0,Group 4: Showing Women,Group 4: Showing Women
+4616,Rosie,Duffield,F,Lab,High commitment,0.372549019607843,128,0.1875,8,0.0625,Group 1: Working for Women,Group 1: Working for Women
+4617,Matt,Western,M,Lab,High commitment,0.366666666666667,485,0.129896907216495,31,0.06391752577319587,Group 1: Working for Women,Group 1: Working for Women
+4621,Darren,Jones,M,Lab,High commitment,0.336,172,0.0930232558139535,5,0.029069767441860465,Group 1: Working for Women,Group 3: Non-Actors
+4627,Douglas,Ross,M,Con,Low commitment,0.529411764705882,4,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4630,Ben,Lake,M,PC,High commitment,0.196428571428571,298,0.087248322147651,6,0.020134228187919462,Group 1: Working for Women,Group 3: Non-Actors
+4631,Sarah,Jones,F,Lab,High commitment,0.467391304347826,94,0.0106382978723404,0,0,Group 4: Showing Women,Group 4: Showing Women
+4632,Anna,McMorrin,F,Lab,High commitment,0.490566037735849,39,0.128205128205128,3,0.07692307692307693,Group 2: Critical Actors,Group 2: Critical Actors
+4634,Christine,Jardine,F,LD,High commitment,0.5,101,0.0495049504950495,4,0.039603960396039604,Group 4: Showing Women,Group 2: Critical Actors
+4635,Eddie,Hughes,M,Con,Low commitment,0.308771929824561,7,0.142857142857143,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4638,Tanmanjeet,Singh-Dhesi,M,Lab,High commitment,0.429967426710098,1998,0.117617617617618,135,0.06756756756756757,Group 2: Critical Actors,Group 2: Critical Actors
+4639,Bim,Afolami,M,Con,Low commitment,0.59375,66,0.0606060606060606,0,0,Group 4: Showing Women,Group 4: Showing Women
+4640,David,Linden,M,SNP,High commitment,0.36150234741784,202,0.0841584158415842,15,0.07425742574257425,Group 1: Working for Women,Group 1: Working for Women
+4643,Jack,Brereton,M,Con,Low commitment,0.395522388059701,23,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4645,Emma,Hardy,F,Lab,High commitment,0.462121212121212,467,0.0899357601713062,17,0.03640256959314775,Group 2: Critical Actors,Group 2: Critical Actors
+4653,Stephen,Morgan,M,Lab,High commitment,0.415082771305947,1351,0.151739452257587,122,0.09030347890451518,Group 2: Critical Actors,Group 2: Critical Actors
+4654,Matt,Rodda,M,Lab,High commitment,0.342657342657343,123,0.0569105691056911,2,0.016260162601626018,Group 3: Non-Actors,Group 3: Non-Actors
+4656,Layla,Moran,F,LD,High commitment,0.6,314,0.0764331210191083,8,0.025477707006369428,Group 4: Showing Women,Group 4: Showing Women
+4657,Anneliese,Dodds,F,Lab,High commitment,0.571428571428571,379,0.41688654353562,142,0.37467018469656993,Group 2: Critical Actors,Group 2: Critical Actors
+4663,Ben,Bradley,M,Con,Low commitment,0.262989095574086,56,0.0714285714285714,2,0.03571428571428571,Group 3: Non-Actors,Group 1: Working for Women
+4667,Mike,Amesbury,M,Lab,High commitment,0.309711286089239,619,0.113085621970921,9,0.014539579967689823,Group 1: Working for Women,Group 3: Non-Actors
+4668,Rachel,Maclean,F,Con,Low commitment,0.554179566563467,139,0.179856115107914,18,0.12949640287769784,Group 2: Critical Actors,Group 2: Critical Actors
+4669,Damien,Moore,M,Con,Low commitment,0.246913580246914,421,0.102137767220903,16,0.03800475059382423,Group 1: Working for Women,Group 1: Working for Women
+4671,Afzal,Khan,M,Lab,High commitment,0.410094637223975,332,0.0542168674698795,5,0.015060240963855422,Group 4: Showing Women,Group 4: Showing Women
+4674,Vicky,Ford,F,Con,Low commitment,0.303030303030303,33,0.0606060606060606,1,0.030303030303030304,Group 3: Non-Actors,Group 3: Non-Actors
+4676,Marsha,deCordova,F,Lab,High commitment,0.42156862745098,489,0.0797546012269939,15,0.03067484662576687,Group 2: Critical Actors,Group 2: Critical Actors
+4679,Neil,O'Brien,M,Con,Low commitment,0.329113924050633,204,0.0735294117647059,14,0.06862745098039216,Group 3: Non-Actors,Group 1: Working for Women
+4681,Bob,Seely,M,Con,Low commitment,0.383458646616541,60,0.0166666666666667,0,0,Group 4: Showing Women,Group 4: Showing Women
+4682,Luke,Pollard,M,Lab,High commitment,0.381188118811881,1215,0.0353909465020576,24,0.019753086419753086,Group 4: Showing Women,Group 4: Showing Women
+4698,Janet,Daby,F,Lab,High commitment,0.4,468,0.104700854700855,27,0.057692307692307696,Group 2: Critical Actors,Group 2: Critical Actors
+4716,Ruth,Jones,F,Lab,High commitment,0.416666666666667,873,0.0847651775486827,43,0.049255441008018326,Group 2: Critical Actors,Group 2: Critical Actors
+4735,Stephen,Flynn,M,SNP,High commitment,0.145454545454545,9,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4736,Dave,Doogan,M,SNP,High commitment,0.333333333333333,263,0.106463878326996,9,0.034220532319391636,Group 1: Working for Women,Group 1: Working for Women
+4737,Dehenna,Davison,F,Con,Low commitment,0.36144578313253,32,0.09375,3,0.09375,Group 1: Working for Women,Group 1: Working for Women
+4738,Alyn,Smith,M,SNP,High commitment,0.33781512605042,145,0.0275862068965517,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4741,Nickie,Aiken,F,Con,Low commitment,0.39507959479015903,10,0.1,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4743,Lee,Anderson,M,Con,Low commitment,0,112,0.151785714285714,11,0.09821428571428571,Group 1: Working for Women,Group 1: Working for Women
+4744,Simon,Fell,M,Con,Low commitment,0.315789473684211,26,0.0384615384615385,1,0.038461538461538464,Group 3: Non-Actors,Group 1: Working for Women
+4745,Rob,Butler,M,Con,Low commitment,0.362637362637363,6,0.166666666666667,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4749,Ian,Levy,M,Con,Low commitment,0.348258706467662,18,0.0555555555555556,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4750,Jane,Stevenson,F,Con,Low commitment,0.318181818181818,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4751,Chris,Loder,M,Con,Low commitment,0.25,13,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4753,Mary,Kelly Foy,F,Lab,High commitment,0.43558282208589,274,0.167883211678832,15,0.05474452554744526,Group 2: Critical Actors,Group 2: Critical Actors
+4754,Peter,Gibson,M,Con,Low commitment,0.307420494699647,309,0.129449838187702,16,0.05177993527508091,Group 1: Working for Women,Group 1: Working for Women
+4758,Cherilyn,Mackrory,F,Con,Low commitment,0.288888888888889,32,0.1875,3,0.09375,Group 1: Working for Women,Group 1: Working for Women
+4761,David,Johnston,M,Con,Low commitment,0.445692883895131,2,0.5,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4762,Anthony,Mangnall,M,Con,Low commitment,0.44973544973545,75,0.106666666666667,2,0.02666666666666667,Group 2: Critical Actors,Group 4: Showing Women
+4763,Fay,Jones,F,Con,Low commitment,0.360824742268041,6,0.166666666666667,1,0.16666666666666666,Group 1: Working for Women,Group 1: Working for Women
+4764,Bell,Ribeiro-Addy,F,Lab,High commitment,0.423766816143498,291,0.168384879725086,32,0.10996563573883161,Group 2: Critical Actors,Group 2: Critical Actors
+4765,Wendy,Chamberlain,F,LD,High commitment,0.530769230769231,407,0.154791154791155,14,0.0343980343980344,Group 2: Critical Actors,Group 2: Critical Actors
+4766,Jamie,Wallis,M,Con,Low commitment,0.368421052631579,21,0.0476190476190476,1,0.047619047619047616,Group 3: Non-Actors,Group 1: Working for Women
+4767,James,Sunderland,M,Con,Low commitment,0.397435897435897,10,0.1,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4769,Daisy,Cooper,F,LD,High commitment,0.434210526315789,937,0.0853788687299893,20,0.021344717182497332,Group 2: Critical Actors,Group 4: Showing Women
+4770,Amy,Callaghan,F,SNP,High commitment,0.395833333333333,58,0.293103448275862,10,0.1724137931034483,Group 2: Critical Actors,Group 2: Critical Actors
+4771,Tom,Hunt,M,Con,Low commitment,0.296912114014252,184,0.0380434782608696,4,0.021739130434782608,Group 3: Non-Actors,Group 3: Non-Actors
+4772,Kenny,MacAskill,M,Alba,Low commitment,0.318181818181818,1044,0.0651340996168582,9,0.008620689655172414,Group 3: Non-Actors,Group 3: Non-Actors
+4773,Kate,Kniveton,F,Con,Low commitment,0.40174672489083,26,0.0769230769230769,2,0.07692307692307693,Group 4: Showing Women,Group 2: Critical Actors
+4774,Mark,Fletcher,M,Con,Low commitment,0.36986301369863,4,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4775,Elliot,Colburn,M,Con,Low commitment,0.305122494432071,113,0.221238938053097,17,0.1504424778761062,Group 1: Working for Women,Group 1: Working for Women
+4777,Sarah,Owen,F,Lab,High commitment,0.490445859872611,177,0.146892655367232,15,0.0847457627118644,Group 2: Critical Actors,Group 2: Critical Actors
+4778,Greg,Smith,M,Con,Low commitment,0.29126213592233,112,0.0267857142857143,1,0.008928571428571428,Group 3: Non-Actors,Group 3: Non-Actors
+4779,Taiwo,Owatemi,F,Lab,High commitment,0.328488372093023,130,0.176923076923077,13,0.1,Group 1: Working for Women,Group 1: Working for Women
+4780,Laura,Trott,F,Con,Low commitment,0.370165745856354,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4781,Luke,Evans,M,Con,Low commitment,0.256410256410256,121,0.0578512396694215,3,0.024793388429752067,Group 3: Non-Actors,Group 3: Non-Actors
+4783,Kate,Osborne,F,Lab,High commitment,0.359039190897598,56,0.178571428571429,8,0.14285714285714285,Group 1: Working for Women,Group 1: Working for Women
+4784,Duncan,Baker,M,Con,Low commitment,0.400716845878136,65,0.0769230769230769,3,0.046153846153846156,Group 4: Showing Women,Group 2: Critical Actors
+4786,Zarah,Sultana,F,Lab,High commitment,0.360433604336043,147,0.204081632653061,14,0.09523809523809523,Group 1: Working for Women,Group 1: Working for Women
+4787,James,Wild,M,Con,Low commitment,0.385416666666667,156,0.0448717948717949,1,0.00641025641025641,Group 4: Showing Women,Group 4: Showing Women
+4788,Fleur,Anderson,F,Lab,High commitment,0.395031055900621,590,0.125423728813559,28,0.04745762711864407,Group 2: Critical Actors,Group 2: Critical Actors
+4789,Marco,Longhi,M,Con,Low commitment,0.347826086956522,10,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4790,Apsana,Begum,F,Lab,High commitment,0.423076923076923,150,0.22,29,0.19333333333333333,Group 2: Critical Actors,Group 2: Critical Actors
+4791,Andy,Carter,M,Con,Low commitment,0.344827586206897,36,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4792,Paul,Bristow,M,Con,Low commitment,0.269250645994832,55,0.0727272727272727,3,0.05454545454545454,Group 3: Non-Actors,Group 1: Working for Women
+4794,Darren,Henry,M,Con,Low commitment,0.308219178082192,9,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4797,James,Murray,M,Lab,High commitment,0.423076923076923,183,0.0327868852459016,1,0.00546448087431694,Group 4: Showing Women,Group 4: Showing Women
+4799,Charlotte,Nichols,F,Lab,High commitment,0.384879725085911,865,0.107514450867052,43,0.04971098265895954,Group 2: Critical Actors,Group 2: Critical Actors
+4800,Simon,Baynes,M,Con,Low commitment,0.365805168986084,5,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4801,Anthony,Browne,M,Con,Low commitment,0.208333333333333,37,0.0540540540540541,2,0.05405405405405406,Group 3: Non-Actors,Group 1: Working for Women
+4802,Suzanne,Webb,F,Con,Low commitment,0.265027322404372,2,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4803,Paul,Holmes,M,Con,Low commitment,0.615384615384615,18,0.111111111111111,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4804,Gagan,Mohindra,M,Con,Low commitment,0.296610169491525,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4805,Alicia,Kearns,F,Con,Low commitment,0.396825396825397,95,0.0526315789473684,2,0.021052631578947368,Group 4: Showing Women,Group 4: Showing Women
+4807,Mark,Eastwood,M,Con,Low commitment,0.262608695652174,49,0.0612244897959184,1,0.02040816326530612,Group 3: Non-Actors,Group 3: Non-Actors
+4808,Ruth,Edwards,F,Con,Low commitment,0.409756097560976,9,0.111111111111111,1,0.1111111111111111,Group 2: Critical Actors,Group 2: Critical Actors
+4812,Dean,Russell,M,Con,Low commitment,0.328743545611015,103,0.145631067961165,11,0.10679611650485436,Group 1: Working for Women,Group 1: Working for Women
+4813,Richard,Holden,M,Con,Low commitment,0.102272727272727,53,0.113207547169811,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4814,Jonathan,Gullis,M,Con,Low commitment,0.6,96,0.0520833333333333,3,0.03125,Group 4: Showing Women,Group 2: Critical Actors
+4815,Mark,Logan,M,Con,Low commitment,0.289473684210526,94,0.0531914893617021,2,0.02127659574468085,Group 3: Non-Actors,Group 3: Non-Actors
+4816,Sarah,Dines,F,Con,Low commitment,0.346666666666667,4,0.5,2,0.5,Group 1: Working for Women,Group 1: Working for Women
+4817,Jo,Gideon,F,Con,Low commitment,0.407185628742515,27,0.111111111111111,1,0.037037037037037035,Group 2: Critical Actors,Group 2: Critical Actors
+4818,Saqib,Bhatti,M,Con,Low commitment,0.36094674556213,31,0.129032258064516,3,0.0967741935483871,Group 1: Working for Women,Group 1: Working for Women
+4820,Abena,Oppong-Asare,F,Lab,High commitment,0.557291666666667,230,0.117391304347826,10,0.043478260869565216,Group 2: Critical Actors,Group 2: Critical Actors
+4821,Felicity,Buchan,F,Con,Low commitment,0.494949494949495,4,0.25,0,0,Group 2: Critical Actors,Group 4: Showing Women
+4824,Kim,Johnson,F,Lab,High commitment,0.466666666666667,151,0.119205298013245,10,0.06622516556291391,Group 2: Critical Actors,Group 2: Critical Actors
+4825,Jacob,Young,M,Con,Low commitment,0.256906077348066,2,0.5,1,0.5,Group 1: Working for Women,Group 1: Working for Women
+4826,Laura,Farris,F,Con,Low commitment,0.327868852459016,5,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4827,Claire,Hanna,F,SDLP,Low commitment,0.339449541284404,298,0.157718120805369,22,0.0738255033557047,Group 1: Working for Women,Group 1: Working for Women
+4828,Paula,Barker,F,Lab,High commitment,0.299625468164794,270,0.277777777777778,20,0.07407407407407407,Group 1: Working for Women,Group 1: Working for Women
+4829,Sam,Tarry,M,Lab,High commitment,0.235294117647059,128,0.09375,9,0.0703125,Group 1: Working for Women,Group 1: Working for Women
+4833,Antony,Higginbotham,M,Con,Low commitment,0.263843648208469,14,0.142857142857143,0,0,Group 1: Working for Women,Group 3: Non-Actors
+4835,Brendan,Clarke-Smith,M,Con,Low commitment,0.337423312883436,6,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4836,Ben,Everitt,M,Con,Low commitment,0.305764411027569,68,0.102941176470588,1,0.014705882352941176,Group 1: Working for Women,Group 3: Non-Actors
+4839,Jane,Hunt,F,Con,Low commitment,0.43010752688172,60,0,0,0,Group 4: Showing Women,Group 4: Showing Women
+4842,Sally-Ann,Hart,F,Con,Low commitment,0.363636363636364,28,0.214285714285714,3,0.10714285714285714,Group 1: Working for Women,Group 1: Working for Women
+4844,Matt,Vickers,M,Con,Low commitment,0.28042328042328,301,0.0963455149501661,21,0.06976744186046512,Group 1: Working for Women,Group 1: Working for Women
+4846,Colum,Eastwood,M,SDLP,Low commitment,0.336795252225519,47,0.0212765957446809,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4847,Siobhan,Baillie,F,Con,Low commitment,0.426666666666667,32,0.3125,5,0.15625,Group 2: Critical Actors,Group 2: Critical Actors
+4848,Claudia,Webbe,F,Ind,NA,0.503448275862069,126,0.0793650793650794,5,0.03968253968253968,Group 4: Showing Women,Group 2: Critical Actors
+4849,Alex,Davies-Jones,F,Lab,High commitment,0.42816091954023,51,0.254901960784314,7,0.13725490196078433,Group 2: Critical Actors,Group 2: Critical Actors
+4850,Gareth,Davies,M,Con,Low commitment,0.259803921568627,6,0.166666666666667,1,0.16666666666666666,Group 1: Working for Women,Group 1: Working for Women
+4854,James,Daly,M,Con,Low commitment,0.26890756302521,51,0.0392156862745098,1,0.0196078431372549,Group 3: Non-Actors,Group 3: Non-Actors
+4855,Sarah,Atherton,F,Con,Low commitment,0.42972972972973,34,0.235294117647059,8,0.23529411764705882,Group 2: Critical Actors,Group 2: Critical Actors
+4857,Carla,Lockhart,F,DUP,Low commitment,0.362573099415205,179,0.0782122905027933,9,0.05027932960893855,Group 3: Non-Actors,Group 1: Working for Women
+4859,Virginia,Crosbie,F,Con,Low commitment,0.40814757878555,193,0.077720207253886,3,0.015544041450777202,Group 4: Showing Women,Group 4: Showing Women
+4860,Kieran,Mullan,M,Con,Low commitment,0.111111111111111,66,0.0909090909090909,3,0.045454545454545456,Group 1: Working for Women,Group 1: Working for Women
+4861,Robbie,Moore,M,Con,Low commitment,0.337404580152672,3,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4863,Selaine,Saxby,F,Con,Low commitment,0.112903225806452,123,0.0487804878048781,2,0.016260162601626018,Group 3: Non-Actors,Group 3: Non-Actors
+4864,Olivia,Blake,F,Lab,High commitment,0.456410256410256,200,0.17,15,0.075,Group 2: Critical Actors,Group 2: Critical Actors
+4865,Miriam,Cates,F,Con,Low commitment,0.5,32,0.25,8,0.25,Group 2: Critical Actors,Group 2: Critical Actors
+4866,Alexander,Stafford,M,Con,Low commitment,0.4375,699,0.0815450643776824,18,0.02575107296137339,Group 2: Critical Actors,Group 4: Showing Women
+4868,Nicola,Richards,F,Con,Low commitment,0.378571428571429,48,0.0208333333333333,1,0.020833333333333332,Group 4: Showing Women,Group 4: Showing Women
+4869,Nadia,Whittome,F,Lab,High commitment,0.425438596491228,237,0.143459915611814,17,0.07172995780590717,Group 2: Critical Actors,Group 2: Critical Actors
+4870,Florence,Eshalomi,F,Lab,High commitment,0.471698113207547,188,0.127659574468085,14,0.07446808510638298,Group 2: Critical Actors,Group 2: Critical Actors
+4871,Christian,Wakeford,M,Lab,High commitment,0.317269076305221,72,0.138888888888889,7,0.09722222222222222,Group 1: Working for Women,Group 1: Working for Women
+4873,Rachel,Hopkins,F,Lab,High commitment,0.418994413407821,312,0.0576923076923077,11,0.035256410256410256,Group 4: Showing Women,Group 2: Critical Actors
+4916,Jill,Mortimer,F,Con,Low commitment,0.5,2,0.5,1,0.5,Group 2: Critical Actors,Group 2: Critical Actors
+4917,Anum,Qaisar,F,SNP,High commitment,0.507352941176471,68,0.132352941176471,8,0.11764705882352941,Group 2: Critical Actors,Group 2: Critical Actors
+4923,Kim,Leadbeater,F,Lab,High commitment,0.75,203,0.16256157635468,17,0.08374384236453201,Group 2: Critical Actors,Group 2: Critical Actors
+4932,Louie,French,M,Con,Low commitment,0.302469135802469,15,0,0,0,Group 3: Non-Actors,Group 3: Non-Actors
+4934,Helen,Morgan,F,LD,High commitment,0.39672131147541,455,0.0813186813186813,13,0.02857142857142857,Group 2: Critical Actors,Group 4: Showing Women
+4936,Anna,Firth,F,Con,Low commitment,0.2,40,0.075,2,0.05,Group 3: Non-Actors,Group 1: Working for Women
+4938,Paulette,Hamilton,F,Lab,High commitment,0.373540856031128,40,0.2,6,0.15,Group 1: Working for Women,Group 1: Working for Women

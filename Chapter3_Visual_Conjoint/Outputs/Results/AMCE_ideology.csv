@@ -1,0 +1,57 @@
+outcome,statistic,feature,level,estimate,std.error,z,p,lower,upper,label,Outcome,Group,MP
+chosen_fobr,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Feeling represented,Left,NA
+chosen_fobr,amce,gender,gender_female,0.1770374749863376,0.011810417114102627,14.989942630810221,8.542698305835964e-51,0.15388948280030096,0.20018546717237423,Women MPs,Feeling represented,Left,NA
+chosen_trust,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Trustworthiness,Left,NA
+chosen_trust,amce,gender,gender_female,0.16423958522829218,0.011872531713728929,13.83357730166111,1.5986818111184931e-43,0.1409698506640739,0.18750931979251048,Women MPs,Trustworthiness,Left,NA
+chosen_fobr,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Feeling represented,Right,NA
+chosen_fobr,amce,gender,gender_female,0.04912004247848597,0.013894834679076649,3.5351296804166177,4.0757508284617054e-4,0.021886666936357584,0.07635341802061435,Women MPs,Feeling represented,Right,NA
+chosen_trust,amce,gender,gender_male,0,NA,NA,NA,NA,NA,Men MPs,Trustworthiness,Right,NA
+chosen_trust,amce,gender,gender_female,0.05632431537533088,0.013799506511264024,4.081618087527654,4.472324448296252e-5,0.029277779608827426,0.08337085114183433,Women MPs,Trustworthiness,Right,NA
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Left,Women MPs
+chosen_fobr,amce,att1,att1_General topic,0.19764723156564634,0.02001434061929874,9.875280696235672,5.328356905033727e-23,0.15841984477750373,0.23687461835378895,General topic,Feeling represented,Left,Women MPs
+chosen_fobr,amce,att1,att1_Women topic,0.2389028264660334,0.019580840311100096,12.200846473917814,3.0760942566164263e-34,0.20052508466924715,0.27728056826281966,Women's topic,Feeling represented,Left,Women MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Left,Women MPs
+chosen_fobr,amce,att2,att2_Depict men,0.16265096351845215,0.01986930620316823,8.186041417617133,2.699588600179338e-16,0.12370783896244414,0.20159408807446016,Depicts men,Feeling represented,Left,Women MPs
+chosen_fobr,amce,att2,att2_Depict women,0.15843435927368543,0.020011447776887938,7.917186254593131,2.4294568240941455e-15,0.11921264235248095,0.1976560761948899,Depicts women,Feeling represented,Left,Women MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Left,Women MPs
+chosen_trust,amce,att1,att1_General topic,0.1885571915439838,0.01996924868289997,9.442377854979027,3.6441398732811295e-21,0.14941818332717594,0.22769619976079164,General topic,Trustworthiness,Left,Women MPs
+chosen_trust,amce,att1,att1_Women topic,0.23454097326867085,0.01993374124737168,11.766028782960937,5.84099491329823e-32,0.19547155834668184,0.27361038819065986,Women's topic,Trustworthiness,Left,Women MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Left,Women MPs
+chosen_trust,amce,att2,att2_Depict men,0.18072555145914912,0.019840382754375534,9.108975048341367,8.31638996078626e-20,0.1418391158210835,0.21961198709721474,Depicts men,Trustworthiness,Left,Women MPs
+chosen_trust,amce,att2,att2_Depict women,0.18133471641490911,0.01985122358775155,9.134687119578608,6.559617907448223e-20,0.1424270331338641,0.22024239969595413,Depicts women,Trustworthiness,Left,Women MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Right,Women MPs
+chosen_fobr,amce,att1,att1_General topic,0.16659160753158753,0.022039257437725446,7.558857552361372,4.0662490855158694e-14,0.12339545670763916,0.2097877583555359,General topic,Feeling represented,Right,Women MPs
+chosen_fobr,amce,att1,att1_Women topic,0.14621304201677027,0.022624589811326007,6.4625720614645195,1.0293809744703825e-10,0.10186966082157944,0.1905564232119611,Women's topic,Feeling represented,Right,Women MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Right,Women MPs
+chosen_fobr,amce,att2,att2_Depict men,0.12049300608585015,0.02191133415490878,5.49911772756458,3.816962397988374e-8,0.07754758028900656,0.16343843188269375,Depicts men,Feeling represented,Right,Women MPs
+chosen_fobr,amce,att2,att2_Depict women,0.11879287481927164,0.022410628404902985,5.300738233350128,1.1533535652169564e-7,0.07486885027475149,0.1627168993637918,Depicts women,Feeling represented,Right,Women MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Right,Women MPs
+chosen_trust,amce,att1,att1_General topic,0.17735209253725145,0.0217956741313234,8.137031755414803,4.0508649542385943e-16,0.13463335622108627,0.22007082885341664,General topic,Trustworthiness,Right,Women MPs
+chosen_trust,amce,att1,att1_Women topic,0.1580565729821485,0.02278925292792004,6.935575004677182,4.045721728309983e-12,0.11339045800885127,0.20272268795544574,Women's topic,Trustworthiness,Right,Women MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Right,Women MPs
+chosen_trust,amce,att2,att2_Depict men,0.12122343841856699,0.022202525785936993,5.459894049322511,4.764188085543874e-8,0.07770728751230863,0.16473958932482535,Depicts men,Trustworthiness,Right,Women MPs
+chosen_trust,amce,att2,att2_Depict women,0.12574862892918282,0.022614910144766517,5.560430181867569,2.691104945674273e-8,0.08142421953183096,0.17007303832653467,Depicts women,Trustworthiness,Right,Women MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Left,Men MPs
+chosen_fobr,amce,att1,att1_General topic,0.18211940412134672,0.019383491652206906,9.39559329088222,5.689625424015973e-21,0.1441284585883884,0.22011034965430504,General topic,Feeling represented,Left,Men MPs
+chosen_fobr,amce,att1,att1_Women topic,0.23398686256389023,0.01942374135003843,12.046436283678545,2.0251790836539794e-33,0.1959170290727935,0.27205669605498695,Women's topic,Feeling represented,Left,Men MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Left,Men MPs
+chosen_fobr,amce,att2,att2_Depict men,0.11578669132891152,0.019609860011581597,5.904513915985521,3.536880177030362e-9,0.0773520719643394,0.15422131069348366,Depicts men,Feeling represented,Left,Men MPs
+chosen_fobr,amce,att2,att2_Depict women,0.15638395974634395,0.019420749891030233,8.05241613345591,8.117536066210571e-16,0.11831998940716451,0.19444793008552338,Depicts women,Feeling represented,Left,Men MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Left,Men MPs
+chosen_trust,amce,att1,att1_General topic,0.17056922906503288,0.019406723367983603,8.789182276201805,1.5065246918625322e-18,0.13253275020585317,0.2086057079242126,General topic,Trustworthiness,Left,Men MPs
+chosen_trust,amce,att1,att1_Women topic,0.21535543864708684,0.019566954625391385,11.006078501742282,3.5721584784985466e-28,0.1770049122941903,0.2537059649999834,Women's topic,Trustworthiness,Left,Men MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Left,Men MPs
+chosen_trust,amce,att2,att2_Depict men,0.12312220005088736,0.0197245975538487,6.242063987098359,4.3183421360959837e-10,0.08446269923579708,0.16178170086597765,Depicts men,Trustworthiness,Left,Men MPs
+chosen_trust,amce,att2,att2_Depict women,0.16558172351191017,0.01954198955519915,8.4731251669233,2.3889564778424835e-17,0.12728012779746192,0.2038833192263584,Depicts women,Trustworthiness,Left,Men MPs
+chosen_fobr,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Right,Men MPs
+chosen_fobr,amce,att1,att1_General topic,0.20297535956176554,0.022386407634521266,9.066901794853615,1.224491940325456e-19,0.15909880685487138,0.2468519122686597,General topic,Feeling represented,Right,Men MPs
+chosen_fobr,amce,att1,att1_Women topic,0.1930738007934644,0.022053250969755096,8.754890653457634,2.043014610046098e-18,0.14985022315072138,0.2362973784362074,Women's topic,Feeling represented,Right,Men MPs
+chosen_fobr,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Feeling represented,Right,Men MPs
+chosen_fobr,amce,att2,att2_Depict men,0.06591761724512848,0.02270044764678105,2.903802527192704,0.0036866060611396435,0.021425557424500613,0.11040967706575636,Depicts men,Feeling represented,Right,Men MPs
+chosen_fobr,amce,att2,att2_Depict women,0.1273993587554172,0.021765409249594418,5.853294890735453,4.819285054405974e-9,0.08473994051743718,0.17005877699339722,Depicts women,Feeling represented,Right,Men MPs
+chosen_trust,amce,att1,att1_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Right,Men MPs
+chosen_trust,amce,att1,att1_General topic,0.20662520511655366,0.022229809259199602,9.294960775745015,1.4726048801946187e-20,0.16305557958532743,0.2501948306477799,General topic,Trustworthiness,Right,Men MPs
+chosen_trust,amce,att1,att1_Women topic,0.18340818869053707,0.022006768559488177,8.334171743332165,7.804257386628282e-17,0.14027571489783186,0.22654066248324228,Women's topic,Trustworthiness,Right,Men MPs
+chosen_trust,amce,att2,att2_No appeal,0,NA,NA,NA,NA,NA,No appeal,Trustworthiness,Right,Men MPs
+chosen_trust,amce,att2,att2_Depict men,0.054874969185121025,0.023012697369979674,2.38455181080624,0.017099939937957567,0.009770911152841254,0.09997902721740079,Depicts men,Trustworthiness,Right,Men MPs
+chosen_trust,amce,att2,att2_Depict women,0.13336359072882417,0.021756780110814552,6.129748522049625,8.801808568144952e-10,0.09072108529207029,0.17600609616557805,Depicts women,Trustworthiness,Right,Men MPs

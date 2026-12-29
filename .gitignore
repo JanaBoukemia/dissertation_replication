@@ -1,0 +1,23 @@
+.RData
+*.RData
+.Rhistory
+.Renviron
+.Rproj.user/
+*.Rout
+*.log
+*.zip
+*.bkp
+~$*
+.$*
+.DS_Store
+__pycache__/
+
+# Survey data that are not shared here
+0_*raw*
+Data_Raw*
+Pretest_Prolific*
+Chapter1_Introduction/Inputs/*.csv
+Chapter3_Visual_Conjoint/Inputs/*.csv
+!Chapter3_Visual_Conjoint/Inputs/*_Instagram.csv
+Chapter3_Visual_Conjoint/Outputs/Data/
+Chapter4_Costs_Motherhood/Inputs/1_Survey.csv

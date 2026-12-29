@@ -1,0 +1,664 @@
+parl_id;pers_id;instagram_id_old;instagram_id_updated;id_changed_after_election;image_url;gender_pol;birthDate_pol;visible_minority;firstName_pol;lastName_pol;party;partyName;country;csv_rows;folder_files;counts_match;difference;folder_exists;rows_files_match;start_date;end_date;full_window
+172;UK_Abbott_Diane;officialhackneyabbott;officialhackneyabbott;no;UK_Abbott_Diane.jpeg;f;27.09.1953;yes;Diane;Abbott;Lab;Labour;UK;22;22;True;0;True;TRUE;11.06.1987;NA;TRUE
+4212;UK_Abrahams_Debbie;debbie_abrahamsmp;debbie_abrahamsmp;no;UK_Abrahams_Debbie;f;15.09.1960;no;Debbie;Abrahams;Lab;Labour;UK;271;271;True;0;True;TRUE;13.01.2011;NA;TRUE
+4057;UK_Adams_Nigel;;;;UK_Adams_Nigel.jpeg;m;30.11.1966;no;Nigel;Adams;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;12.06.2023;FALSE
+4639;UK_Afolami_Bim;bim.afolami.mp;bim.afolami.mp;no;UK_Afolami_Bim.jpeg;m;11.02.1986;yes;Bim;Afolami;Con;Conservative;UK;23;23;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+1586;UK_Afriyie_Adam;adam_afriyie;adam_afriyie;no;UK_Afriyie_Adam.jpeg;m;04.08.1965;yes;Adam;Afriyie;Con;Conservative;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4741;UK_Aiken_Nickie;twocitiesnickie;twocitiesnickie;no;UK_Aiken_Nickie.jpeg;f;04.02.1969;no;Nickie;Aiken;Con;Conservative;UK;396;396;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4069;UK_Aldous_Peter;;;;UK_Aldous_Peter.jpeg;m;26.08.1961;no;Peter;Aldous;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4138;UK_Ali_Rushanara;;;;UK_Ali_Rushanara.jpeg;f;14.03.1975;yes;Rushanara;Ali;Lab;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4747;UK_Ali_Tahir;;;;UK_Ali_Tahir.jpeg;m;15.10.1971;yes;Tahir;Ali;Lab;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+4411;UK_Allan_Lucy;lucyallanmp;lucyallanmp;no;UK_Allan_Lucy.jpeg;f;02.10.1964;no;Lucy;Allan;Con;Conservative;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4573;UK_Allin-Khan_Rosena;drrosena;drrosena;no;UK_Allin-Khan_Rosena.jpeg;f;01.01.1977;yes;Rosena;Allin-Khan;Lab;Labour;UK;124;124;True;0;True;TRUE;16.06.2016;NA;TRUE
+4667;UK_Amesbury_Mike;mikeamesburymp;mikeamesburywasmp;no;UK_Amesbury_Mike.jpeg;m;07.05.1969;no;Mike;Amesbury;Lab;Labour;UK;145;145;True;0;True;TRUE;08.06.2017;17.03.2025;TRUE
+44;UK_Amess_David;;;;UK_Amess_David.jpeg;m;26.03.1952;no;David;Amess;Con;Conservative;UK;NA;NA;;NA;;TRUE;09.06.1983;15.10.2021;FALSE
+4788;UK_Anderson_Fleur;fleur_anderson_;fleur_anderson_;no;UK_Anderson_Fleur.jpeg;f;06.02.1971;no;Fleur;Anderson;Lab;Labour;UK;383;383;True;0;True;TRUE;12.12.2019;NA;TRUE
+4743;UK_Anderson_Lee;leeandersonmp;leeandersonmp;no;UK_Anderson_Lee.jpeg;m;06.01.1967;no;Lee;Anderson;Con;Conservative;UK;19;19;True;0;True;TRUE;12.12.2019;NA;TRUE
+4742;UK_Anderson_Stuart;stuart4wolvessw;stuartandersonmp;new_name;UK_Anderson_Stuart.jpeg;m;17.07.1976;no;Stuart;Anderson;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+4032;UK_Andrew_Stuart;stuart.andrew.mp;stuart.andrew.mp;no;UK_Andrew_Stuart.jpeg;m;25.11.1971;no;Stuart;Andrew;Con;Conservative;UK;203;203;True;0;True;TRUE;06.05.2010;NA;TRUE
+4512;UK_Ansell_Caroline;caroline_ansell_;carolineansellmp;new_name;UK_Ansell_Caroline.jpeg;f;12.01.1971;no;Caroline;Ansell;Con;Conservative;UK;70;70;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4623;UK_Antoniazzi_Tonia;tonia.antoniazzi.mp;tonia.antoniazzi.mp;no;UK_Antoniazzi_Tonia.jpeg;f;05.10.1971;no;Tonia;Antoniazzi;Lab;Labour;UK;0;NA;True;0;False;TRUE;08.06.2017;NA;TRUE
+4362;UK_Argar_Edward;;;;UK_Argar_Edward.jpeg;m;09.12.1977;no;Edward;Argar;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4244;UK_Ashworth_Jonathan;jonashworthmp;jonashworth;new_name;UK_Ashworth_Jonathan.jpeg;m;14.10.1978;no;Jonathan;Ashworth;Lab;Labour  Co-op ;UK;346;346;True;0;True;TRUE;05.05.2011;30.05.2024;TRUE
+4855;UK_Atherton_Sarah;sarahathertonmp;sarah_atherton_;new_name;UK_Atherton_Sarah.jpeg;f;15.11.1967;no;Sarah;Atherton;Con;Conservative;UK;508;504;False;4;True;FALSE;12.12.2019;30.05.2024;TRUE
+4399;UK_Atkins_Victoria;victoriaatkinsmp;victoriaatkinsmp;no;UK_Atkins_Victoria.jpeg;f;22.03.1976;no;Victoria;Atkins;Con;Conservative;UK;123;123;True;0;True;TRUE;07.05.2015;NA;TRUE
+4798;UK_Bacon_Gareth;;;;UK_Bacon_Gareth.jpeg;m;07.04.1972;no;Gareth;Bacon;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+1451;UK_Bacon_Richard;;;;UK_Bacon_Richard.jpeg;m;03.12.1962;no;Richard;Bacon;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4597;UK_Badenoch_Kemi;kemibadenoch;kemibadenoch;no;UK_Badenoch_Kemi.jpeg;f;01.01.1980;yes;Kemi;Badenoch;Con;Conservative;UK;9;9;True;0;True;TRUE;08.06.2017;NA;TRUE
+4757;UK_Bailey_Shaun;shaunbaileyam;shaunbaileyam;no;UK_Bailey_Shaun.jpeg;m;22.07.1992;no;Shaun;Bailey;Con;Conservative;UK;5;5;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4847;UK_Baillie_Siobhan;siobhan.baillie;siobhan.baillie;no;UK_Baillie_Siobhan.jpeg;f;28.08.1981;no;Siobhan;Baillie;Con;Conservative;UK;149;149;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4784;UK_Baker_Duncan;duncanbaker;duncanbaker;no;UK_Baker_Duncan.jpeg;m;15.11.1979;no;Duncan;Baker;Con;Conservative;UK;757;757;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4064;UK_Baker_Steve;sjbakerhw;stevebakerfrsa;new_name;UK_Baker_Steve.jpeg;m;06.06.1971;no;Steve;Baker;Con;Conservative;UK;308;308;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4107;UK_Baldwin_Harriett;harriett.baldwin;harriett.baldwin;no;UK_Baldwin_Harriett.jpeg;f;02.05.1960;no;Harriett;Baldwin;Con;Conservative;UK;58;58;True;0;True;TRUE;06.05.2010;NA;TRUE
+4095;UK_Barclay_Steve;stevebarclayofficial;stevebarclayofficial;no;UK_Barclay_Steve.jpeg;m;03.05.1972;no;Steve;Barclay;Con;Conservative;UK;44;44;True;0;True;TRUE;06.05.2010;NA;TRUE
+4486;UK_Bardell_Hannah;hannah_bardell;hannah_bardell;no;UK_Bardell_Hannah.jpeg;f;01.06.1983;no;Hannah;Bardell;SNP;Scottish National Party;UK;176;176;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4828;UK_Barker_Paula;paulabarkermp;paulabarkermp;no;UK_Barker_Paula.jpeg;f;09.05.1972;no;Paula;Barker;Lab;Labour;UK;211;211;True;0;True;TRUE;12.12.2019;NA;TRUE
+1390;UK_Baron_John;;;;UK_Baron_John.jpeg;m;21.06.1959;no;John;Baron;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4800;UK_Baynes_Simon;simonbaynesmpclwydsouth;simonbaynesclwydsouth;new_name;UK_Baynes_Simon.jpeg;m;21.04.1960;no;Simon;Baynes;Con;Conservative;UK;339;339;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+328;UK_Beckett_Margaret;thembofficiall;thembofficiall;no;UK_Beckett_Margaret.jpeg;f;15.01.1943;no;Margaret;Beckett;Lab;Labour;UK;0;NA;True;0;False;TRUE;09.06.1983;30.05.2024;TRUE
+4697;UK_Begley_Orfhlaith;;;;UK_Begley_Orfhlaith.jpeg;f;19.12.1991;no;Orfhlaith;Begley;SF;Sinn Fein;UK;NA;NA;;NA;;TRUE;03.05.2018;NA;TRUE
+4790;UK_Begum_Apsana;apsanabegummp;apsanabegummp;no;UK_Begum_Apsana.jpeg;f;01.05.1990;yes;Apsana;Begum;Lab;Labour;UK;186;186;True;0;True;TRUE;12.12.2019;NA;TRUE
+4837;UK_Bell_Aaron;aaronbell4nul;aaronbell4nul;deleted;UK_Bell_Aaron.jpeg;m;25.02.1980;no;Aaron;Bell;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+413;UK_Benn_Hilary;hilarybenn_tpon;hilarybenn_tpon;no;UK_Benn_Hilary.jpeg;f;26.11.1953;no;Hilary;Benn;Lab;Labour;UK;0;NA;True;0;False;TRUE;10.06.1999;NA;TRUE
+4793;UK_Benton_Scott;sl_benton_mp;sl_benton_mp;no;UK_Benton_Scott.jpeg;m;01.07.1987;no;Scott;Benton;Con;Conservative;UK;82;82;True;0;True;TRUE;12.12.2019;25.03.2024;TRUE
+103;UK_Beresford_Paul;;;;UK_Beresford_Paul.jpeg;m;06.04.1946;no;Paul;Beresford;Con;Conservative;UK;NA;NA;;NA;;TRUE;09.04.1992;30.05.2024;TRUE
+4060;UK_Berry_Jake;jakeberrymp;jakeberrymp;no;UK_Berry_Jake.jpeg;m;29.12.1978;no;Jake;Berry;Con;Conservative;UK;206;206;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+394;UK_Betts_Clive;clivebettsmpsheffieldse;clivebettsmpsheffieldse;no;UK_Betts_Clive.jpeg;m;13.01.1950;no;Clive;Betts;Lab;Labour;UK;0;NA;True;0;False;TRUE;09.04.1992;NA;TRUE
+4818;UK_Bhatti_Saqib;saqibbhatti_;saqibbhatti_;no;UK_Bhatti_Saqib.jpeg;m;18.06.1985;yes;Saqib;Bhatti;Con;Conservative;UK;124;124;True;0;True;TRUE;12.12.2019;NA;TRUE
+4421;UK_Black_Mhairi;mhairi_black_;mhairi_black_;no;UK_Black_Mhairi.jpeg;f;12.09.1994;no;Mhairi;Black;SNP;Scottish National Party;UK;24;24;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4390;UK_Blackford_Ian;;;;UK_Blackford_Ian.jpeg;m;14.05.1961;no;Ian;Blackford;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4005;UK_Blackman_Bob;bobblackmanmp;bobblackmanmp;no;UK_Blackman_Bob.jpeg;m;26.04.1956;no;Bob;Blackman;Con;Conservative;UK;525;525;True;0;True;TRUE;06.05.2010;NA;TRUE
+4357;UK_Blackman_Kirsty;kirstysnp;kirstysnp;no;UK_Blackman_Kirsty.jpeg;f;01.01.1986;no;Kirsty;Blackman;SNP;Scottish National Party;UK;0;NA;True;0;False;TRUE;07.05.2015;NA;TRUE
+4864;UK_Blake_Olivia;oliviablake_mp;oliviablake_mp;no;UK_Blake_Olivia.jpeg;f;10.03.1990;no;Olivia;Blake;Lab;Labour;UK;145;145;True;0;True;TRUE;12.12.2019;NA;TRUE
+4058;UK_Blomfield_Paul;;;;UK_Blomfield_Paul.jpeg;m;25.08.1953;no;Paul;Blomfield;Lab;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+104;UK_Blunt_Crispin;;;;UK_Blunt_Crispin.jpeg;m;15.07.1960;no;Crispin;Blunt;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+1581;UK_Bone_Peter;;;;UK_Bone_Peter.jpeg;m;19.10.1952;no;Peter;Bone;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;19.12.2023;TRUE
+4748;UK_Bonnar_Steven;;;;UK_Bonnar_Steven.jpeg;m;27.08.1981;no;Steven;Bonnar;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+117;UK_Bottomley_Peter;sirpeterbottomley;sirpeterbottomley;no;UK_Bottomley_Peter.jpeg;m;30.07.1944;no;Peter;Bottomley;Con;Conservative;UK;64;64;True;0;True;TRUE;26.06.1975;30.05.2024;TRUE
+4601;UK_Bowie_Andrew;andrewbowiemp;andrewbowiemp;no;UK_Bowie_Andrew.jpeg;m;01.01.1988;no;Andrew;Bowie;Con;Conservative;UK;284;284;True;0;True;TRUE;08.06.2017;NA;TRUE
+4663;UK_Bradley_Ben;benbradleymp;benbradley32;new_name;UK_Bradley_Ben.jpeg;m;01.12.1989;no;Ben;Bradley;Con;Conservative;UK;636;636;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4110;UK_Bradley_Karen;;karenbradley_official;new_name;UK_Bradley_Karen.jpeg;f;12.03.1970;no;Karen;Bradley;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+230;UK_Bradshaw_Ben;;;;UK_Bradshaw_Ben.jpeg;m;30.08.1960;no;Ben;Bradshaw;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+435;UK_Brady_Graham;;;;UK_Brady_Graham.jpeg;m;20.05.1967;no;Graham;Brady;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4373;UK_Brady_Mickey;;;;UK_Brady_Mickey.jpeg;m;07.10.1950;no;Mickey;Brady;SF;Sinn Fein;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4475;UK_Braverman_Suella;suellabraverman;suellabraverman;no;UK_Braverman_Suella.jpeg;f;03.04.1980;yes;Suella;Braverman;Con;Conservative;UK;45;45;True;0;True;TRUE;07.05.2015;NA;TRUE
+1400;UK_Brennan_Kevin;kevinbrennanmp;kevinbrennanmp;no;UK_Brennan_Kevin.jpeg;m;16.10.1959;no;Kevin;Brennan;Lab;Labour;UK;0;NA;True;0;False;TRUE;07.06.2001;30.05.2024;TRUE
+4643;UK_Brereton_Jack;jackbreretonmp;jackbreretonmp;no;UK_Brereton_Jack.jpeg;m;13.05.1991;no;Jack;Brereton;Con;Conservative;UK;155;155;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4133;UK_Bridgen_Andrew;andrew_bridgen;andrew_bridgen;no;UK_Bridgen_Andrew.jpeg;m;28.10.1964;no;Andrew;Bridgen;Con;Conservative;UK;2;2;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4067;UK_Brine_Steve;stevebrinemp;stevebrinemp;no;UK_Brine_Steve.jpeg;m;28.01.1974;no;Steve;Brine;Con;Conservative;UK;30;30;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4792;UK_Bristow_Paul;paulbristow79;paulbristow79;no;UK_Bristow_Paul.jpeg;m;28.03.1979;no;Paul;Bristow;Con;Conservative;UK;905;905;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4838;UK_Britcliffe_Sara;sarabritcliffe;sarabritcliffe;no;UK_Britcliffe_Sara.jpeg;f;21.02.1995;no;Sara;Britcliffe;Con;Conservative;UK;4;4;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4417;UK_Brock_Deidre;;;;UK_Brock_Deidre.jpeg;f;08.12.1961;no;Deidre;Brock;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4470;UK_Brown_Alan;;;;UK_Brown_Alan.jpeg;m;01.01.1970;no;Alan;Brown;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+1583;UK_Brown_Lyn;lyn.brownmp;lyn.brownmp;no;UK_Brown_Lyn.jpeg;f;13.04.1960;no;Lyn;Brown;Lab;Labour;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+523;UK_Brown_Nicholas;;;;UK_Brown_Nicholas.jpeg;m;13.06.1950;no;Nicholas;Brown;Ind;Independent;UK;NA;NA;;NA;;TRUE;09.06.1983;30.05.2024;TRUE
+4801;UK_Browne_Anthony;anthonybrownemp;anthonybrownemp;no;UK_Browne_Anthony.jpeg;m;11.09.1946;no;Anthony;Browne;Con;Conservative;UK;19;19;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3958;UK_Bruce_Fiona;;;;UK_Bruce_Fiona.jpeg;f;26.03.1957;no;Fiona;Bruce;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+1446;UK_Bryant_Chris;rhonddabryant;rhonddabryant;no;UK_Bryant_Chris.jpeg;m;11.01.1962;no;Chris;Bryant;Lab;Labour;UK;42;42;True;0;True;TRUE;07.06.2001;NA;TRUE
+4821;UK_Buchan_Felicity;felicitybuchan;felicitybuchan;no;UK_Buchan_Felicity.jpeg;f;01.01.1970;no;Felicity;Buchan;Con;Conservative;UK;102;102;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+199;UK_Buck_Karen;karen_buckmp;karen_buckmp;;UK_Buck_Karen.jpeg;f;30.08.1958;no;Karen;Buck;Lab;Labour;UK;0;NA;True;0;False;TRUE;01.05.1997;30.05.2024;TRUE
+4106;UK_Buckland_Robert;robert.buckland.qc.mp;robert.buckland.qc.mp;no;UK_Buckland_Robert.jpeg;m;22.09.1968;no;Robert;Buckland;Con;Conservative;UK;253;253;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4613;UK_Burghart_Alex;alexburghartmp;alexburghartmp;no;UK_Burghart_Alex.jpeg;m;01.01.1977;no;Alex;Burghart;Con;Conservative;UK;12;12;True;0;True;TRUE;08.06.2017;NA;TRUE
+4493;UK_Burgon_Richard;richardburgon;richardburgon;no;UK_Burgon_Richard.jpeg;m;19.09.1980;no;Richard;Burgon;Lab;Labour;UK;792;792;True;0;True;TRUE;07.05.2015;NA;TRUE
+3922;UK_Burns_Conor;conorburnsuk;conorburnsuk;no;UK_Burns_Conor.jpeg;m;24.09.1972;no;Conor;Burns;Ind;Independent;UK;54;54;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+1489;UK_Butler_Dawn;dawnbutlerbrent;dawnbutlerbrent;no;UK_Butler_Dawn.jpeg;f;03.11.1969;yes;Dawn;Butler;Lab;Labour;UK;135;135;True;0;True;TRUE;07.05.2015;NA;TRUE
+4745;UK_Butler_Rob;robbaylesbury;robbaylesbury;no;UK_Butler_Rob.jpeg;m;19.06.1967;no;Rob;Butler;Con;Conservative;UK;100;100;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4831;UK_Byrne_Ian;ianbyrne4westderby;ianbyrne4westderby;no;UK_Byrne_Ian.jpeg;m;10.05.1972;no;Ian;Byrne;Lab;Labour;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+1171;UK_Byrne_Liam;liambyrnemp;liambyrnemp;no;UK_Byrne_Liam.jpeg;m;02.10.1970;no;Liam;Byrne;Lab;Labour;UK;250;250;True;0;True;TRUE;15.07.2004;NA;TRUE
+4389;UK_Cadbury_Ruth;ruthcadbury;ruthcadbury;no;UK_Cadbury_Ruth.jpeg;f;14.05.1959;no;Ruth;Cadbury;Lab;Conservative;UK;42;42;True;0;True;TRUE;07.05.2015;NA;TRUE
+4086;UK_Cairns_Alun;aluncairns;aluncairns;no;UK_Cairns_Alun.jpeg;m;30.07.1970;no;Alun;Cairns;Con;Scottish National Party;UK;56;56;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4770;UK_Callaghan_Amy;amycallaghansnp;amycallaghansnp;no;UK_Callaghan_Amy.jpeg;f;01.01.1995;no;Amy;Callaghan;SNP;Scottish National Party;UK;171;171;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4412;UK_Cameron_Lisa;drlisacameron;lisacameronmp1;new_name;UK_Cameron_Lisa.jpeg;f;08.04.1972;no;Lisa;Cameron;SNP;Labour;UK;2;2;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+529;UK_Campbell_Alan;;;;UK_Campbell_Alan.jpeg;m;08.07.1957;no;Alan;Campbell;Lab;Democratic Unionist Party;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+1409;UK_Campbell_Gregory;;;;UK_Campbell_Gregory.jpeg;m;15.02.1953;no;Gregory;Campbell;DUP;Labour;UK;NA;NA;;NA;;TRUE;07.06.2001;NA;TRUE
+4651;UK_Carden_Dan;dancardenmp;dancardenmp;no;UK_Carden_Dan.jpeg;m;14.05.1990;no;Dan;Carden;Lab;Liberal Democrat;UK;0;NA;True;0;False;TRUE;08.06.2017;NA;TRUE
+1442;UK_Carmichael_Alistair;alistair.carmichael;;private;UK_Carmichael_Alistair.jpeg;m;15.07.1965;no;Alistair;Carmichael;LD;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;NA;TRUE
+4791;UK_Carter_Andy;mrandycarter;mrandycarter;no;UK_Carter_Andy.jpeg;m;01.01.1974;no;Andy;Carter;Con;Conservative;UK;300;300;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4519;UK_Cartlidge_James;jamescartlidgemp;jamescartlidgemp;no;UK_Cartlidge_James.jpeg;m;30.04.1974;no;James;Cartlidge;Con;Conservative;UK;69;69;True;0;True;TRUE;07.05.2015;NA;TRUE
+288;UK_Cash_William;;;;UK_Cash_William.jpeg;m;10.05.1940;no;William;Cash;Con;Conservative;UK;NA;NA;;NA;;TRUE;03.05.1984;30.05.2024;TRUE
+4865;UK_Cates_Miriam;miriamcates_mp;miriamcates_mp;no;UK_Cates_Miriam.jpeg;f;23.08.1982;no;Miriam;Cates;Con;Conservative;UK;68;68;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4492;UK_Caulfield_Maria;mccaulfield;mccaulfield;no;UK_Caulfield_Maria.jpeg;f;06.08.1973;no;Maria;Caulfield;Con;Conservative;UK;248;248;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4481;UK_Chalk_Alex;chalk4cheltenham;chalk4cheltenham;no;UK_Chalk_Alex.jpeg;m;08.08.1976;no;Alex;Chalk;Con;Liberal Democrat;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4765;UK_Chamberlain_Wendy;wendychambld;wendychambld;no;UK_Chamberlain_Wendy.jpeg;f;20.12.1976;no;Wendy;Chamberlain;LD;Labour;UK;94;94;True;0;True;TRUE;12.12.2019;NA;TRUE
+4267;UK_Champion_Sarah;;;;UK_Champion_Sarah.jpeg;f;10.07.1969;no;Sarah;Champion;Lab;Scottish National Party;UK;NA;NA;;NA;;TRUE;29.11.2012;NA;TRUE
+4402;UK_Chapman_Douglas;dougchapmansnp;dougchapmansnp;no;UK_Chapman_Douglas.jpeg;m;05.01.1955;no;Douglas;Chapman;SNP;Labour;UK;276;276;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4610;UK_Charalambous_Bambos;bambosmp;bambosmp;no;UK_Charalambous_Bambos.jpeg;m;02.12.1967;no;Bambos;Charalambous;Lab;Scottish National Party;UK;51;51;True;0;True;TRUE;08.06.2017;NA;TRUE
+4419;UK_Cherry_Joanna;;;;UK_Cherry_Joanna.jpeg;f;01.01.1966;no;Joanna;Cherry;SNP;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+3987;UK_Chishti_Rehman;rehmanchishtimp;rehmanchishtimp;no;UK_Chishti_Rehman.jpeg;m;04.10.1978;yes;Rehman;Chishti;Con;Conservative;UK;650;650;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+242;UK_Chope_Christopher;;;;UK_Chope_Christopher.jpeg;m;19.05.1947;no;Christopher;Chope;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4380;UK_Churchill_Jo;jo_churchill4;jo_churchill4;no;UK_Churchill_Jo.jpeg;f;18.03.1964;no;Jo;Churchill;Con;Labour;UK;46;46;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4822;UK_Clark_Feryal;feryal4enfieldnorth;feryal4enfieldnorth;no;UK_Clark_Feryal.jpeg;f;06.01.1979;no;Feryal;Clark;Lab;Conservative;UK;3;3;True;0;True;TRUE;12.12.2019;NA;TRUE
+1578;UK_Clark_Greg;;;;UK_Clark_Greg.jpeg;m;28.08.1967;no;Greg;Clark;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4655;UK_Clarke_Simon;simon.clarke.mp;simon.clarke.mp;no;UK_Clarke_Simon.jpeg;m;28.09.1984;no;Simon;Clarke;Con;Conservative;UK;0;NA;True;0;False;TRUE;08.06.2017;30.05.2024;TRUE
+4756;UK_Clarke_Theo;;;;UK_Clarke_Theo.jpeg;m;01.01.1985;no;Theo;Clarke;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4835;UK_Clarke-Smith_Brendan;brendanclarkesmith;brendanclarkesmith;no;UK_Clarke-Smith_Brendan.jpeg;m;17.08.1980;no;Brendan;Clarke-Smith;Con;Conservative;UK;244;244;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4819;UK_Clarkson_Chris;chrisclarksonmp;chrisclarksonmp;no;UK_Clarkson_Chris.jpeg;m;12.11.1982;no;Chris;Clarkson;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+4366;UK_Cleverly_James;jamescleverly;jamescleverly;no;UK_Cleverly_James.jpeg;m;04.09.1969;yes;James;Cleverly;Con;Conservative;UK;55;55;True;0;True;TRUE;07.05.2015;NA;TRUE
+249;UK_Clifton-Brown_Geoffrey;geoffreycliftonbrown;geoffreycliftonbrown;no;UK_Clifton-Brown_Geoffrey.jpeg;m;15.03.1953;no;Geoffrey;Clifton-Brown;Con;Conservative;UK;23;23;True;0;True;TRUE;09.04.1992;NA;TRUE
+4098;UK_Coffey_Therese;theresecoffey;theresecoffey;no;UK_Coffey_Therese.jpeg;f;18.11.1971;no;Therese;Coffey;Con;Conservative;UK;6;6;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4775;UK_Colburn_Elliot;elliotcolburn;elliotcolburn;no;UK_Colburn_Elliot.jpeg;m;06.08.1992;no;Elliot;Colburn;Con;Conservative;UK;504;504;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3986;UK_Collins_Damian;damiancollins4mp;damiancollins4mp;no;UK_Collins_Damian.jpeg;m;04.02.1974;no;Damian;Collins;Con;Liberal Democrat;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4769;UK_Cooper_Daisy;daisycooperstalbans;daisycooperstalbans;no;UK_Cooper_Daisy.jpeg;f;01.01.1981;no;Daisy;Cooper;LD;Labour;UK;230;230;True;0;True;TRUE;12.12.2019;NA;TRUE
+1538;UK_Cooper_Rosie;;;;UK_Cooper_Rosie.jpeg;f;05.09.1950;no;Rosie;Cooper;Lab;Labour;UK;NA;NA;;NA;;TRUE;05.05.2005;01.12.2022;FALSE
+420;UK_Cooper_Yvette;yvetteforlabour;yvetteforlabour;no;UK_Cooper_Yvette.jpeg;f;20.03.1969;no;Yvette;Cooper;Lab;Independent;UK;0;NA;True;0;False;TRUE;01.05.1997;NA;TRUE
+185;UK_Corbyn_Jeremy;jeremycorbyn;jeremycorbyn;no;UK_Corbyn_Jeremy.jpeg;m;26.05.1949;no;Jeremy;Corbyn;Ind;Conservative;UK;279;279;True;0;True;TRUE;09.06.1983;NA;TRUE
+4439;UK_Costa_Alberto;;;;UK_Costa_Alberto.jpeg;m;13.11.1971;no;Alberto;Costa;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4589;UK_Courts_Robert;robertcourts;robertcourts;no;UK_Courts_Robert.jpeg;m;21.10.1978;no;Robert;Courts;Con;Conservative;UK;51;51;True;0;True;TRUE;20.10.2016;30.05.2024;TRUE
+4806;UK_Coutinho_Claire;clairecoutinho;clairecoutinho;no;UK_Coutinho_Claire.jpeg;f;08.07.1985;yes;Claire;Coutinho;Con;Scottish National Party;UK;55;55;True;0;True;TRUE;12.12.2019;NA;TRUE
+4465;UK_Cowan_Ronnie;;;;UK_Cowan_Ronnie.jpeg;m;06.09.1959;no;Ronnie;Cowan;SNP;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+1508;UK_Cox_Geoffrey;geoffreycoxqc;geoffreycoxqc;no;UK_Cox_Geoffrey.jpeg;m;30.04.1960;no;Geoffrey;Cox;Con;Independent;UK;0;NA;True;0;False;TRUE;05.05.2005;NA;TRUE
+4368;UK_Coyle_Neil;coyleneilmp;coyleneilmp;no;UK_Coyle_Neil.jpeg;m;30.12.1978;no;Neil;Coyle;Ind;Conservative;UK;6;6;True;0;True;TRUE;07.05.2015;NA;TRUE
+1554;UK_Crabb_Stephen;steve_crabb;steve_crabb;no;UK_Crabb_Stephen.jpeg;m;20.01.1973;no;Stephen;Crabb;Con;Scottish National Party;UK;3;3;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4469;UK_Crawley_Angela;angela.crawley.mp;;private;UK_Crawley_Angela.jpeg;f;01.01.1987;no;Angela;Crawley;SNP;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4088;UK_Creasy_Stella;stellacreasy;stellacreasy;no;UK_Creasy_Stella.jpeg;f;05.04.1977;no;Stella;Creasy;Lab;Conservative;UK;847;847;True;0;True;TRUE;06.05.2010;NA;TRUE
+4859;UK_Crosbie_Virginia;virginiacrosbiemp;virginiacrosbiemp;no;UK_Crosbie_Virginia.jpeg;f;12.12.1966;no;Virginia;Crosbie;Con;Conservative;UK;430;430;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3950;UK_Crouch_Tracey;traceycrouchofficial;traceycrouchofficial;no;UK_Crouch_Tracey.jpeg;f;24.07.1975;no;Tracey;Crouch;Con;Labour;UK;167;167;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+1406;UK_Cruddas_Jon;;;;UK_Cruddas_Jon.jpeg;m;07.04.1962;no;Jon;Cruddas;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+181;UK_Cryer_John;;;;UK_Cryer_John.jpeg;m;11.04.1964;no;John;Cryer;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4391;UK_Cummins_Judith;;;;UK_Cummins_Judith.jpeg;f;26.06.1967;no;Judith;Cummings;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4122;UK_Cunningham_Alex;alexcunningham_mp;alexcunningham_mp;no;UK_Cunningham_Alex.jpeg;m;01.05.1955;no;Alex;Cunningham;Lab;Labour;UK;69;69;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4698;UK_Daby_Janet;janetdaby;janetdaby;no;UK_Daby_Janet.jpeg;f;15.12.1970;yes;Janet;Daby;Lab;Conservative;UK;4;4;True;0;True;TRUE;14.06.2018;NA;TRUE
+4981;UK_Dalton_Ashley;ashleydalton_mp;ashleydalton_mp;no;UK_Daltton_Ashley.jpeg;f;10.01.1965;no;Ashley;Dalton;Lab;Labour;UK;NA;NA;;NA;;NA;09.02.2023;30.05.2024;FALSE
+4854;UK_Daly_James;jamesdalymp;jamesdalymp;no;UK_Daly_James.jpeg;m;01.04.1982;no;James;Daly;Con;Liberal Democrat;UK;194;194;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+188;UK_Davey_Ed;edwardjdavey;edwardjdavey;no;UK_Davey_Ed.jpeg;m;25.12.1965;no;Ed;Davey;LD;Labour;UK;44;44;True;0;True;TRUE;08.06.2017;NA;TRUE
+1398;UK_David_Wayne;;;;UK_David_Wayne.jpeg;m;01.07.1957;no;Wayne;David;Lab;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+1545;UK_Davies_David;davidtcdavies;davidtcdavies;new_name;UK_Davies_David.jpeg;m;27.07.1970;no;David;Davies;Con;Labour  Co-op ;UK;273;273;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4850;UK_Davies_Gareth;garethdaviesmp;garethdaviesmp;no;UK_Davies_Gareth.jpeg;m;31.03.1984;no;Gareth;Davies;Con;Conservative;UK;120;120;True;0;True;TRUE;12.12.2019;NA;TRUE
+155;UK_Davies_Geraint;geraint_davies_mp;geraint_davies_mp;no;UK_Davies_Geraint.jpeg;m;03.05.1960;no;Geraint;Davies;Lab;Conservative;UK;71;71;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4476;UK_Davies_James;jamesdaviesvoc;jamesdaviesvoc;no;UK_Davies_James.jpeg;m;27.02.1980;no;James;Davies;Con;Conservative;UK;253;253;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4513;UK_Davies_Mims;mimsdavies;mimsdaviesmp;no;UK_Davies_Mims.jpeg;f;04.06.1975;no;Mims;Davies;Con;Labour;UK;147;147;True;0;True;TRUE;07.05.2015;NA;TRUE
+1565;UK_Davies_Philip;philipdaviesforshipley;philipdaviesforshipley;no;UK_Davies_Philip.jpeg;m;05.01.1972;no;Philip;Davies;Con;Conservative;UK;15;15;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4849;UK_Davies-Jones_Alex;alexdaviesjonesmp;alexdaviesjonesmp;no;UK_Davies-Jones_Alex.jpeg;f;05.04.1989;no;Alex;Davies-Jones;Lab;Conservative;UK;328;328;True;0;True;TRUE;12.12.2019;NA;TRUE
+373;UK_Davis_David;daviddavis_mp;daviddavis_mp;no;UK_Davis_David.jpeg;m;23.12.1948;no;David;Davis;Con;Conservative;UK;36;36;True;0;True;TRUE;10.07.2008;NA;TRUE
+4737;UK_Davison_Dehenna;dehennadavison;dehennadavison;no;UK_Davison_Dehenna.jpeg;f;27.07.1993;no;Dehenna;Davison;Con;Scottish National Party;UK;133;133;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4488;UK_Day_Martyn;martyndaysnp;martyndaysnp;no;UK_Day_Martyn.jpeg;m;01.01.1971;no;Martyn;Day;SNP;Labour;UK;153;153;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4433;UK_Debbonaire_Thangam;thangamdebbonaire;thangamdebbonairemp;new_name;UK_Debbonaire_Thangam.jpeg;f;03.08.1966;yes;Thangam;Debbonaire;Lab;Labour;UK;34;34;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4676;UK_deCordova_Marsha;marshadecordova_;marshadecordova_;no;UK_deCordova_Marsha.jpeg;f;23.01.1976;yes;Marsha;deCordova;Lab;Labour;UK;304;304;True;0;True;TRUE;08.06.2017;NA;TRUE
+4008;UK_Dinenage_Caroline;caroline4gosport;caroline4gosport;no;UK_Dinenage_Caroline.jpeg;f;28.10.1971;no;Caroline;Dinenage;Con;Conservative;UK;642;642;True;0;True;TRUE;06.05.2010;NA;TRUE
+4816;UK_Dines_Sarah;dinesfordales;dinesfordales;no;UK_Dines_Sarah.jpeg;f;27.05.1965;no;Sarah;Dines;Con;Conservative;UK;316;316;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4976;UK_Dixon_Samantha;samdixonmp;samdixonmp;no;UK_Dixon_Samantha.jpeg;f;23.09.1965;no;Samantha;Dixon;Lab;Labour;UK;NA;NA;;NA;;NA;01.12.2022;30.05.2024;FALSE
+1425;UK_Djanogly_Jonathan;j.djanogly;;deleted;UK_Djanogly_Jonathan.jpeg;m;03.06.1965;no;Jonathan;Djanogly;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4600;UK_Docherty_Leo;;;;UK_Docherty_Leo.jpeg;m;01.01.1976;no;Leo;Docherty;Con;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;30.05.2024;TRUE
+4374;UK_Docherty-Hughes_Martin;martindochertymp;martindochertymp;no;UK_Docherty-Hughes_Martin.jpeg;m;21.01.1971;no;Martin;Docherty-Hughes;SNP;Conservative;UK;84;84;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4657;UK_Dodds_Anneliese;anneliesedodds;anneliesedodds;no;UK_Dodds_Anneliese.jpeg;f;16.03.1978;no;Anneliese;Dodds;Lab;Scottish National Party;UK;23;23;True;0;True;TRUE;08.06.2017;NA;TRUE
+650;UK_Donaldson_Jeffrey;;;;UK_Donaldson_Jeffrey.jpeg;m;07.12.1962;no;Jeffrey;Donaldson;DUP;Democratic Unionist Party;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4530;UK_Donelan_Michelle;michellechippenham;michellechippenham;no;UK_Donelan_Michelle.jpeg;f;08.04.1984;no;Michelle;Donelan;Con;Democratic Unionist Party;UK;37;37;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4736;UK_Doogan_Dave;dave_doogan_mp;dave_doogan_snp;changed_name;UK_Doogan_Dave.jpeg;m;04.03.1973;no;Dave;Doogan;SNP;Conservative;UK;14;14;True;0;True;TRUE;12.12.2019;NA;TRUE
+4740;UK_Dorans_Allan;allandoranssnp;allandoranssnp;no;UK_Dorans_Allan.jpeg;m;30.07.1955;no;Allan;Dorans;SNP;Scottish National Party;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+1481;UK_Dorries_Nadine;nadinedorries;nadinedorries;no;UK_Dorries_Nadine.jpeg;f;21.05.1957;no;Nadine;Dorries;Con;Scottish National Party;UK;104;104;True;0;True;TRUE;05.05.2005;29.08.2023;FALSE
+4452;UK_Double_Steve;;;;UK_Double_Steve.jpeg;m;19.12.1966;no;Steve;Double;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4264;UK_Doughty_Stephen;sdoughtymp;sdoughtymp;no;UK_Doughty_Stephen.jpeg;m;15.04.1980;no;Stephen;Doughty;Lab;Conservative;UK;288;288;True;0;True;TRUE;15.11.2012;NA;TRUE
+4397;UK_Dowd_Peter;peter.dowd.315;peter.dowd.315;no;UK_Dowd_Peter.jpeg;m;20.06.1957;no;Peter;Dowd;Lab;Labour  Co-op ;UK;0;NA;True;0;False;TRUE;07.05.2015;NA;TRUE
+4441;UK_Dowden_Oliver;oliverdowden.mp;oliverdowden.mp;no;UK_Dowden_Oliver.jpeg;m;01.08.1978;no;Oliver;Dowden;Con;Labour;UK;73;73;True;0;True;TRUE;07.05.2015;NA;TRUE
+4065;UK_Doyle-Price_Jackie;jackiethurrock;jackiethurrock;no;UK_Doyle-Price_Jackie.jpeg;f;05.08.1969;no;Jackie;Doyle-Price;Con;Conservative;UK;6;6;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4132;UK_Drax_Richard;;;;UK_Drax_Richard.jpeg;m;29.01.1958;no;Richard;Drax;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+3913;UK_Dromey_Jack;;;;UK_Dromey_Jack.jpeg;m;29.09.1943;no;Jack;Dromey;Lab;Labouor;UK;NA;NA;;NA;;TRUE;06.05.2010;07.01.2022;FALSE
+4459;UK_Drummond_Flick;flickdrummond_meonvalley;;private;UK_Drummond_Flick.jpeg;m;16.06.1962;no;Flick;Drummond;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+1559;UK_Duddridge_James;james.duddridge;james.duddridge;no;UK_Duddridge_James.jpeg;m;26.08.1971;no;James;Duddridge;Con;Conservative;UK;7;7;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4616;UK_Duffield_Rosie;rosieduffieldmp_official;rosieduffieldmp_official;no;UK_Duffield_Rosie.jpeg;f;01.07.1971;no;Rosie;Duffield;Lab;Conservative;UK;80;80;True;0;True;TRUE;08.06.2017;NA;TRUE
+4606;UK_Duguid_David;davidduguidmp;davidduguidmp;no;UK_Duguid_David.jpeg;m;01.01.1970;no;David;Duguid;Con;Labour;UK;9;9;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+152;UK_Duncan-Smith_Iain;iain_duncan_smith_mp;iain_duncan_smith_mp;no;UK_Duncan-Smith_Iain.jpeg;m;09.04.1954;no;Iain;Duncan-Smith;Con;Conservative;UK;74;74;True;0;True;TRUE;09.04.1992;NA;TRUE
+1542;UK_Dunne_Philip;;;;UK_Dunne_Philip.jpeg;m;14.08.1958;no;Philip;Dunne;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4995;UK_Sarah_Dyke;;cllrsarahdyke;no;UK_Dyke_Sarah.jpeg;f;01.11.1971;no;Sarah;Dyke;LD;Liberal Democrat;UK;0;NA;True;0;False;TRUE;20.07.2023;30.05.2024;FALSE
+491;UK_Eagle_Angela;;;;UK_Eagle_Angela.jpeg;f;17.02.1961;no;Angela;Eagle;Lab;Conservative;UK;NA;NA;;NA;;TRUE;09.04.1992;NA;TRUE
+483;UK_Eagle_Maria;;;;UK_Eagle_Maria.jpeg;f;17.02.1961;no;Maria;Eagle;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4846;UK_Eastwood_Colum;columeastwood;columeastwood;no;UK_Eastwood_Colum.jpeg;m;30.04.1983;no;Colum;Eastwood;SDLP;Social Democratic & Labour Party;UK;403;403;True;0;True;TRUE;12.12.2019;NA;TRUE
+4807;UK_Eastwood_Mark;markeastwoodmp;markeastwoodmp;no;UK_Eastwood_Mark.jpeg;m;14.03.1971;no;Mark;Eastwood;Con;Social Democratic & Labour Party;UK;144;144;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3943;UK_Edwards_Jonathan;jonathanedwardsmp;joni_eds15;new_name;UK_Edwards_Jonathan.jpeg;m;26.04.1976;no;Jonathan;Edwards;Ind;Conservative;UK;256;256;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4808;UK_Edwards_Ruth;ruthedwardsrushcliffe;ruthedwardsrushcliffe;no;UK_Edwards_Ruth.jpeg;f;11.05.1984;no;Ruth;Edwards;Con;Independent;UK;254;254;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+5001;UK_Sarah_Edwards;sarahfortamworth;sarahfortamworth;no;UK_Edwards_Sarah.jpeg;f;17.06.1988;no;Sarah;Edwards;Lab;Labour;UK;132;132;True;0;True;TRUE;19.10.2023;30.05.2024;FALSE
+165;UK_Efford_Clive;;;;UK_Efford_Clive.jpeg;m;10.07.1958;no;Clive;Efford;Lab;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4127;UK_Elliott_Julie;julie_elliott_mp;julie_elliott_mp;no;UK_Elliott_Julie.jpeg;f;29.07.1963;no;Julie;Elliott;Lab;Labour;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4116;UK_Ellis_Michael;;;;UK_Ellis_Michael.jpeg;m;13.10.1967;no;Michael;Ellis;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+1487;UK_Ellwood_Tobias;tobiasellwoodmp;rthon_tobiasellwood;deleted;UK_Ellwood_Tobias.jpeg;m;12.08.1966;no;Tobias;Ellwood;Con;Conservative;UK;72;72;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4572;UK_Elmore_Chris;chriselmoremp;chriselmoremp;no;UK_Elmore_Chris.jpeg;m;23.12.1983;no;Chris;Elmore;Lab;Independent;UK;126;126;True;0;True;TRUE;05.05.2016;NA;TRUE
+4795;UK_Elphicke_Natalie;;;;UK_Elphicke_Natalie.jpeg;f;01.11.1970;no;Natalie;Elphicke;Con;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4870;UK_Eshalomi_Florence;queenflo1809;queenflo1809;no;UK_Eshalomi_Florence.jpeg;f;18.09.1980;yes;Florence;Eshalomi;Lab;Conservative;UK;69;69;True;0;True;TRUE;12.12.2019;NA;TRUE
+4061;UK_Esterson_Bill;billestersonmp;billestersonmp;no;UK_Esterson_Bill.jpeg;m;27.10.1966;no;Bill;Esterson;Lab;Labour  Co-op ;UK;22;22;True;0;True;TRUE;06.05.2010;NA;TRUE
+3934;UK_Eustice_George;georgeeusticemp;georgeeusticemp;no;UK_Eustice_George.jpeg;m;28.09.1971;no;George;Eustice;Con;Labour;UK;2;2;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4040;UK_Evans_Chris;;;;UK_Evans_Chris.jpeg;m;07.07.1976;no;Chris;Evans;Lab;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4781;UK_Evans_Luke;drlukeevansmp;drlukeevansmp;new_name;UK_Evans_Luke.jpeg;m;10.01.1983;no;Luke;Evans;Con;Labour  Co-op ;UK;173;173;True;0;True;TRUE;12.12.2019;NA;TRUE
+474;UK_Evans_Nigel;nigelmp;rt_hon_nigel_evans;new_name;UK_Evans_Nigel.jpeg;m;10.11.1957;no;Nigel;Evans;Con;Conservative;UK;265;265;True;0;True;TRUE;09.04.1992;30.05.2024;TRUE
+1198;UK_Evennett_David;videvennett12fe;videvennett12fe;no;UK_Evennett_David.jpeg;m;03.06.1949;no;David;Evennett;Con;Conservative;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4836;UK_Everitt_Ben;beneverittmk;beneverittmk;no;UK_Everitt_Ben.jpeg;m;22.11.1979;no;Ben;Everitt;Con;Conservative;UK;231;231;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+280;UK_Fabricant_Michael;mike_fabricant;mike_fabricant;no;UK_Fabricant_Michael.jpeg;m;12.06.1950;no;Michael;Fabricant;Con;Conservative;UK;107;107;True;0;True;TRUE;09.04.1992;30.05.2024;TRUE
+4826;UK_Farris_Laura;laura_farrismp;laura_farris;new_name;UK_Farris_Laura.jpeg;f;13.06.1978;no;Laura;Farris;Con;Conservative;UK;28;28;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+1591;UK_Farron_Tim;tim_farron;tim_farron;no;UK_Farron_Tim.jpeg;m;27.05.1970;no;Tim;Farron;LD;Conservative;UK;22;22;True;0;True;TRUE;05.05.2005;NA;TRUE
+4856;UK_Farry_Stephen;mrfarry;mrfarry;no;UK_Farry_Stephen.jpeg;m;22.04.1971;no;Stephen;Farry;Alliance;Liberal Democrat;UK;2;2;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4744;UK_Fell_Simon;simonrjfell;simonrjfell;no;UK_Fell_Simon.jpeg;m;09.02.1981;no;Simon;Fell;Con;Alliance;UK;368;368;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4440;UK_Fellows_Marion;marionfellowsmp;marionfellowssnp;no;UK_Fellows_Marion.jpeg;f;05.05.1949;no;Marion;Fellows;SNP;Conservative;UK;52;52;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4386;UK_Ferrier_Margaret;;;;UK_Ferrier_Margaret.jpeg;f;01.01.1960;no;Margaret;Ferrier;Ind;Scottish National Party;UK;NA;NA;;NA;;TRUE;12.12.2019;01.08.2023;FALSE
+4823;UK_Finucane_John;john_finucanemp;john_finucanemp;no;UK_Finucane_John.jpeg;m;01.01.1943;no;John;Finucane;SF;Independent;UK;210;210;True;0;True;TRUE;12.12.2019;NA;TRUE
+4936;UK_Firth_Anna;annafirthmp;annafirthmp;no;UK_Firth_Anna.jpeg;f;01.06.1966;no;Anna;Firth;Con;Sinn Fein;UK;4;4;True;0;True;TRUE;03.02.2022;30.05.2024;TRUE
+4378;UK_Fletcher_Colleen;nick.fletchermp;nick.fletchermp;no;UK_Fletcher_Colleen.jpeg;f;23.11.1954;no;Colleen;Fletcher;Lab;Conservative;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4834;UK_Fletcher_Katherine;katherinefletchermp;;private;UK_Fletcher_Katherine.jpeg;f;01.01.1976;no;Katherine;Fletcher;Con;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4774;UK_Fletcher_Mark;markfletchermp;markfletchermp;no;UK_Fletcher_Mark.jpeg;m;29.09.1985;no;Mark;Fletcher;Con;Conservative;UK;63;63;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4832;UK_Fletcher_Nick;;;;UK_Fletcher_Nick.jpeg;m;15.07.1972;no;Nick;Fletcher;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4735;UK_Flynn_Stephen;stephenflynnsnp;stephenflynnsnp;no;UK_Flynn_Stephen.jpeg;m;13.10.1988;no;Stephen;Flynn;SNP;Conservative;UK;23;23;True;0;True;TRUE;12.12.2019;NA;TRUE
+4942;UK_Foord_Richard;;;;UK_Foord_Richard.jpeg;m;16.02.1944;no;Richard;Foord;LD;Scottish National Party;UK;NA;NA;;NA;;TRUE;23.06.2022;30.05.2024;FALSE
+4674;UK_Ford_Vicky;vickyfordmp;vickyfordmp;no;UK_Ford_Vicky.jpeg;f;21.09.1967;no;Vicky;Ford;Con;Liberal Democrat;UK;62;62;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4451;UK_Foster_Kevin;;;;UK_Foster_Kevin.jpeg;m;31.12.1978;no;Kevin;Foster;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4034;UK_Fovargue_Yvonne;;;;UK_Fovargue_Yvonne.jpeg;f;29.11.1956;no;Yvonne;Fovargue;Lab;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+223;UK_Fox_Liam;drliamfox;drliamfox;no;UK_Fox_Liam.jpeg;m;22.09.1961;no;Liam;Fox;Con;Labour;UK;143;143;True;0;True;TRUE;09.04.1992;30.05.2024;TRUE
+4491;UK_Foxcroft_Vicky;vfoxcroft;vfoxcroft;no;UK_Foxcroft_Vicky.jpeg;f;09.03.1977;no;Vicky;Foxcroft;Lab;Conservative;UK;8;8;True;0;True;TRUE;07.05.2015;NA;TRUE
+1444;UK_Francois_Mark;markfrancoisofficial;markfrancoisofficial;no;UK_Francois_Mark.jpeg;m;14.08.1965;no;Mark;Francois;Con;Labour;UK;0;NA;True;0;False;TRUE;07.06.2001;NA;TRUE
+4517;UK_Frazer_Lucy;;;;UK_Frazer_Lucy.jpeg;f;17.05.1972;no;Lucy;Frazer;Con;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4020;UK_Freeman_George;georgewfreeman;georgewfreeman;no;UK_Freeman_George.jpeg;m;12.07.1967;no;George;Freeman;Con;Conservative;UK;236;236;True;0;True;TRUE;06.05.2010;NA;TRUE
+4004;UK_Freer_Mike;;;;UK_Freer_Mike.jpeg;m;29.05.1960;no;Mike;Freer;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4932;UK_French_Louie;louiefrenchbexley;louiefrenchbexley;no;UK_French_Louie.jpeg;m;14.02.1988;no;Louie;French;Con;Conservative;UK;277;277;True;0;True;TRUE;02.12.2021;NA;TRUE
+3912;UK_Fuller_Richard;;;;UK_Fuller_Richard.jpeg;m;30.05.1962;no;Richard;Fuller;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+4571;UK_Furniss_Gill;gillfurniss;gillfurniss;no;UK_Furniss_Gill.jpeg;f;14.03.1957;no;Gill;Furniss;Lab;Conservative;UK;2;2;True;0;True;TRUE;05.05.2016;NA;TRUE
+4446;UK_Fysh_Marcus;marcusfysh;marcusfysh;no;UK_Fysh_Marcus.jpeg;m;01.01.1970;no;Marcus;Fysh;Con;Conservative;UK;1;1;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+87;UK_Gale_Roger;;;;UK_Gale_Roger.jpeg;m;20.08.1943;no;Roger;Gale;Con;Labour;UK;NA;NA;;NA;;TRUE;09.06.1983;NA;TRUE
+146;UK_Gardiner_Barry;barrygardinerbrentnorth;barrygardinerbrentnorth;no;UK_Gardiner_Barry.jpeg;m;10.03.1957;no;Barry;Gardiner;Lab;Conservative;UK;0;NA;True;0;False;TRUE;01.05.1997;NA;TRUE
+4074;UK_Garnier_Mark;;;;UK_Garnier_Mark.jpeg;m;26.02.1963;no;Mark;Garnier;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4460;UK_Ghani_Nusrat;nus_ghani;nus_ghani;no;UK_Ghani_Nusrat.jpeg;f;01.09.1972;yes;Nusrat;Ghani;Con;Labour;UK;105;105;True;0;True;TRUE;07.05.2015;NA;TRUE
+111;UK_Gibb_Nick;;;;UK_Gibb_Nick.jpeg;m;03.09.1960;no;Nick;Gibb;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4435;UK_Gibson_Patricia;patriciagibsonsmp;patriciagibsonsmp;no;UK_Gibson_Patricia.jpeg;f;12.05.1968;no;Patricia;Gibson;SNP;Conservative;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4754;UK_Gibson_Peter;gibbo4darlo;gibbo4darlo;no;UK_Gibson_Peter.jpeg;m;22.05.1975;no;Peter;Gibson;Con;Conservative;UK;146;146;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4817;UK_Gideon_Jo;jogideon;jogideon;no;UK_Gideon_Jo.jpeg;f;07.11.1952;no;Jo;Gideon;Con;Scottish National Party;UK;644;644;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+1416;UK_Gildernew_Michelle;michellegildernewmp;michellegildernewmp;no;UK_Gildernew_Michelle.jpeg;f;28.03.1970;no;Michelle;Gildernew;SF;Conservative;UK;200;200;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4633;UK_Girvan_Paul;paulgirvanmp;paulgirvanmp;no;UK_Girvan_Paul.jpeg;m;06.07.1963;no;Paul;Girvan;DUP;Conservative;UK;0;NA;True;0;False;TRUE;08.06.2017;30.05.2024;TRUE
+4051;UK_Glen_John;johnglenuk;johnglenuk;no;UK_Glen_John.jpeg;m;01.04.1974;no;John;Glen;Con;Sinn Fein;UK;79;79;True;0;True;TRUE;06.05.2010;NA;TRUE
+4126;UK_Glindon_Mary;;;;UK_Glindon_Mary.jpeg;f;13.01.1957;no;Mary;Glindon;Lab;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+1562;UK_Goodwill_Robert;;;;UK_Goodwill_Robert.jpeg;m;31.12.1956;no;Robert;Goodwill;Con;Democratic Unionist Party;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+1571;UK_Gove_Michael;michael.gove.surreyheath;michael.gove.surreyheath;;UK_Gove_Michael.jpeg;m;26.08.1967;no;Michael;Gove;Con;Conservative;UK;32;32;True;0;True;TRUE;13.05.2025;30.05.2024;FALSE
+4432;UK_Grady_Patrick;;;;UK_Grady_Patrick.jpeg;m;05.02.1980;no;Patrick;Grady;Ind;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+3990;UK_Graham_Richard;;;;UK_Graham_Richard.jpeg;m;04.04.1958;no;Richard;Graham;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4018;UK_Grant_Helen;helengrantmp;helengrantmp;no;UK_Grant_Helen.jpeg;f;28.09.1961;yes;Helen;Grant;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+4466;UK_Grant_Peter;;;;UK_Grant_Peter.jpeg;m;12.10.1960;no;Peter;Grant;SNP;Independent;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+261;UK_Gray_James;;;;UK_Gray_James.jpeg;m;07.11.1954;no;James;Gray;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4365;UK_Gray_Neil;neil_graysnp;neil_graysnp;no;UK_Gray_Neil.jpeg;m;16.03.1986;no;Neil ;Gray;SNP;Scottish National Party;UK;168;168;True;0;True;TRUE;07.05.2015;24.03.2021;FALSE
+1413;UK_Grayling_Chris;;;;UK_Grayling_Chris.jpeg;m;01.04.1962;no;Chris;Grayling;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4398;UK_Green_Chris;chrisgreen4boltonwest;chrisgreen4boltonwest;no;UK_Green_Chris.jpeg;m;12.08.1973;no;"
+Chris";Green;Con;Scottish National Party;UK;18;18;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+76;UK_Green_Damian;damiangreen;damiangreen;no;UK_Green_Damian.jpeg;m;17.01.1956;no;Damian;Green;Con;Conservative;UK;174;174;True;0;True;TRUE;01.05.1997;30.05.2024;TRUE
+4120;UK_Green_Kate;kate.green.su;kate.green.su;no;UK_Green_Kate.jpeg;f;02.05.1960;no;Kate;Green;Lab;Conservative;UK;18;18;True;0;True;TRUE;06.05.2010;10.11.2022;FALSE
+4918;UK_Green_Sarah;;;;UK_Green_Sarah.jpeg;f;25.10.1957;no;Sarah;Green;LD;Conservative;UK;NA;NA;;NA;;TRUE;17.06.2021;NA;TRUE
+4029;UK_Greenwood_Lilian;liliangreenwood;;private;UK_Greenwood_Lilian.jpeg;f;26.03.1966;no;Lilian;Greenwood;Lab;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4400;UK_Greenwood_Margaret;;;;UK_Greenwood_Margaret.jpeg;f;14.03.1959;no;Margaret;Greenwood;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4874;UK_Griffith_Andrew;andrewgriffithmp;andrewgriffithmp;no;UK_Griffith_Andrew.jpeg;m;23.02.1971;no;Andrew;Griffith;Con;Liberal Democrat;UK;191;191;True;0;True;TRUE;12.12.2019;NA;TRUE
+1541;UK_Griffith_Nia;niagriffithmp;niagriffithllanelli;new_name;UK_Griffith_Nia.jpeg;f;04.12.1956;no;Nia;Griffith;Lab;Labour;UK;67;67;True;0;True;TRUE;05.05.2005;NA;TRUE
+4843;UK_Grundy_James;jamesgrundy_;jamesgrundy_;no;UK_Grundy_James.jpeg;m;08.12.1978;no;James;Grundy;Con;Labour;UK;30;30;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4814;UK_Gullis_Jonathan;jonathangullis;jonathangullis;no;UK_Gullis_Jonathan.jpeg;m;09.01.1990;no;Jonathan;Gullis;Con;Conservative;UK;7;7;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+1506;UK_Gwynne_Andrew;gwynnemp;gwynnemp;no;UK_Gwynne_Andrew.jpeg;m;04.06.1974;no;Andrew;Gwynne;Lab;Labour;UK;170;170;True;0;True;TRUE;05.05.2005;23.01.2026;TRUE
+4473;UK_Haigh_Louise;haigh.louise;haigh.louise;no;UK_Haigh_Louise.jpeg;f;22.07.1987;no;Louise;Haigh;Lab;Conservative;UK;53;53;True;0;True;TRUE;07.05.2015;NA;TRUE
+3985;UK_Halfon_Robert;halfon4harlow;halfon4harlow;no;UK_Halfon_Robert.jpeg;m;22.03.1969;no;Robert;Halfon;Con;Conservative;UK;49;49;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4450;UK_Hall_Luke;;;;UK_Hall_Luke.jpeg;m;08.07.1986;no;Luke;Hall;Con;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+415;UK_Hamilton_Fabian;fabianhamiltonmp;fabianhamiltonmp;no;UK_Hamilton_Fabian.jpeg;m;12.04.1955;no;Fabian;Hamilton;Lab;Labour;UK;0;NA;True;0;False;TRUE;01.05.1997;NA;TRUE
+4938;UK_Hamilton_Paulette;paulettehamiltonmp;paulettehamiltonmp;no;UK_Hamilton_Paulette.jpeg;f;23.11.1962;yes;Paulette;Hamilton;Lab;Conservative;UK;233;233;True;0;True;TRUE;03.03.2022;NA;TRUE
+1585;UK_Hammond_Stephen;stephen_hammond_mp;;deleted;UK_Hammond_Stephen.jpeg;m;04.02.1962;no;Stephen;Hammond;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4070;UK_Hancock_Matt;matthancockmp;matthancockofficial;new_name;UK_Hancock_Matt.jpeg;m;02.10.1978;no;Matt;Hancock;Ind;Labour;UK;133;133;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+1526;UK_Hands_Greg;greg.hands;greg.hands;no;UK_Hands_Greg.jpeg;m;14.11.1965;no;Greg;Hands;Con;Labour;UK;267;267;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4827;UK_Hanna_Claire;clairehannabelfast;clairehannabelfast;no;UK_Hanna_Claire.jpeg;f;19.06.1980;no;Claire;Hanna;SDLP;Conservative;UK;57;57;True;0;True;TRUE;12.12.2019;NA;TRUE
+4782;UK_Hanvey_Neale;neale.hanvey;neale.hanvey;no;UK_Hanvey_Neale.jpeg;m;28.12.1964;no;Neale;Hanvey;Alba;Alba Party;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+4645;UK_Hardy_Emma;emmahardymp;emmahardymp;no;UK_Hardy_Emma.jpeg;f;16.09.1980;no;Emma;Hardy;Lab;Conservative;UK;125;125;True;0;True;TRUE;08.06.2017;NA;TRUE
+150;UK_Harman_Harriet;;;;UK_Harman_Harriet.jpeg;f;30.07.1950;no;Harriet;Harman;Lab;Social Democratic & Labour Party;UK;NA;NA;;NA;;TRUE;28.10.1982;30.05.2024;TRUE
+1520;UK_Harper_Mark;;;;UK_Harper_Mark.jpeg;m;26.02.1970;no;Mark;Harper;Con;Alba Party;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4480;UK_Harris_Carolyn;carolynharrismp;carolynharrismp;no;UK_Harris_Carolyn.jpeg;f;18.09.1960;no;Carolyn;Harris;Lab;Labour;UK;140;140;True;0;True;TRUE;07.05.2015;NA;TRUE
+3948;UK_Harris_Rebecca;rebecca4castlepoint;rebecca4castlepoint;no;UK_Harris_Rebecca.jpeg;f;22.12.1967;no;Rebecca;Harris;Con;Labour;UK;293;293;True;0;True;TRUE;06.05.2010;NA;TRUE
+4593;UK_Harrison_Trudy;trudyharrisonmp;trudyharrisonmp;no;UK_Harrison_Trudy.jpeg;f;19.04.1976;no;Trudy;Harrison;Con;Conservative;UK;1;1;True;0;True;TRUE;23.02.2017;30.05.2024;TRUE
+4842;UK_Hart_Sally-Ann;sallyannhart1066;sallyannhart1066;no;UK_Hart_Sally-Ann.jpeg;f;06.03.1968;no;Sally-Ann;Hart;Con;Labour;UK;153;153;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3944;UK_Hart_Simon;simonhartmp;simonhartmp;no;UK_Hart_Simon.jpeg;m;15.08.1963;no;Simon;Hart;Con;Conservative;UK;4;4;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4510;UK_Hayes_Helen;helenhayes_;helenhayes_;no;UK_Hayes_Helen.jpeg;f;08.08.1974;no;Helen;Hayes;Lab;Conservative;UK;189;189;True;0;True;TRUE;07.05.2015;NA;TRUE
+350;UK_Hayes_John;;;;UK_Hayes_John.jpeg;m;23.06.1958;no;John;Hayes;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4636;UK_Hazzard_Chris;chris_hazzard_sf;chris_hazzard_sf;no;UK_Hazzard_Chris.jpeg;m;20.08.1984;no;Chris;Hazzard;SF;Conservative;UK;361;361;True;0;True;TRUE;08.06.2017;NA;TRUE
+69;UK_Heald_Oliver;;;;UK_Heald_Oliver.jpeg;m;15.12.1954;no;Oliver;Heald;Con;Labour;UK;NA;NA;;NA;;TRUE;09.04.1992;30.05.2024;TRUE
+400;UK_Healey_John;johnhealeymp;johnhealeymp;no;UK_Healey_John.jpeg;m;13.02.1960;no;John;Healey;Lab;Conservative;UK;90;90;True;0;True;TRUE;01.05.1997;NA;TRUE
+4528;UK_Heappey_James;jamesheappey;;private;UK_Heappey_James.jpeg;m;30.01.1981;no;James;Heappey;Con;Sinn Fein;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+3977;UK_Heaton-Harris_Chris;chhcalling;chhcalling;no;UK_Heaton-Harris_Chris.jpeg;m;28.11.1967;no;Chris;Heaton-Harris;Con;Conservative;UK;39;39;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4050;UK_Henderson_Gordon;;;;UK_Henderson_Gordon.jpeg;m;27.01.1948;no;Gordon;Henderson;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+473;UK_Hendrick_Mark;;;;UK_Hendrick_Mark.jpeg;m;02.11.1958;yes;Mark;Hendrick;Lab;Conservative;UK;NA;NA;;NA;;TRUE;23.11.2000;NA;TRUE
+4467;UK_Hendry_Drew;drewhendrysnp;drewhendrysnp;no;UK_Hendry_Drew.jpeg;m;21.05.1964;no;Drew;Hendry;SNP;Conservative;UK;137;137;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4794;UK_Henry_Darren;darrenhenrymp;darrenhenrybroxtowe;new_name;UK_Henry_Darren.jpeg;m;04.08.1968;yes;Darren;Henry;Con;Conservative;UK;75;75;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4833;UK_Higginbotham_Antony;antonyhig_mp;antonyhig_official;new_name;UK_Higginbotham_Antony.jpeg;m;01.01.1989;no;Antony;Higginbotham;Con;Labour  Co-op ;UK;252;252;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4644;UK_Hill_Mike;;;;UK_Hill_Mike.jpeg;m;12.05.1963;no;Mike;Hill;Lab;Labour;UK;NA;NA;;NA;;TRUE;08.06.2017;16.03.2021;FALSE
+1524;UK_Hillier_Meg;meghilliermp;meghilliermp;no;UK_Hillier_Meg.jpeg;f;14.02.1969;no;Meg;Hillier;Lab;Scottish National Party;UK;0;NA;True;0;False;TRUE;05.05.2005;NA;TRUE
+3969;UK_Hinds_Damian;damian.hinds;damian.hinds;no;UK_Hinds_Damian.jpeg;m;27.11.1969;no;Damian;Hinds;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+4494;UK_Hoare_Simon;;;;UK_Hoare_Simon.jpeg;m;01.01.1969;no;Simon;Hoare;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4602;UK_Hobhouse_Wera;wera_hobhouse;wera_hobhouse;no;UK_Hobhouse_Wera.jpeg;f;08.02.1960;no;Wera;Hobhouse;LD;Labour  Co-op ;UK;76;76;True;0;True;TRUE;08.06.2017;NA;TRUE
+140;UK_Hodge_Margaret;;;;UK_Hodge_Margaret.jpeg;f;08.09.1944;no;Margaret;Hodge;Lab;Conservative;UK;NA;NA;;NA;;TRUE;09.06.1994;30.05.2024;TRUE
+1521;UK_Hodgson_Sharon;;;;UK_Hodgson_Sharon.jpeg;f;01.04.1966;no;Sharon;Hodgson;Lab;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;NA;TRUE
+4813;UK_Holden_Richard;richard.holden.mp;richard.holden.mp;no;UK_Holden_Richard.jpeg;m;11.03.1985;no;Richard;Holden;Con;Liberal Democrat;UK;19;19;True;0;True;TRUE;12.12.2019;NA;TRUE
+4363;UK_Hollern_Kate;;;;UK_Hollern_Kate.jpeg;f;12.04.1955;no;Kate;Hollern;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4474;UK_Hollinrake_Kevin;;;;UK_Hollinrake_Kevin.jpeg;m;28.09.1963;no;Kevin;Hollinrake;Con;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+1537;UK_Hollobone_Philip;;;;UK_Hollobone_Philip.jpeg;m;07.11.1964;no;Philip;Hollobone;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+1522;UK_Holloway_Adam;adamholloway;adamhollowaymp;new_name;UK_Holloway_Adam.jpeg;m;29.07.1965;no;Adam;Holloway;Con;Labour;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4803;UK_Holmes_Paul;paulholmes_mp;paulholmes_mp;no;UK_Holmes_Paul.jpeg;m;16.01.1957;no;Paul;Holmes;Con;Conservative;UK;14;14;True;0;True;TRUE;12.12.2019;NA;TRUE
+4873;UK_Hopkins_Rachel;rachelhopkinsmp;rachelhopkinsmp;no;UK_Hopkins_Rachel.jpeg;f;30.12.1972;no;Rachel;Hopkins;Lab;Conservative;UK;169;169;True;0;True;TRUE;12.12.2019;NA;TRUE
+1514;UK_Hosie_Stewart;stewarthosiesnp;stewarthosiesnp;no;UK_Hosie_Stewart.jpeg;m;03.01.1963;no;Stewart;Hosie;SNP;Conservative;UK;215;215;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+481;UK_Howarth_George;;;;UK_Howarth_George.jpeg;m;29.06.1949;no;George;Howarth;Lab;Conservative;UK;NA;NA;;NA;;TRUE;13.11.1986;30.05.2024;TRUE
+1606;UK_Howell_John;;;;UK_Howell_John.jpeg;m;27.07.1955;no;John;Howell;Con;Labour;UK;NA;NA;;NA;;TRUE;26.06.2008;30.05.2024;TRUE
+4830;UK_Howell_Paul;paulhowell4sedgefield;paulhowell4sedgefield;no;UK_Howell_Paul.jpeg;m;10.01.1960;no;Paul;Howell;Con;Scottish National Party;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+467;UK_Hoyle_Lindsay;;;;UK_Hoyle_Lindsay.jpeg;f;10.06.1957;no;Lindsay;Hoyle;Spk;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4407;UK_Huddleston_Nigel;nigelhuddlestonmp;nigelhuddlestonmp;no;UK_Huddleston_Nigel.jpeg;m;13.10.1970;no;Nigel;Huddleston;Con;Conservative;UK;778;778;True;0;True;TRUE;07.05.2015;NA;TRUE
+4853;UK_Hudson_Neil;;;;UK_Hudson_Neil.jpeg;m;;no;Neil;Hudson;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+4635;UK_Hughes_Eddie;edward4eddisbury;eddiehughes4wn;no;UK_Hughes_Eddie.jpeg;m;01.01.1968;no;Eddie;Hughes;Con;;UK;118;118;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4839;UK_Hunt_Jane;janehuntmp;janehuntmp;no;UK_Hunt_Jane.jpeg;f;04.06.1966;no;Jane;Hunt;Con;Conservative;UK;103;103;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+1572;UK_Hunt_Jeremy;jeremyhuntmp;jeremyhuntmp;no;UK_Hunt_Jeremy.jpeg;m;01.11.1966;no;Jeremy;Hunt;Con;Conservative;UK;396;396;True;0;True;TRUE;05.05.2005;NA;TRUE
+4771;UK_Hunt_Tom;tom4ipswich;tom4ipswich;no;UK_Hunt_Tom.jpeg;m;31.03.1988;no;Tom;Hunt;Con;Conservative;UK;139;139;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4511;UK_Huq_Rupa;;;;UK_Huq_Rupa.jpeg;f;02.04.1972;yes;Rupa;Huq;Ind;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4394;UK_Hussain_Imran;imran_hussainofficial;imran_hussainofficial;no;UK_Hussain_Imran.jpeg;m;07.06.1978;yes;Imran;Hussain;Lab;Conservative;UK;0;NA;True;0;True;TRUE;07.05.2015;NA;TRUE
+4619;UK_Jack_Alister;;;;UK_Jack_Alister.jpeg;m;01.01.1964;no;Alister;Jack;Con;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;30.05.2024;TRUE
+4634;UK_Jardine_Christine;cajardine;christine_jardine;new_name;UK_Jardine_Christine.jpeg;f;01.11.1960;no;Christine;Jardine;LD;Independent;UK;7;7;True;0;True;TRUE;08.06.2017;NA;TRUE
+4243;UK_Jarvis_Dan;danjarvismp;danjarvismp;no;UK_Jarvis_Dan.jpeg;m;30.11.1972;no;Dan;Jarvis;Lab;Labour;UK;0;NA;True;0;False;TRUE;03.03.2011;NA;TRUE
+4498;UK_Jayawardena_Ranil;ranil;ranil;no;UK_Jayawardena_Ranil.jpeg;m;03.09.1986;no;Ranil;Jayawardena;Con;Liberal Democrat;UK;76;76;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+40;UK_Jenkin_Bernard;jenkin.bernard;jenkin.bernard;no;UK_Jenkin_Bernard.jpeg;m;09.04.1959;no;Bernard;Jenkin;Con;Labour;UK;0;NA;True;0;False;TRUE;09.04.1992;NA;TRUE
+4752;UK_Jenkinson_Mark;markjenkinson_;;deleted;UK_Jenkinson_Mark.jpeg;m;28.01.1982;no;Mark;Jenkinson;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4490;UK_Jenkyns_Andrea;andreajenkynsmp;andreajenkynsmp;no;UK_Jenkyns_Andrea.jpeg;f;01.01.1974;no;Andrea;Jenkyns;Con;Conservative;UK;168;168;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4320;UK_Jenrick_Robert;robertjenrick;robertjenrick;no;UK_Jenrick_Robert.jpeg;m;09.01.1982;no;Robert;Jenrick;Con;Conservative;UK;74;74;True;0;True;TRUE;05.06.2014;NA;TRUE
+1423;UK_Johnson_Boris;borisjohnsonuk;borisjohnsonuk;no;UK_Johnson_Boris.jpeg;m;19.06.1964;no;Boris;Johnson;Con;Conservative;UK;32;32;True;0;True;TRUE;07.05.2015;12.06.2023;FALSE
+4592;UK_Johnson_Caroline;drcarolinejohnsonmp;drcarolinejohnsonmp;no;UK_Johnson_Caroline.jpeg;f;01.01.1978;no;Caroline;Johnson;Con;Conservative;UK;101;101;True;0;True;TRUE;08.12.2016;NA;TRUE
+1533;UK_Johnson_Diana;dianajohnsonhull;dianajohnsonhull;no;UK_Johnson_Diana.jpeg;f;25.07.1966;no;Diana;Johnson;Lab;Conservative;UK;331;331;True;0;True;TRUE;05.05.2005;NA;TRUE
+3970;UK_Johnson_Gareth;;;;UK_Johnson_Gareth.jpeg;m;12.10.1969;no;Gareth;Johnson;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4824;UK_Johnson_Kim;mpkimjohnson;mpkimjohnson;no;UK_Johnson_Kim.jpeg;f;01.01.1960;yes;Kim;Johnson;Lab;Conservative;UK;183;183;True;0;True;TRUE;12.12.2019;NA;TRUE
+4761;UK_Johnston_David;davidjohnstonmp;davidjohnstonmp;no;UK_Johnston_David.jpeg;m;27.11.1981;no;David;Johnston;Con;Labour;UK;109;109;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3996;UK_Jones_Andrew;andrewjonesmp;;deleted;UK_Jones_Andrew.jpeg;m;28.11.1963;no;Andrew;Jones;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4621;UK_Jones_Darren;darrenjonesmp;darrenjonesmp;no;UK_Jones_Darren.jpeg;m;13.11.1986;no;Darren;Jones;Lab;Labour;UK;75;75;True;0;True;TRUE;08.06.2017;NA;TRUE
+1502;UK_Jones_David;;;;UK_Jones_David.jpeg;m;22.03.1952;no;David;Jones;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4763;UK_Jones_Fay;breconradnorfay;breconradnorfay;no;UK_Jones_Fay.jpeg;f;18.01.1985;no;Fay;Jones;Con;Conservative;UK;98;98;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4501;UK_Jones_Gerald;geraldjoneslabour;geraldjoneslabour;no;UK_Jones_Gerald.jpeg;m;21.08.1970;no;Gerald;Jones;Lab;Labour;UK;826;826;True;0;True;TRUE;07.05.2015;NA;TRUE
+1438;UK_Jones_Kevan;kevanjonesmp;;deleted;UK_Jones_Kevan.jpeg;m;25.04.1964;no;Kevan;Jones;Lab;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4024;UK_Jones_Marcus;marcusjones4nuneaton;marcusjones4nuneaton;no;UK_Jones_Marcus.jpeg;m;05.04.1974;no;Marcus;Jones;Con;Conservative;UK;6;6;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4716;UK_Jones_Ruth;ruthnewportwest;ruthjoneslabour;new_name;UK_Jones_Ruth.jpeg;f;01.04.1962;no;Ruth;Jones;Lab;Labour;UK;38;38;True;0;True;TRUE;04.04.2019;NA;TRUE
+4631;UK_Jones_Sarah;sarahjonesmp;sarahjonesmp;no;UK_Jones_Sarah.jpeg;f;20.12.1972;no;Sarah;Jones;Lab;Labour;UK;117;117;True;0;True;TRUE;08.06.2017;NA;TRUE
+4862;UK_Jupp_Simon;;;;UK_Jupp_Simon.jpeg;m;08.09.1985;no;Simon;Jupp;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4316;UK_Kane_Mike;mike.kane.mp;mike.kane.mp;no;UK_Kane_Mike.jpeg;m;09.01.1969;no;Mike;Kane;Lab;Labour;UK;1;1;True;0;True;TRUE;13.02.2014;NA;TRUE
+4603;UK_Kaur-Gill_Preet;preetkaurgillmp;preetkaurgillmp;no;UK_Kaur-Gill_Preet.jpeg;f;21.11.1972;yes;Preet;Kaur-Gill;Lab;Labour;UK;138;138;True;0;True;TRUE;08.06.2017;NA;TRUE
+1566;UK_Kawczynski_Daniel;danielkawczynski;danielkawczynski;no;UK_Kawczynski_Daniel.jpeg;m;24.01.1972;no;Daniel;Kawczynski;Con;Conservative;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4805;UK_Kearns_Alicia;aliciakearns;aliciakearns;no;UK_Kearns_Alicia.jpeg;f;11.11.1987;no;Alicia;Kearns;Con;Labour;UK;1020;1020;True;0;True;TRUE;12.12.2019;NA;TRUE
+4680;UK_Keegan_Gillian;gilliankeeganmp;gilliankeegan;new_name;UK_Keegan_Gillian.jpeg;f;01.01.1960;no;Gillian;Keegan;Con;Conservative;UK;276;276;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+1588;UK_Keeley_Barbara;barrygardinerbrentnorth;barbarakeeleymp;new_name;UK_Keeley_Barbara.jpeg;f;26.03.1952;no;Barbara;Keeley;Lab;Conservative;UK;1;1;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4753;UK_Kelly Foy_Mary;marykfoymp;marykfoymp;no;UK_Kelly Foy_Mary.jpeg;f;27.02.1968;no;Mary;Kelly Foy;Lab;Conservative;UK;570;570;True;0;True;TRUE;12.12.2019;NA;TRUE
+4026;UK_Kendall_Liz;lizkendall9df4;lizkendall9df4;no;UK_Kendall_Liz.jpeg;f;11.06.1971;no;Liz;Kendall;Lab;Labour;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+4671;UK_Khan_Afzal;afzalkhanmcr;afzalkhanmcr;no;UK_Khan_Afzal.jpeg;m;05.04.1960;yes;Afzal;Khan;Lab;Labour;UK;129;129;True;0;True;TRUE;08.06.2017;NA;TRUE
+4359;UK_Kinnock_Stephen;stephen_kinnock;stephen_kinnock;no;UK_Kinnock_Stephen.jpeg;m;01.01.1970;no;Stephen;Kinnock;Lab;Labour;UK;243;243;True;0;True;TRUE;07.05.2015;NA;TRUE
+1200;UK_Knight_Greg;;;;UK_Knight_Greg.jpeg;m;04.04.1949;no;Greg;Knight;Con;Labour;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4410;UK_Knight_Julian;;;;UK_Knight_Julian.jpeg;f;05.01.1972;no;Julian;Knight;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4773;UK_Kniveton_Kate;katekniveton;katekniveton;deleted;UK_Kniveton_Kate.jpeg;f;01.01.1971;no;Kate;Kniveton;Con;Conservative;UK;300;300;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4858;UK_Kruger_Danny;kruger_danny;kruger_danny;no;UK_Kruger_Danny.jpeg;m;01.10.1974;no;Danny;Kruger;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+4134;UK_Kwarteng_Kwasi;;;;UK_Kwarteng_Kwasi.jpeg;m;26.05.1975;yes;Kwasi;Kwarteng;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4505;UK_Kyle_Peter;peterjkyle;peterjkyle;no;UK_Kyle_Peter.jpeg;m;09.09.1970;no;Peter;Kyle;Lab;Conservative;UK;10;10;True;0;True;TRUE;07.05.2015;NA;TRUE
+36;UK_Laing_Eleanor;eleanor4epping;eleanor4epping;no;UK_Laing_Eleanor.jpeg;f;01.02.1958;no;Eleanor;Laing;Con;Labour;UK;82;82;True;0;True;TRUE;01.05.1997;30.05.2024;TRUE
+4630;UK_Lake_Ben;benmlake;benmlake;no;UK_Lake_Ben.jpeg;m;01.01.1993;no;Ben;Lake;PC;Conservative;UK;21;21;True;0;True;TRUE;08.06.2017;NA;TRUE
+206;UK_Lammy_David;david_lammy;david_lammy;no;UK_Lammy_David.jpeg;m;19.07.1972;yes;David;Lammy;Lab;Plaid Cymru;UK;0;NA;True;0;False;TRUE;22.06.2000;NA;TRUE
+4608;UK_Lamont_John;johnlamontmp;johnlamontborders;new_name;UK_Lamont_John.jpeg;m;15.04.1976;no;John;Lamont;Con;Labour;UK;207;207;True;0;True;TRUE;08.06.2017;NA;TRUE
+4852;UK_Largan_Robert;;;;UK_Largan_Robert.jpeg;m;29.05.1987;no;Robert;Largan;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4025;UK_Latham_Pauline;pauline_latham_mp;pauline_latham_mp;no;UK_Latham_Pauline.jpeg;f;04.02.1948;no;Pauline;Latham;Con;Conservative;UK;13;13;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4139;UK_Lavery_Ian;ianlaverymp;ianlaverymp;no;UK_Lavery_Ian.jpeg;m;06.01.1963;no;Ian;Lavery;Lab;Conservative;UK;97;97;True;0;True;TRUE;06.05.2010;NA;TRUE
+4403;UK_Law_Chris;chrislawsnp;chrislawsnp;no;UK_Law_Chris.jpeg;m;21.10.1969;no;Chris;Law;SNP;Labour;UK;0;NA;True;0;False;TRUE;07.05.2015;NA;TRUE
+4923;UK_Leadbeater_Kim;kimleadbeatermp;kimleadbeatermp;no;UK_Leadbeater_Kim.jpeg;f;01.05.1976;no;Kim;Leadbeater;Lab;Scottish National Party;UK;31;31;True;0;True;TRUE;01.07.2021;NA;TRUE
+4117;UK_Leadsom_Andrea;andrealeadsom;andrealeadsom;no;UK_Leadsom_Andrea.jpeg;f;13.05.1963;no;Andrea;Leadsom;Con;Labour;UK;183;183;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+345;UK_Leigh_Edward;edwardleighmp;edwardleighmp;no;UK_Leigh_Edward.jpeg;m;20.07.1950;no;Edward;Leigh;Con;Conservative;UK;72;72;True;0;True;TRUE;09.06.1983;NA;TRUE
+4749;UK_Levy_Ian;ianlevy.mp;ianlevy.mp;no;UK_Levy_Ian.jpeg;m;14.02.1966;no;Ian;Levy;Con;Conservative;UK;399;399;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4277;UK_Lewell-Buck_Emma;emmalewellbuckmp;emmalewellmp;no;UK_Lewell-Buck_Emma.jpeg;f;08.11.1978;no;Emma;Lewell-Buck;Lab;Conservative;UK;800;800;True;0;True;TRUE;02.05.2013;NA;TRUE
+4659;UK_Lewer_Andrew;andrewlewermp;andrewlewermp;no;UK_Lewer_Andrew.jpeg;m;18.07.1971;no;Andrew;Lewer;Con;Labour;UK;0;NA;True;0;False;TRUE;08.06.2017;30.05.2024;TRUE
+4009;UK_Lewis_Brandon;brandonlewis;brandonlewis;no;UK_Lewis_Brandon.jpeg;m;20.06.1971;no;Brandon;Lewis;Con;Conservative;UK;278;278;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4500;UK_Lewis_Clive;labourlewis;labourlewis;no;UK_Lewis_Clive.jpeg;m;11.09.1971;yes;Clive;Lewis;Lab;Conservative;UK;104;104;True;0;True;TRUE;07.05.2015;NA;TRUE
+54;UK_Lewis_Julian;;;;UK_Lewis_Julian.jpeg;m;26.09.1951;no;Julian;Lewis;Con;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+1396;UK_Liddell-Grainger_Ian;ian.liddell_grainger.mp;;deleted;UK_Liddell-Grainger_Ian.jpeg;m;23.02.1959;no;Ian;Liddell-Grainger;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4943;UK_Lightwood_Simon;simonlightwoodmp;simonlightwood;new_name;UK_Lightwood_Simon.jpeg;m;15.12.1980;no;Simon;Lightwood;Lab;Conservative;UK;143;143;True;0;True;TRUE;23.06.2022;30.05.2024;FALSE
+4640;UK_Linden_David;davidlinden.mp;davidlinden.gla;new_name;UK_Linden_David.jpeg;m;01.05.1990;no;David;Linden;SNP;Labour  Co-op ;UK;221;221;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+450;UK_Lloyd_Tony;lloydrussellmp;lloydrussellmoyle1;new_name;UK_Lloyd_Tony.jpeg;m;25.02.1950;no;Tony;Lloyd;Lab;Scottish National Party;UK;172;172;True;0;True;TRUE;08.06.2017;17.01.2024;TRUE
+4857;UK_Lockhart_Carla;carlalockhart;carlalockhart;no;UK_Lockhart_Carla.jpeg;f;28.02.1985;no;Carla;Lockhart;DUP;Labour;UK;257;257;True;0;True;TRUE;12.12.2019;NA;TRUE
+4751;UK_Loder_Chris;chrisloderdorset;chrisloderdorset;no;UK_Loder_Chris.jpeg;m;05.09.1981;no;Chris;Loder;Con;Democratic Unionist Party;UK;27;27;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4815;UK_Logan_Mark;logan4boltonne;logan4boltonne;no;UK_Logan_Mark.jpeg;m;28.01.1984;no;Mark;Logan;Con;Conservative;UK;58;58;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4396;UK_Long-Bailey_Rebecca;rebeccalongbailey;rebeccalongbailey;no;UK_Long-Bailey_Rebecca.jpeg;f;01.01.1979;no;Rebecca;Long-Bailey;Lab;Conservative;UK;17;17;True;0;True;TRUE;07.05.2015;NA;TRUE
+4789;UK_Longhi_Marco;marcolonghimp;marcolonghimp;no;UK_Longhi_Marco.jpeg;m;22.04.1967;no;Marco;Longhi;Con;Labour;UK;57;57;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4647;UK_Lopez_Julia;julia.lopez.mp;;private;UK_Lopez_Julia.jpeg;f;04.06.1984;no;Julia;Lopez;Con;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;NA;TRUE
+3989;UK_Lopresti_Jack;;;;UK_Lopresti_Jack.jpeg;m;23.08.1969;no;Jack;Lopresti;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4090;UK_Lord_Jonathan;drjdlord;drjdlord;no;UK_Lord_Jonathan.jpeg;m;17.09.1962;no;Jonathan;Lord;Con;Conservative;UK;5;5;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+114;UK_Loughton_Tim;timloughtonewas;timloughtonewas;no;UK_Loughton_Tim.jpeg;m;30.05.1962;no;Tim;Loughton;Con;Conservative;UK;56;56;True;0;True;TRUE;01.05.1997;30.05.2024;TRUE
+3930;UK_Lucas_Caroline;carolinelucasbrighton;carolinelucasbrighton;no;UK_Lucas_Caroline.jpeg;f;09.12.1960;no;Caroline;Lucas;Green;Conservative;UK;168;168;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4472;UK_Lynch_Holly;;;;UK_Lynch_Holly.jpeg;f;08.10.1986;no;Holly;Lynch;Lab;Green Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4772;UK_MacAskill_Kenny;macaskillkenny;macaskillkenny;no;UK_MacAskill_Kenny.jpeg;m;28.04.1958;no;Kenny;MacAskill;Alba;Labour;UK;786;786;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4529;UK_Mackinlay_Craig;;craigmackinlay;new_name;UK_Mackinlay_Craig.jpeg;m;07.10.1966;no;Craig;Mackinlay;Con;Alba Party;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4758;UK_Mackrory_Cherilyn;thisischerilyn;thisischerilyn;no;UK_Mackrory_Cherilyn.jpeg;f;01.01.1976;no;Cherilyn;Mackrory;Con;Conservative;UK;27;27;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4668;UK_Maclean_Rachel;redditchrachel;redditchrachel;no;UK_Maclean_Rachel.jpeg;f;03.10.1965;no;Rachel;Maclean;Con;Conservative;UK;277;277;True;0;True;TRUE;08.07.2017;30.05.2024;TRUE
+1546;UK_MacNeil_Angus-Brendan;hebrides_mp;angusbmacneil;new_name;UK_MacNeil_Angus-Brendan.jpeg;m;21.07.1970;no;Angus-Brendan;MacNeil;SNP;Conservative;UK;107;107;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4418;UK_Madders_Justin;justinmadders;justinmadders;no;UK_Madders_Justin.jpeg;m;22.11.1972;no;Justin;Madders;Lab;Scottish National Party;UK;231;231;True;0;True;TRUE;07.05.2015;NA;TRUE
+1392;UK_Mahmood_Khalid;citizen_kaay;citizen_kaay;no;UK_Mahmood_Khalid.jpeg;m;13.07.1961;yes;Khalid;Mahmood;Lab;Labour;UK;115;115;True;0;True;TRUE;07.06.2001;30.05.2024;TRUE
+3914;UK_Mahmood_Shabana;;;;UK_Mahmood_Shabana.jpeg;f;17.09.1980;yes;Shabana;Mahmood;Lab;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4484;UK_Mak_Alan;alanmakhavant;alanmakhavant;no;UK_Mak_Alan.jpeg;m;19.11.1983;yes;Alan;Mak;Con;Labour;UK;142;142;True;0;True;TRUE;07.05.2015;NA;TRUE
+4461;UK_Malcolm-McDonald_Stewart;;;;UK_Malcolm-McDonald_Stewart.jpeg;m;24.08.1986;no;Stewart;Malcolm-McDonald;SNP;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4253;UK_Malhotra_Seema;seemamalhotra_mp;seemamalhotra_mp;no;UK_Malhotra_Seema.jpeg;f;07.08.1972;yes;Seema;Malhotra;Lab;Labour  Co-op ;UK;156;156;True;0;True;TRUE;15.12.2011;NA;TRUE
+4495;UK_Malthouse_Kit;kit_malthouse;kit_malthouse;no;UK_Malthouse_Kit.jpeg;m;27.10.1966;no;Kit;Malthouse;Con;Conservative;UK;82;82;True;0;True;TRUE;07.05.2015;NA;TRUE
+4762;UK_Mangnall_Anthony;anthony_mangnall_mp;anthony_mangnall_mp;no;UK_Mangnall_Anthony.jpeg;m;01.01.1989;no;Anthony;Mangnall;Con;Conservative;UK;121;121;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4496;UK_Mann_Scott;scott_mann_mp;scott_mann_mp;no;UK_Mann_Scott.jpeg;m;24.06.1977;no;Scott;Mann;Con;Conservative;UK;88;88;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4768;UK_Marson_Julie;juliemarson.mp;;deleted;UK_Marson_Julie.jpeg;f;23.03.1965;no;Julie;Marson;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4471;UK_Maskell_Rachael;rachael_maskell;rachael_maskell;no;UK_Maskell_Rachael.jpeg;f;05.07.1972;no;Rachael;Maskell;Lab;Labour  Co-op ;UK;234;234;True;0;True;TRUE;07.05.2015;NA;TRUE
+4245;UK_Maskey_Paul;maskey_p;maskey_p;no;UK_Maskey_Paul.jpeg;m;10.06.1967;no;Paul;Maskey;SF;Sinn Fein;UK;193;193;True;0;True;TRUE;09.06.2011;NA;TRUE
+4993;UK_Mather_Keir;keirmathermp;keirmathermp;no;UK_Mather_Keir.jpeg;m;29.01.1998;yes;Keir;Mather;Lab;Labour;UK;NA;NA;;NA;;NA;20.07.2023;30.05.2024;FALSE
+4408;UK_Matheson_Christian;;;;UK_Matheson_Christian.jpeg;m;02.01.1968;no;Christian;Matheson;Lab;Labour;UK;NA;NA;;NA;;NA;07.05.2015;21.10.2022;FALSE
+8;UK_May_Theresa;theresamay;theresamay;no;UK_May_Theresa.jpeg;f;01.10.1956;no;Theresa;May;Con;Conservative;UK;20;20;True;0;True;TRUE;01.05.1997;30.05.2024;TRUE
+4739;UK_Mayhew_Jerome;jeromemayhew_;jeromemayhew_;no;UK_Mayhew_Jerome.jpeg;m;01.01.1970;no;Jerome;Mayhew;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+3926;UK_Maynard_Paul;paulmaynardbnc7;paulmaynardbnc7;no;UK_Maynard_Paul.jpeg;m;16.12.1975;no;Paul;Maynard;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+298;UK_McCabe_Steve;stevemccabemp;stevemccabemp;no;UK_McCabe_Steve.jpeg;m;04.08.1955;no;Steve;McCabe;Lab;Labour;UK;59;59;True;0;True;TRUE;01.05.1997;30.05.2024;TRUE
+1491;UK_McCarthy_Kerry;;;;UK_McCarthy_Kerry.jpeg;f;26.03.1965;no;Kerry;McCarthy;Lab;Labour;UK;NA;NA;;NA;;TRUE;05.05.2005;NA;TRUE
+3953;UK_McCartney_Jason;jasonmccartneymp;jasonmccartney;new_name;UK_McCartney_Jason.jpeg;m;29.01.1968;no;Jason;McCartney;Con;Conservative;UK;463;463;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4028;UK_McCartney_Karl;karlmccartneylincoln;karlmccartneylincoln;no;UK_McCartney_Karl.jpeg;m;25.10.1968;no;Karl;McCartney;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+193;UK_McDonagh_Siobhain;siobhainmcdonagh;siobhainmcdonagh;no;UK_McDonagh_Siobhain.jpeg;f;20.02.1960;no;Siobhain;McDonagh;Lab;Labour;UK;1;1;True;0;True;TRUE;01.05.1997;NA;TRUE
+4269;UK_McDonald_Andy;;;;UK_McDonald_Andy.jpeg;m;08.03.1958;no;Andy;McDonald;Lab;Labour;UK;NA;NA;;NA;;TRUE;29.11.2012;NA;TRUE
+4393;UK_McDonald_Stuart;stuart.mcdonald.snp;stuart.mcdonald.snp;no;UK_McDonald_Stuart.jpeg;m;02.05.1978;no;Stuart;McDonald;SNP;Labour;UK;7;7;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+178;UK_McDonnell_John;johnmcdonnellmp;johnmcdonnellmp;no;UK_McDonnell_John.jpeg;m;08.09.1951;no;John;McDonnell;Lab;Scottish National Party;UK;0;NA;True;0;False;TRUE;01.05.1997;NA;TRUE
+1587;UK_McFadden_Pat;patmcfaddenmp;patmcfaddenmp;no;UK_McFadden_Pat.jpeg;m;26.03.1965;no;Pat;McFadden;Lab;Scottish National Party;UK;180;180;True;0;True;TRUE;05.05.2005;NA;TRUE
+4458;UK_McGinn_Conor;conorpmcginn;conorpmcginn;no;UK_McGinn_Conor.jpeg;m;31.07.1984;no;Conor;McGinn;Lab;Labour;UK;4;4;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4083;UK_McGovern_Alison;ally_mcgovern;ally_mcgovern;no;UK_McGovern_Alison.jpeg;f;30.12.1980;no;Alison;McGovern;Lab;Labour;UK;272;272;True;0;True;TRUE;06.05.2010;NA;TRUE
+4125;UK_McKinnell_Catherine;catherine.mckinnell;catherine.mckinnell;no;UK_McKinnell_Catherine.jpeg;f;08.06.1976;no;Catherine;McKinnell;Lab;Labour;UK;90;90;True;0;True;TRUE;06.05.2010;NA;TRUE
+4437;UK_McLaughlin_Anne;annemclaughlin3;annemclaughlinsnp;new_name;UK_McLaughlin_Anne.jpeg;f;08.03.1966;no;Anne;McLaughlin;SNP;Labour;UK;153;153;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4569;UK_McMahon_Jim;;;;UK_McMahon_Jim.jpeg;m;07.07.1980;no;Jim;McMahon;Lab;Labour;UK;NA;NA;;NA;;TRUE;03.12.2015;NA;TRUE
+4632;UK_McMorrin_Anna;anna.mcmorrin;anna.mcmorrin;no;UK_McMorrin_Anna.jpeg;f;01.01.1971;no;Anna;McMorrin;Lab;Scottish National Party;UK;196;196;True;0;True;TRUE;08.06.2017;NA;TRUE
+4424;UK_McNally_John;johnmcnallysnp;;deleted;UK_McNally_John.jpeg;m;01.02.1951;no;John;McNally;SNP;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4093;UK_McPartland_Stephen;;;;UK_McPartland_Stephen.jpeg;m;09.08.1976;no;Stephen;McPartland;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4084;UK_McVey_Esther;esthermcvey;esthermcvey;no;UK_McVey_Esther.jpeg;f;24.10.1967;no;Esther;McVey;Con;Scottish National Party;UK;158;158;True;0;True;TRUE;08.06.2017;NA;TRUE
+4000;UK_Mearns_Ian;;;;UK_Mearns_Ian.jpeg;m;21.04.1957;no;Ian;Mearns;Lab;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+3998;UK_Menzies_Mark;;;;UK_Menzies_Mark.jpeg;m;18.05.1971;no;Mark;Menzies;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4485;UK_Mercer_Johnny;johnnymercermp;johnnymercermp;no;UK_Mercer_Johnny.jpeg;m;17.08.1981;no;Johnny;Mercer;Con;Labour;UK;250;250;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4442;UK_Merriman_Huw;huwmerriman;huwmerriman;no;UK_Merriman_Huw.jpeg;m;13.07.1973;no;Huw;Merriman;Con;Conservative;UK;169;169;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4092;UK_Metcalfe_Stephen;;;;UK_Metcalfe_Stephen.jpeg;m;09.01.1966;no;Stephen;Metcalfe;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+1510;UK_Miliband_Edward;ed_miliband;ed_miliband;no;UK_Miliband_Edward.jpeg;m;24.12.1969;no;Edward;Miliband;Lab;Conservative;UK;2;2;True;0;True;TRUE;05.05.2005;NA;TRUE
+4746;UK_Millar_Robin;;;;UK_Millar_Robin.jpeg;m;15.10.1968;no;Robin;Millar;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+1480;UK_Miller_Maria;;;;UK_Miller_Maria.jpeg;f;26.03.1964;no;Maria;Miller;Con;Labour;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4454;UK_Milling_Amanda;amandamillingmp;amandamillingmp;no;UK_Milling_Amanda.jpeg;f;12.03.1975;no;Amanda;Milling;Con;Conservative;UK;140;140;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4136;UK_Mills_Nigel;;;;UK_Mills_Nigel.jpeg;m;01.01.1974;no;Nigel;Mills;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4811;UK_Mishra_Navendu;;;;UK_Mishra_Navendu.jpeg;f;22.08.1989;yes;Navendu;Mishra;Lab;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+1211;UK_Mitchell_Andrew;andrewmitchellmp;andrewmitchellmp;no;UK_Mitchell_Andrew.jpeg;m;23.03.1956;no;Andrew;Mitchell;Con;Conservative;UK;63;63;True;0;True;TRUE;07.06.2001;NA;TRUE
+4804;UK_Mohindra_Gagan;gaganmohindra;gaganmohindra;no;UK_Mohindra_Gagan.jpeg;m;01.04.1978;yes;Gagan;Mohindra;Con;Labour;UK;163;163;True;0;True;TRUE;12.12.2019;NA;TRUE
+4274;UK_Molloy_Francie;;;;UK_Molloy_Francie.jpeg;m;16.12.1950;no;Francie;Molloy;SF;Conservative;UK;NA;NA;;NA;;TRUE;07.03.2013;30.05.2024;TRUE
+4443;UK_Monaghan_Carol;;carolmonaghan;new_name;UK_Monaghan_Carol.jpeg;f;02.08.1972;no;Carol;Monaghan;SNP;Conservative;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4669;UK_Moore_Damien;damienmooremp;damienmooremp;no;UK_Moore_Damien.jpeg;m;26.04.1980;no;Damien;Moore;Con;Sinn Fein;UK;54;54;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4861;UK_Moore_Robbie;_robbiemoore_;_robbiemoore;new_name;UK_Moore_Robbie.jpeg;m;28.11.1984;no;Robbie;Moore;Con;Scottish National Party;UK;408;408;True;0;True;TRUE;12.12.2019;NA;TRUE
+4656;UK_Moran_Layla;laylamoran;laylamoran;no;UK_Moran_Layla.jpeg;f;12.09.1982;no;Layla;Moran;LD;Conservative;UK;36;36;True;0;True;TRUE;08.06.2017;NA;TRUE
+4017;UK_Mordaunt_Penny;pennymordauntofficial;pennymordauntofficial;no;UK_Mordaunt_Penny.jpeg;m;04.03.1973;no;Penny;Mordaunt;Con;Conservative;UK;54;54;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+1548;UK_Morden_Jessica;jessicamordenmp;jessicamordenmp;no;UK_Morden_Jessica.jpeg;f;29.05.1968;no;Jessica;Morden;Lab;Liberal Democrat;UK;819;819;True;0;True;TRUE;05.05.2005;NA;TRUE
+4934;UK_Morgan_Helen;helenmorganld;helenmorganld;no;UK_Morgan_Helen.jpeg;f;01.01.1975;no;Helen;Morgan;LD;Conservative;UK;171;171;True;0;True;TRUE;16.12.2021;NA;TRUE
+4653;UK_Morgan_Stephen;stephenmorganmp;stephenmorganmp;no;UK_Morgan_Stephen.jpeg;m;17.01.1981;no;Stephen;Morgan;Lab;Labour;UK;1393;1393;True;0;True;TRUE;08.06.2017;NA;TRUE
+4249;UK_Morris_Anne-Marie;;;;UK_Morris_Anne-Marie.jpeg;f;05.07.1957;no;Anne-Marie;Morris;Con;Liberal Democrat;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4135;UK_Morris_David;;;;UK_Morris_David.jpeg;m;03.01.1966;no;David;Morris;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+3973;UK_Morris_Grahame;grahamemorris.easington;grahamemorris.easington;no;UK_Morris_Grahame.jpeg;m;13.03.1961;no;Grahame;Morris;Lab;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+3992;UK_Morris_James;jamesmorrishrr;jamesmorrishrr;no;UK_Morris_James.jpeg;m;04.02.1967;no;James;Morris;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4759;UK_Morrissey_Joy;joy4beaconsfield;joy4beaconsfield;no;UK_Morrissey_Joy.jpeg;f;30.01.1981;no;Joy;Morrissey;Con;Labour;UK;281;281;True;0;True;TRUE;12.12.2019;NA;TRUE
+4916;UK_Mortimer_Jill;jillmortimermp;jillmortimermp;no;UK_Mortimer_Jill.jpeg;f;20.03.1965;no;Jill;Mortimer;Con;Conservative;UK;37;37;True;0;True;TRUE;06.05.2021;30.05.2024;TRUE
+4358;UK_Morton_Wendy;wendymortonmp;wendymortonmp;no;UK_Morton_Wendy.jpeg;f;09.11.1967;no;Wendy;Morton;Con;Conservative;UK;207;207;True;0;True;TRUE;07.05.2015;NA;TRUE
+4860;UK_Mullan_Kieran;drkieranmullan;drkieranmullan;no;UK_Mullan_Kieran.jpeg;m;01.01.1984;no;Kieran;Mullan;Con;Conservative;UK;11;11;True;0;True;TRUE;12.12.2019;NA;TRUE
+4867;UK_Mumby-Croft_Holly;hollymumbycroft;hollymumbycroft;no;UK_Mumby-Croft_Holly.jpeg;f;01.07.1985;no;Holly;Mumby-Croft;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+1512;UK_Mundell_David;davidmundelldct;davidmundelldct;no;UK_Mundell_David.jpeg;m;27.05.1962;no;David;Mundell;Con;Conservative;UK;103;103;True;0;True;TRUE;05.05.2005;NA;TRUE
+3966;UK_Murray_Ian;ianmurraymp;ianmurraymp;no;UK_Murray_Ian.jpeg;m;10.08.1976;no;Ian;Murray;Lab;Conservative;UK;103;103;True;0;True;TRUE;06.05.2010;NA;TRUE
+4797;UK_Murray_James;jamesmurray_ldn;jamesmurray_ldn;no;UK_Murray_James.jpeg;m;17.09.1987;no;James;Murray;Lab;Conservative;UK;13;13;True;0;True;TRUE;12.12.2019;NA;TRUE
+4100;UK_Murray_Sheryll;;;;UK_Murray_Sheryll.jpeg;f;04.02.1956;no;Sheryll;Murray;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+1466;UK_Murrison_Andrew;;;;UK_Murrison_Andrew.jpeg;m;24.04.1961;no;Andrew;Murrison;Con;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;07.06.2001;NA;TRUE
+4082;UK_Nandy_Lisa;lisanandymp;lisanandymp;no;UK_Nandy_Lisa.jpeg;f;09.08.1979;no;Lisa;Nandy;Lab;Conservative;UK;65;65;True;0;True;TRUE;06.05.2010;NA;TRUE
+1601;UK_Neill_Robert;bob_neill4bromley;bob_neill4bromley;no;UK_Neill_Robert.jpeg;m;24.06.1952;no;Robert;Neill;Con;Conservative;UK;0;NA;True;0;False;TRUE;29.06.2006;30.05.2024;TRUE
+4420;UK_Newlands_Gavin;gavnewlandssnp;gavnewland;new_name;UK_Newlands_Gavin.jpeg;m;02.02.1980;no;Gavin;Newlands;SNP;Labour;UK;109;109;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4799;UK_Nichols_Charlotte;charlotte2153;charlotte2153;no;UK_Nichols_Charlotte.jpeg;f;05.04.1991;no;Charlotte;Nichols;Lab;Conservative;UK;182;182;True;0;True;TRUE;12.12.2019;NA;TRUE
+4851;UK_Nici_Lia;;;;UK_Nici_Lia.jpeg;f;01.01.1969;no;Lia;Nici;Con;Scottish National Party;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4415;UK_Nicolson_John;johnnicolsonmp;johnnicolsonmp;no;UK_Nicolson_John.jpeg;m;23.06.1961;no;John;Nicolson;SNP;Labour;UK;2;2;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4048;UK_Nokes_Caroline;nokes.caroline;nokes.caroline;no;UK_Nokes_Caroline.jpeg;f;26.06.1972;no;Caroline;Nokes;Con;Conservative;UK;69;69;True;0;True;TRUE;06.05.2010;NA;TRUE
+3991;UK_Norman_Jesse;jesse4hereford;jesse4hereford;no;UK_Norman_Jesse.jpeg;m;23.06.1962;no;Jesse;Norman;Con;Scottish National Party;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+4641;UK_Norris_Alex;;;;UK_Norris_Alex.jpeg;m;01.01.1984;no;Alex;Norris;Lab;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;NA;TRUE
+4679;UK_OBrien_Neil;neildotobrien;neildotobrien;no;UK_OBrien_Neil.jpeg;m;06.11.1978;no;Neil;O'Brien;Con;Conservative;UK;57;57;True;0;True;TRUE;08.06.2017;NA;TRUE
+4006;UK_Offord_Matthew;offordmatthew;offordmatthew;no;UK_Offord_Matthew.jpeg;m;03.09.1969;no;Matthew;Offord;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4371;UK_OHara_Brendan;brendanoharasnp;brendanoharasnp;no;UK_OHara_Brendan.jpeg;m;27.04.1963;no;Brendan;O'Hara;SNP;Labour  Co-op ;UK;12;12;True;0;True;TRUE;07.05.2015;NA;TRUE
+4591;UK_Olney_Sarah;saraholneyld;sarahjolney;new_name;UK_Olney_Sarah.jpeg;f;01.01.1977;no;Sarah;Olney;LD;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+4124;UK_Onwurah_Chi;chionwurahnclmp;chionwurahnclmp;no;UK_Onwurah_Chi.jpeg;f;12.04.1965;yes;Chi;Onwurah;Lab;Scottish National Party;UK;158;158;True;0;True;TRUE;06.05.2010;NA;TRUE
+4142;UK_Opperman_Guy;guyoppermanmp;guyoppermanmp;no;UK_Opperman_Guy.jpeg;m;18.05.1965;no;Guy;Opperman;Con;Liberal Democrat;UK;15;15;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4820;UK_Oppong-Asare_Abena;abena.oppongasare.mp;abena.oppongasare.mp;no;UK_Oppong-Asare_Abena.jpeg;f;08.02.1983;yes;Abena;Oppong-Asare;Lab;Labour;UK;273;273;True;0;True;TRUE;12.12.2019;NA;TRUE
+4515;UK_Osamor_Kate;kateosamormp;kateosamormp;no;UK_Osamor_Kate.jpeg;f;15.08.1968;yes;Kate;Osamor;Lab;Conservative;UK;46;46;True;0;True;TRUE;07.05.2015;NA;TRUE
+4783;UK_Osborne_Kate;kateosbornemp;kateosbornemp;no;UK_Osborne_Kate.jpeg;f;18.06.1966;no;Kate;Osborne;Lab;Labour;UK;1713;1713;True;0;True;TRUE;12.12.2019;NA;TRUE
+4413;UK_Oswald_Kirsten;kirsteneastren;kirsteneastren;no;UK_Oswald_Kirsten.jpeg;f;21.12.1972;no;Kirsten;Oswald;SNP;Labour  Co-op ;UK;473;473;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4779;UK_Owatemi_Taiwo;taiwo_owatemi;taiwo_owatemi;no;UK_Owatemi_Taiwo.jpeg;f;22.07.1992;yes;Taiwo;Owatemi;Lab;Labour;UK;514;514;True;0;True;TRUE;12.12.2019;NA;TRUE
+4777;UK_Owen_Sarah;sarahowenmp;sarahowenmp;no;UK_Owen_Sarah.jpeg;f;11.01.1983;no;Sarah;Owen;Lab;Scottish National Party;UK;110;110;True;0;True;TRUE;12.12.2019;NA;TRUE
+4129;UK_Paisley_Ian;leader.paisley;leader.paisley;no;UK_Paisley_Ian.jpeg;m;06.04.1926;no;Ian;Paisley;DUP;Labour;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4072;UK_Parish_Neil;;;;UK_Parish_Neil ;m;26.05.1956;no;Neil;Parish;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;04.05.2022;FALSE
+4066;UK_Patel_Priti;pritipatel;pritipatel;no;UK_Patel_Priti.jpeg;f;29.03.1972;no;Priti;Patel;Con;Labour;UK;323;323;True;0;True;TRUE;06.05.2010;NA;TRUE
+4052;UK_Pawsey_Mark;mark.pawsey.mp;mark.pawsey.mp;no;UK_Pawsey_Mark.jpeg;m;16.01.1957;no;Mark;Pawsey;Con;Democratic Unionist Party;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+4607;UK_Peacock_Stephanie;;;;UK_Peacock_Stephanie.jpeg;f;19.12.1986;no;Stephanie;Peacock;Lab;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;NA;TRUE
+1528;UK_Penning_Mike;;;;UK_Penning_Mike.jpeg;m;28.09.1957;no;Mike;Penning;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4520;UK_Pennycook_Matthew;mattpennycookmp;mattpennycookmp;no;UK_Pennycook_Matthew.jpeg;m;29.10.1982;no;Matthew;Pennycook;Lab;Labour;UK;0;NA;True;0;False;TRUE;07.05.2015;NA;TRUE
+1584;UK_Penrose_John;johnpenrosewsm;johnpenrosewsm;no;UK_Penrose_John.jpeg;m;22.06.1964;no;John;Penrose;Con;Conservative;UK;38;38;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+3939;UK_Percy_Andrew;;;;UK_Percy_Andrew.jpeg;m;18.09.1977;no;Andrew;Percy;Con;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+3952;UK_Perkins_Toby;toby_perkinsmp;toby_perkinsmp;no;UK_Perkins_Toby.jpeg;m;12.08.1970;no;Toby;Perkins;Lab;Conservative;UK;70;70;True;0;True;TRUE;06.05.2010;NA;TRUE
+4370;UK_Phillips_Jess;jessphillipsmp;jessphillipsmp;no;UK_Phillips_Jess.jpeg;f;01.01.1981;no;Jess;Phillips;Lab;Conservative;UK;109;109;True;0;True;TRUE;07.05.2015;NA;TRUE
+4046;UK_Phillipson_Bridget;bridgetphillipsonmp;bridgetphillipsonmp;no;UK_Phillipson_Bridget.jpeg;f;19.12.1983;no;Bridget;Phillipson;Lab;Labour;UK;135;135;True;0;True;TRUE;06.05.2010;NA;TRUE
+4503;UK_Philp_Chris;;;;UK_Philp_Chris.jpeg;m;06.07.1976;no;Chris;Philp;Con;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4075;UK_Pincher_Christopher;;;;UK_Pincher_Christopher.jpeg;m;24.09.1969;no;Christopher;Pincher;Ind;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;07.09.2023;FALSE
+4682;UK_Pollard_Luke;lukepollard;lukepollard;no;UK_Pollard_Luke.jpeg;m;10.04.1980;no;Luke;Pollard;Lab;Conservative;UK;372;372;True;0;True;TRUE;08.06.2017;NA;TRUE
+3932;UK_Poulter_Dan;;;;UK_Poulter_Dan.jpeg;m;30.10.1978;no;Dan;Poulter;Con;Independent;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4522;UK_Pow_Rebecca;rebeccapowtaunton;rebeccapowtaunton;no;UK_Pow_Rebecca.jpeg;f;10.10.1960;no;Rebecca;Pow;Con;Labour  Co-op ;UK;75;75;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4263;UK_Powell_Lucy;lucympowell;lucympowell;no;UK_Powell_Lucy.jpeg;f;10.10.1974;no;Lucy;Powell;Lab;Conservative;UK;30;30;True;0;True;TRUE;15.11.2012;NA;TRUE
+4401;UK_Prentis_Victoria;victoria_prentis;victoria_prentis;no;UK_Prentis_Victoria.jpeg;f;24.03.1971;no;Victoria;Prentis;Con;Conservative;UK;36;36;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+1576;UK_Pritchard_Mark;;;;UK_Pritchard_Mark.jpeg;m;22.11.1966;no;Mark;Pritchard;Con;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;05.05.2005;NA;TRUE
+4369;UK_Pursglove_Tom;;;;UK_Pursglove_Tom.jpeg;m;05.11.1988;no;Tom;Pursglove;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4917;UK_Qaisar_Anum;anumqaisarsnp;anumqaisarsnp;no;UK_Qaisar_Anum.jpeg;f;11.09.1992;yes;Anum;Qaisar;SNP;Conservative;UK;138;138;True;0;True;TRUE;13.05.2021;30.05.2024;TRUE
+4507;UK_Quin_Jeremy;;;;UK_Quin_Jeremy.jpeg;m;24.09.1968;no;Jeremy;Quin;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4423;UK_Quince_Will;willquincemp;willquincemp;no;UK_Quince_Will.jpeg;m;27.12.1982;no;Will;Quince;Con;Scottish National Party;UK;452;452;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+3924;UK_Qureshi_Yasmin;yasmin_qureshi_uk;yasmin_qureshi_uk;no;UK_Qureshi_Yasmin.jpeg;f;05.07.1963;yes;Yasmin;Qureshi;Lab;Conservative;UK;62;62;True;0;True;TRUE;06.05.2010;NA;TRUE
+4007;UK_Raab_Dominic;dominic.raab.mp;dominic.raab.mp;deleted;UK_Raab_Dominic.jpeg;m;25.02.1974;no;Dominic;Raab;Con;Conservative;UK;36;22;False;14;True;FALSE;06.05.2010;30.05.2024;TRUE
+5320;UK_Ramsay_Adrian;;;;UK_Ramsay_Adrian.jpeg;m;01.01.1981;no;Adrian;Ramsay;Green;Green Party;UK;NA;NA;;NA;;TRUE;04.07.2024;30.05.2024;FALSE
+4845;UK_Randall_Tom;;;;UK_Randall_Tom.jpeg;m;04.07.1981;no;Tom;Randall;Con;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+4356;UK_Rayner_Angela;angelaraynermp;angelaraynermp;no;UK_Rayner_Angela.jpeg;f;01.01.1980;no;Angela;Rayner;Lab;Conservative;UK;62;62;True;0;True;TRUE;07.05.2015;NA;TRUE
+14;UK_Redwood_John;;;;UK_Redwood_John.jpeg;m;15.06.1951;no;John;Redwood;Con;Conservative;UK;NA;NA;;NA;;TRUE;11.06.1987;30.05.2024;TRUE
+4268;UK_Reed_Steve;stevereedmp;stevereedmp;no;UK_Reed_Steve.jpeg;m;12.11.1963;no;Steve;Reed;Lab;Labour;UK;4;4;True;0;True;TRUE;29.11.2012;NA;TRUE
+4525;UK_Rees_Christina;christina_reesmp;christina_reesmp;no;UK_Rees_Christina.jpeg;f;21.02.1954;no;Christina;Rees;Ind;Labour  Co-op ;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+4099;UK_Rees-Mogg_Jacob;jacob_rees_mogg;jacob_rees_mogg;no;UK_Rees-Mogg_Jacob.jpeg;m;24.05.1969;no;Jacob;Rees-Mogg;Con;Conservative;UK;34;34;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4620;UK_Reeves_Ellie;elliereevesmp;elliereevesmp;new_name;UK_Reeves_Ellie.jpeg;f;11.12.1980;no;Ellie;Reeves;Lab;Labour  Co-op ;UK;2;2;True;0;True;TRUE;08.06.2017;NA;TRUE
+4031;UK_Reeves_Rachel;rachelreevesmp;rachelreevesmp;no;UK_Reeves_Rachel.jpeg;f;13.02.1979;no;Rachel;Reeves;Lab;Conservative;UK;108;108;True;0;True;TRUE;06.05.2010;NA;TRUE
+4119;UK_Reynolds_Jonathan;jonathanreynoldsmp;jonathanreynoldsmp;no;UK_Reynolds_Jonathan.jpeg;m;28.08.1980;no;Jonathan;Reynolds;Lab;Labour;UK;68;68;True;0;True;TRUE;06.05.2010;NA;TRUE
+4764;UK_Ribeiro-Addy_Bell;bell_ribeiroaddy;bell_ribeiroaddy;no;UK_Ribeiro-Addy_Bell.jpeg;f;01.03.1985;yes;Bell;Ribeiro-Addy;Lab;Labour;UK;768;768;True;0;True;TRUE;12.12.2019;NA;TRUE
+4868;UK_Richards_Nicola;nicolarichardsmp;_nicolafrichards94_;new_name;UK_Richards_Nicola.jpeg;f;19.12.1994;no;Nicola;Richards;Con;Labour  Co-op ;UK;249;249;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4840;UK_Richardson_Angela;angelarichardson_uk;angelarichardson_uk;no;UK_Richardson_Angela.jpeg;f;21.10.1974;no;Angela;Richardson;Con;Labour;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+4457;UK_Rimmer_Marie;;;;UK_Rimmer_Marie.jpeg;f;27.04.1947;no;Marie;Rimmer;Lab;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4810;UK_Roberts_Rob;;;;UK_Roberts_Rob.jpeg;m;15.10.1979;no;Rob;Roberts;Ind;Independent;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+253;UK_Robertson_Laurence;;;;UK_Robertson_Laurence.jpeg;m;29.03.1958;no;Laurence;Robertson;Con;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4360;UK_Robinson_Gavin;;;;UK_Robinson_Gavin.jpeg;m;01.11.1984;no;Gavin;Robinson;DUP;Independent;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4406;UK_Robinson_Mary;;;;UK_Robinson_Mary.jpeg;f;23.08.1955;no;Mary;Robinson;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4654;UK_Rodda_Matt;mattrodda_rdg;mattrodda_rdg;no;UK_Rodda_Matt.jpeg;m;15.12.1966;no;Matt;Rodda;Lab;Democratic Unionist Party;UK;262;262;True;0;True;TRUE;08.06.2017;NA;TRUE
+1447;UK_Rosindell_Andrew;andrewrosindellmp;andrewrosindellmp;no;UK_Rosindell_Andrew.jpeg;m;17.03.1966;no;Andrew;Rosindell;Con;Conservative;UK;3;3;True;0;True;TRUE;07.06.2001;NA;TRUE
+4627;UK_Ross_Douglas;douglas.ross.mp;douglas.ross.mp;no;UK_Ross_Douglas.jpeg;m;09.04.1983;no;Douglas;Ross;Con;Labour;UK;21;21;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4652;UK_Rowley_Lee;lee4ned;lee4ned;no;UK_Rowley_Lee.jpeg;m;01.01.1980;no;Lee;Rowley;Con;Conservative;UK;56;56;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+4812;UK_Russell_Dean;dean_russell_mp;dean_russell_watford;new_name;UK_Russell_Dean.jpeg;m;08.05.1976;no;Dean;Russell;Con;Conservative;UK;403;403;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4615;UK_Russell-Moyle_Lloyd;;;;UK_Russell-Moyle_Lloyd.jpeg;m;14.09.1986;no;Lloyd;Russell-Moyle;Lab;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;30.05.2024;TRUE
+4033;UK_Rutley_David;davidrutleyf2b7;davidrutleyf2b7;no;UK_Rutley_David.jpeg;m;07.03.1961;no;David;Rutley;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+3945;UK_Javid_Sajid;sajidjavid;sajidjavid;no;UK_Javid_Sajid.jpeg;m;05.12.1969;yes;Sajid;Javid;Con;Conservative;UK;32;32;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4760;UK_Sambrook_Gary;sambrookgary.mp;sambrookgary.mp;no;UK_Sambrook_Gary.jpeg;m;01.06.1989;no;Gary;Sambrook;Con;Labour  Co-op ;UK;6;6;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4521;UK_Saville-Roberts_Liz;liz_saville_roberts;liz_saville_roberts;no;UK_Saville-Roberts_Liz.jpeg;f;16.12.1965;no;Liz;Saville-Roberts;PC;Conservative;UK;126;126;True;0;True;TRUE;07.05.2015;NA;TRUE
+4863;UK_Saxby_Selaine;selaine_saxby_mp;selaine_saxby;new_name;UK_Saxby_Selaine.jpeg;f;25.11.1970;no;Selaine;Saxby;Con;Plaid Cymru;UK;27;27;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4414;UK_Scully_Paul;scullyps;scullyps;no;UK_Scully_Paul.jpeg;m;29.04.1968;no;Paul;Scully;Con;Conservative;UK;29;29;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4681;UK_Seely_Bob;iowbobseely;iowbobseely;no;UK_Seely_Bob.jpeg;m;01.01.1966;no;Bob;Seely;Con;Conservative;UK;127;127;True;0;True;TRUE;08.06.2017;30.05.2024;TRUE
+1453;UK_Selous_Andrew;andrew.selous;;deleted;UK_Selous_Andrew.jpeg;m;27.04.1962;no;Andrew;Selous;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4409;UK_Shah_Naz;nazshahbfd;nazshahbfd;no;UK_Shah_Naz.jpeg;f;13.11.1973;yes;Naz;Shah;Lab;Conservative;UK;58;58;True;0;True;TRUE;07.05.2015;NA;TRUE
+4131;UK_Shannon_Jim;;;;UK_Shannon_Jim.jpeg;m;25.03.1955;no;Jim;Shannon;DUP;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+1582;UK_Shapps_Grant;grantshapps;grantshapps;no;UK_Shapps_Grant.jpeg;m;14.09.1968;no;Grant;Shapps;Con;Democratic Unionist Party;UK;159;159;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4014;UK_Sharma_Alok;aloksharmardg;aloksharmardg;no;UK_Sharma_Alok.jpeg;m;07.09.1967;yes;Alok;Sharma;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;30.05.2024;TRUE
+1604;UK_Sharma_Virendra;virendra_sharma_mp;virendra_sharma_mp;no;UK_Sharma_Virendra.jpeg;m;05.04.1947;yes;Virendra;Sharma;Lab;Conservative;UK;379;379;True;0;True;TRUE;19.07.2007;30.05.2024;TRUE
+411;UK_Sheerman_Barry;bsheermanmp;bsheermanmp;no;UK_Sheerman_Barry.jpeg;m;17.08.1940;no;Barry;Sheerman;Lab;Labour;UK;0;NA;True;0;False;TRUE;03.05.1979;30.05.2024;TRUE
+3997;UK_Shelbrooke_Alec;;;;UK_Shelbrooke_Alec.jpeg;m;10.01.1976;no;Alec;Shelbrooke;Con;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4453;UK_Sheppard_Tommy;tommysheppardsnp;tommysheppardsnp;no;UK_Sheppard_Tommy.jpeg;m;06.03.1959;no;Tommy;Sheppard;SNP;Conservative;UK;10;10;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4518;UK_Siddiq_Tulip;tulipsiddiq;tulipsiddiq;no;UK_Siddiq_Tulip.jpeg;f;16.09.1982;yes;Tulip;Siddiq;Lab;Scottish National Party;UK;254;254;True;0;True;TRUE;07.05.2015;NA;TRUE
+4872;UK_Simmonds_David;;;;UK_Simmonds_David.jpeg;m;22.02.1976;no;David;Simmonds;Con;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+4638;UK_Singh-Dhesi_Tanmanjeet;tandhesi;tandhesi;no;UK_Singh-Dhesi_Tanmanjeet.jpeg;m;17.08.1978;yes;Tanmanjeet;Singh-Dhesi;Lab;Conservative;UK;457;457;True;0;True;TRUE;08.06.2017;NA;TRUE
+4021;UK_Skidmore_Chris;;;;UK_Skidmore_Chris.jpeg;m;17.05.1981;no;Chris;Skidmore;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;08.01.2024;TRUE
+1516;UK_Slaughter_Andy;hammersmithandy;hammersmithandy;no;UK_Slaughter_Andy.jpeg;m;29.09.1960;no;Andy;Slaughter;Lab;Labour;UK;0;NA;True;0;False;TRUE;05.05.2005;NA;TRUE
+4738;UK_Smith_Alyn;alynsmithsnp;alynsmithsnp;no;UK_Smith_Alyn.jpeg;m;15.09.1973;no;Alyn;Smith;SNP;Scottish National Party;UK;274;274;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4436;UK_Smith_Cat;catsmithmp;catsmithmp;no;UK_Smith_Cat.jpeg;f;16.06.1985;no;Cat;Smith;Lab;Labour;UK;99;99;True;0;True;TRUE;07.05.2015;NA;TRUE
+1609;UK_Smith_Chloe;chloe_smith_mp;;deleted;UK_Smith_Chloe.jpeg;f;17.05.1982;no;Chloe;Smith;Con;Conservative;UK;NA;NA;;NA;;TRUE;23.07.2009;30.05.2024;TRUE
+4778;UK_Smith_Greg;gregsmith_uk;gregsmith_uk;no;UK_Smith_Greg.jpeg;m;03.03.1979;no;Greg;Smith;Con;Conservative;UK;327;327;True;0;True;TRUE;12.12.2019;NA;TRUE
+3960;UK_Smith_Henry;;;;UK_Smith_Henry.jpeg;m;14.05.1969;no;Henry;Smith;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4456;UK_Smith_Jeff;jeffsmithmp;mr.jeffsmith;new_name;UK_Smith_Jeff.jpeg;m;26.01.1963;no;Jeff;Smith;Lab;Labour;UK;21;21;True;0;True;TRUE;07.05.2015;NA;TRUE
+4118;UK_Smith_Julian;julian.smith.mp;julian.smith.mp;no;UK_Smith_Julian.jpeg;m;30.08.1971;no;Julian;Smith;Con;Conservative;UK;71;71;True;0;True;TRUE;06.05.2010;NA;TRUE
+3928;UK_Smith_Nick;nicksmithmp;nicksmithmp;no;UK_Smith_Nick.jpeg;m;14.01.1960;no;Nick;Smith;Lab;Labour;UK;63;63;True;0;True;TRUE;06.05.2010;NA;TRUE
+4478;UK_Smith_Royston;roystonsmith;;deleted;UK_Smith_Royston.jpeg;m;13.05.1964;no;Royston;Smith;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4444;UK_Smyth_Karin;karinsmythlabour;;deleted;UK_Smyth_Karin.jpeg;f;08.09.1964;no;Karin;Smyth;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE
+4658;UK_Sobel_Alex;alexsobelmp;alexsobelmp;no;UK_Sobel_Alex.jpeg;m;26.04.1975;no;Alex;Sobel;Lab;Labour  Co-op ;UK;0;NA;True;0;False;TRUE;08.06.2017;NA;TRUE
+4372;UK_Solloway_Amanda;asollowayuk;amandasollowaymp;new_name;UK_Solloway_Amanda.jpeg;f;04.06.1961;no;Amanda;Solloway;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+318;UK_Spellar_John;;;;UK_Spellar_John.jpeg;m;05.08.1947;no;John;Spellar;Lab;Labour;UK;NA;NA;;NA;;TRUE;28.10.1982;30.05.2024;TRUE
+4785;UK_Spencer_Ben;;;;UK_Spencer_Ben.jpeg;m;11.12.1989;no;Ben;Spencer;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;NA;TRUE
+4055;UK_Spencer_Mark;markspencer1;markspencer1;no;UK_Spencer_Mark.jpeg;m;20.01.1970;no;Mark;Spencer;Con;Conservative;UK;14;14;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4866;UK_Stafford_Alexander;alexander.stafford;alexanderstaffordmp;new_name;UK_Stafford_Alexander.jpeg;m;19.07.1987;no;Alexander;Stafford;Con;Conservative;UK;17;17;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4514;UK_Starmer_Keir;keirstarmer;keirstarmer;no;UK_Starmer_Keir.jpeg;m;02.09.1962;no;Keir;Starmer;Lab;Labour;UK;322;322;True;0;True;TRUE;07.05.2015;NA;TRUE
+4463;UK_Stephens_Chris;;;;UK_Stephens_Chris.jpeg;m;01.01.1973;no;Chris;Stephens;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4044;UK_Stephenson_Andrew;;;;UK_Stephenson_Andrew.jpeg;m;17.02.1981;no;Andrew;Stephenson;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4425;UK_Stevens_Jo;jostevenslabour;jostevenslabour;no;UK_Stevens_Jo.jpeg;f;06.09.1966;no;Jo;Stevens;Lab;Labour;UK;531;531;True;0;True;TRUE;07.05.2015;NA;TRUE
+4750;UK_Stevenson_Jane;jane_stevenson.mp;janestevenson4wolvesne;new_name;UK_Stevenson_Jane.jpeg;f;18.02.1971;no;Jane;Stevenson;Con;Conservative;UK;21;21;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+3942;UK_Stevenson_John;johnstevensonmp;;deleted;UK_Stevenson_John.jpeg;m;04.07.1963;no;John;Stevenson;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+3919;UK_Stewart_Bob;;;;UK_Stewart_Bob.jpeg;m;07.07.1949;no;Bob;Stewart;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4015;UK_Stewart_Iain;iainstewart4mk;iainstewart4mk;no;UK_Stewart_Iain.jpeg;m;18.09.1972;no;Iain;Stewart;Con;Conservative;UK;10;10;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4612;UK_Stone_Jamie;jamiestonemp;jamiestonemp;no;UK_Stone_Jamie.jpeg;m;16.06.1954;no;Jamie;Stone;LD;Liberal Democrat;UK;46;46;True;0;True;TRUE;08.06.2017;NA;TRUE
+234;UK_Streeter_Gary;;;;UK_Streeter_Gary.jpeg;m;02.10.1955;no;Gary;Streeter;Con;Conservative;UK;NA;NA;;NA;;TRUE;09.04.1992;30.05.2024;TRUE
+4504;UK_Streeting_Wes;wesstreeting;wesstreeting;no;UK_Streeting_Wes.jpeg;m;21.01.1983;no;Wes;Streeting;Lab;Labour;UK;110;110;True;0;True;TRUE;07.05.2015;NA;TRUE
+3935;UK_Stride_Mel;meljstride;meljstride;no;UK_Stride_Mel.jpeg;m;30.09.1961;no;Mel;Stride;Con;Conservative;UK;0;NA;True;0;False;TRUE;06.05.2010;NA;TRUE
+449;UK_Stringer_Graham;;;;UK_Stringer_Graham.jpeg;m;17.02.1950;no;Graham;Stringer;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+1482;UK_Stuart_Graham;grahamstuartmp;grahamstuartmp;no;UK_Stuart_Graham.jpeg;m;12.03.1962;no;Graham;Stuart;Con;Conservative;UK;29;29;True;0;True;TRUE;05.05.2005;NA;TRUE
+4079;UK_Sturdy_Julian;;;;UK_Sturdy_Julian.jpeg;m;03.06.1971;no;Julian;Sturdy;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4786;UK_Sultana_Zarah;zarahsultanamp;zarahsultanamp;no;UK_Sultana_Zarah.jpeg;f;01.01.1992;yes;Zarah;Sultana;Lab;Labour;UK;523;523;True;0;True;TRUE;12.12.2019;NA;TRUE
+4483;UK_Sunak_Rishi;rishisunakmp;rishisunakmp;no;UK_Sunak_Rishi.jpeg;m;12.05.1980;yes;Rishi;Sunak;Con;Conservative;UK;80;80;True;0;True;TRUE;07.05.2015;NA;TRUE
+4767;UK_Sunderland_James;jamessunderlandmp;jamessunderlandmp;no;UK_Sunderland_James.jpeg;m;06.06.1970;no;James;Sunderland;Con;Conservative;UK;204;204;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+55;UK_Swayne_Desmond;;;;UK_Swayne_Desmond.jpeg;m;20.08.1956;no;Desmond;Swayne;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+245;UK_Syms_Robert;;;;UK_Syms_Robert.jpeg;m;15.08.1956;no;Robert;Syms;Con;Conservative;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+1383;UK_Tami_Mark;mark.tami;mark.tami;no;UK_Tami_Mark.jpeg;m;03.10.1962;no;Mark;Tami;Lab;Labour;UK;0;NA;True;0;False;TRUE;07.06.2001;NA;TRUE
+4829;UK_Tarry_Sam;samtarrymp;samtarrymp;no;UK_Tarry_Sam.jpeg;m;01.08.1982;no;Sam;Tarry;Lab;Labour;UK;49;49;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4430;UK_Thewliss_Alison;thewlissalison;thewlissalison;no;UK_Thewliss_Alison.jpeg;f;13.09.1982;no;Alison;Thewliss;SNP;Scottish National Party;UK;11;11;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+177;UK_Thomas_Derek;derekthomasmp;;deleted;UK_Thomas_Derek.jpeg;m;20.07.1972;no;Derek;Thomas;Lab;Labour  Co-op ;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4479;UK_Thomas_Gareth;garethtmp;garethtmp;no;UK_Thomas_Gareth.jpeg;m;25.09.1954;no;Gareth;Thomas;Lab;Labour;UK;333;333;True;0;True;TRUE;07.05.2015;NA;TRUE
+4532;UK_Thomas-Symonds_Nick;nicktorfaen;nicktorfaen;no;UK_Thomas-Symonds_Nick.jpeg;m;26.05.1980;no;Nick;Thomas-Symonds;Con;Conservative;UK;21;21;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4482;UK_Thompson_Owen;owenthompsonmp;owenthompsonmp;no;UK_Thompson_Owen.jpeg;m;17.03.1978;no;Owen;Thompson;SNP;Scottish National Party;UK;9;9;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4796;UK_Thomson_Richard;rthomsonmp;rthomsonmp;no;UK_Thomson_Richard.jpeg;m;16.06.1976;no;Richard;Thomson;SNP;Scottish National Party;UK;2;2;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+1536;UK_Thornberry_Emily;emily.thornberry;emily.thornberry;no;UK_Thornberry_Emily.jpeg;f;27.07.1960;no;Emily;Thornberry;Lab;Labour;UK;302;302;True;0;True;TRUE;05.05.2005;NA;TRUE
+4447;UK_Throup_Maggie;maggiethrouperewash;maggiethrouperewash;no;UK_Throup_Maggie.jpeg;f;27.01.1957;no;Maggie;Throup;Con;Conservative;UK;0;NA;True;0;False;TRUE;07.05.2015;30.05.2024;TRUE
+163;UK_Timms_Stephen;;;;UK_Timms_Stephen.jpeg;m;29.07.1955;no;Stephen;Timms;Lab;Labour;UK;NA;NA;;NA;;TRUE;09.06.1994;NA;TRUE
+1605;UK_Timpson_Edward;edward4eddisbury;edwardtimpsoncbekc;new_name;UK_Timpson_Edward.jpeg;m;26.12.1973;no;Edward;Timpson;Con;Conservative;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+4487;UK_Tolhurst_Kelly;kelly.tolhurst;kelly.tolhurst;no;UK_Tolhurst_Kelly.jpeg;f;23.08.1978;no;Kelly;Tolhurst;Con;Conservative;UK;33;33;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4105;UK_Tomlinson_Justin;;;;UK_Tomlinson_Justin.jpeg;m;05.11.1976;no;Justin;Tomlinson;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4497;UK_Tomlinson_Michael;;;;UK_Tomlinson_Michael.jpeg;m;01.10.1977;no;Michael;Tomlinson;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4509;UK_Tracey_Craig;craig4nwarks;craig4nwarks;no;UK_Tracey_Craig.jpeg;m;21.08.1974;no;Craig;Tracey;Con;Conservative;UK;15;15;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+4531;UK_Trevelyan_Anne-Marie;;;;UK_Trevelyan_Anne-Marie.jpeg;f;06.04.1969;no;Anne-Marie;Trevelyan;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+410;UK_Trickett_Jon;jon_trickett_labour;jon_trickett_labour;no;UK_Trickett_Jon.jpeg;m;02.07.1950;no;Jon;Trickett;Lab;Labour;UK;37;37;True;0;True;TRUE;01.02.1996;NA;TRUE
+4780;UK_Trott_Laura;lauratrottmp;lauratrott7oaks;new_name;UK_Trott_Laura.jpeg;f;07.12.1984;no;Laura;Trott;Con;Conservative;UK;47;47;True;0;True;TRUE;12.12.2019;NA;TRUE
+4097;UK_Truss_Elizabeth;elizabeth.truss.mp;trussliz;new_name;UK_Truss_Elizabeth.jpeg;f;26.07.1975;no;Elizabeth;Truss;Con;Conservative;UK;42;42;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+4462;UK_Tugendhat_Tom;tomtugendhat;tomtugendhat;no;UK_Tugendhat_Tom.jpeg;m;27.06.1973;no;Tom;Tugendhat;Con;Conservative;UK;114;114;True;0;True;TRUE;07.05.2015;NA;TRUE
+4030;UK_Turner_Karl;karlturnermp;;;UK_Turner_Karl.jpeg;m;15.04.1971;no;Karl;Turner;Lab;Labour;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+429;UK_Twigg_Derek;;;;UK_Twigg_Derek.jpeg;m;09.07.1959;no;Derek;Twigg;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;NA;TRUE
+4618;UK_Twist_Liz;;;;UK_Twist_Liz.jpeg;f;01.07.1956;no;Liz;Twist;Lab;Labour;UK;NA;NA;;NA;;TRUE;08.06.2017;NA;TRUE
+1496;UK_Vara_Shailesh;;;;UK_Vara_Shailesh.jpeg;m;04.09.1960;yes;Shailesh;Vara;Con;Conservative;UK;NA;NA;;NA;;TRUE;05.05.2005;30.05.2024;TRUE
+4076;UK_Vaz_Valerie;valerievazmp;valerievazmp;no;UK_Vaz_Valerie.jpeg;f;07.12.1954;yes;Valerie;Vaz;Lab;Labour;UK;4;4;True;0;True;TRUE;06.05.2010;NA;TRUE
+3957;UK_Vickers_Martin;;;;UK_Vickers_Martin.jpeg;m;13.09.1950;no;Martin;Vickers;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;NA;TRUE
+4844;UK_Vickers_Matt;mattvickersmp;mattvickersmp;no;UK_Vickers_Matt.jpeg;m;24.09.1983;no;Matt;Vickers;Con;Conservative;UK;353;353;True;0;True;TRUE;12.12.2019;NA;TRUE
+1500;UK_Villiers_Theresa;theresavilliers;theresavilliers;no;UK_Villiers_Theresa.jpeg;f;05.03.1968;no;Theresa;Villiers;Con;Conservative;UK;473;473;True;0;True;TRUE;05.05.2005;30.05.2024;TRUE
+4871;UK_Wakeford_Christian;christian_wakeford_mp;christian_wakeford_mp;no;UK_Wakeford_Christian.jpeg;m;09.11.1984;no;Christian;Wakeford;Lab;Labour;UK;139;139;True;0;True;TRUE;12.12.2019;NA;TRUE
+1493;UK_Walker_Charles;charleswalkermp;charleswalkermp;no;UK_Walker_Charles.jpeg;m;11.09.1967;no;Charles;Walker;Con;Conservative;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4091;UK_Walker_Robin;;;;UK_Walker_Robin.jpeg;m;12.04.1978;no;Robin;Walker;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+1539;UK_Wallace_Ben;;benwallacemp;new_name;UK_Wallace_Ben.jpeg;m;15.05.1970;no;Ben;Wallace;Con;Conservative;UK;0;NA;True;0;False;TRUE;05.05.2005;30.05.2024;TRUE
+4766;UK_Wallis_Jamie;jamie.wallis.mp;jamie.wallis.mp;no;UK_Wallis_Jamie.jpeg;m;02.06.1984;no;Jamie;Wallis;Con;Conservative;UK;67;67;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4526;UK_Warburton_David;;;;UK_Warburton_David.jpeg;m;28.10.1965;no;David;Warburton;Ind;Independent;UK;NA;NA;;NA;;TRUE;07.05.2015;19.06.2023;FALSE
+4361;UK_Warman_Matt;;;;UK_Warman_Matt.jpeg;m;01.09.1981;no;Matt;Warman;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4677;UK_Watling_Giles;;;;UK_Watling_Giles.jpeg;m;18.02.1953;no;Giles;Watling;Con;Conservative;UK;NA;NA;;NA;;TRUE;08.06.2017;30.05.2024;TRUE
+4802;UK_Webb_Suzanne;suzannewebbobe;suzannewebbmp;new_name;UK_Webb_Suzanne.jpeg;f;04.02.1966;no;Suzanne;Webb;Con;Conservative;UK;277;277;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4848;UK_Webbe_Claudia;claudiawebbe;claudiawebbe;no;UK_Webbe_Claudia.jpeg;f;08.03.1965;yes;Claudia;Webbe;Ind;Independent;UK;659;659;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4523;UK_West_Catherine;catherinewestmp;catherinewestmp;no;UK_West_Catherine.jpeg;f;14.09.1966;no;Catherine;West;Lab;Labour;UK;0;NA;True;0;False;TRUE;07.05.2015;NA;TRUE
+4617;UK_Western_Matt;mattwestern_mp;mattwestern_mp;no;UK_Western_Matt.jpeg;m;01.11.1962;no;Matt;Western;Lab;Labour;UK;112;112;True;0;True;TRUE;08.06.2017;NA;TRUE
+4979;UK_Western_Andrew;andrew.western.mp;andrew.western.mp;no;UK_Western_Andrew.jpeg;m;18.03.1985;yes;Andrew;Western;Lab;Labour;UK;NA;NA;;NA;;NA;15.12.2022;30.05.2024;FALSE
+4527;UK_Whately_Helen;helen_whately;helen_whately;no;UK_Whately_Helen.jpeg;f;01.01.1976;no;Helen;Whately;Con;Conservative;UK;21;21;True;0;True;TRUE;07.05.2015;NA;TRUE
+4053;UK_Wheeler_Heather;heatherwheeler.mp;heatherwheeler.mp;no;UK_Wheeler_Heather.jpeg;f;14.05.1959;no;Heather;Wheeler;Con;Conservative;UK;23;23;True;0;True;TRUE;06.05.2010;30.05.2024;TRUE
+62;UK_Whitehead_Alan;;;;UK_Whitehead_Alan.jpeg;m;15.09.1950;no;Alan;Whitehead;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+4385;UK_Whitford_Philippa;;;;UK_Whitford_Philippa.jpeg;f;24.12.1958;no;Philippa;Whitford;SNP;Scottish National Party;UK;NA;NA;;NA;;TRUE;07.05.2015;30.05.2024;TRUE
+4755;UK_Whitley_Mick;;;;UK_Whitley_Mick.jpeg;m;17.11.1951;no;Mick;Whitley;Lab;Labour;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+3940;UK_Whittaker_Craig;craigwhittakermp;;deleted;UK_Whittaker_Craig.jpeg;m;30.08.1962;no;Craig;Whittaker;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+39;UK_Whittingdale_John;;;;UK_Whittingdale_John.jpeg;m;16.10.1959;no;John;Whittingdale;Con;Conservative;UK;NA;NA;;NA;;TRUE;09.04.1992;NA;TRUE
+4869;UK_Whittome_Nadia;nadiawhittomemp;nadiawhittomemp;no;UK_Whittome_Nadia.jpeg;f;01.01.1996;yes;Nadia;Whittome;Lab;Labour;UK;517;517;True;0;True;TRUE;12.12.2019;NA;TRUE
+1428;UK_Wiggin_Bill;;;;UK_Wiggin_Bill.jpeg;m;04.06.1966;no;Bill;Wiggin;Con;Conservative;UK;NA;NA;;NA;;TRUE;07.06.2001;30.05.2024;TRUE
+4787;UK_Wild_James;jameswildmp;jameswildmp;no;UK_Wild_James.jpeg;m;01.01.1977;no;James;Wild;Con;Conservative;UK;221;221;True;0;True;TRUE;12.12.2019;NA;TRUE
+4438;UK_Williams_Craig;;;;UK_Williams_Craig.jpeg;m;07.06.1974;no;Craig;Williams;Con;Conservative;UK;NA;NA;;NA;;TRUE;12.12.2019;30.05.2024;TRUE
+1397;UK_Williams_Hywel;hywelwilliamsmp;hywelwilliamsmp;no;UK_Williams_Hywel.jpeg;m;14.05.1953;no;Hywel;Williams;PC;Plaid Cymru;UK;0;NA;True;0;False;TRUE;07.06.2001;30.05.2024;TRUE
+4108;UK_Williamson_Gavin;gavinwilliamson.mp;gavinwilliamson.mp;no;UK_Williamson_Gavin.jpeg;m;25.06.1976;no;Gavin;Williamson;Con;Conservative;UK;67;67;True;0;True;TRUE;06.05.2010;NA;TRUE
+4776;UK_Wilson_Munira;munira.wilson;munira.wilson;no;UK_Wilson_Munira.jpeg;f;26.04.1978;yes;Munira;Wilson;LD;Liberal Democrat;UK;0;NA;True;0;False;TRUE;12.12.2019;NA;TRUE
+1593;UK_Wilson_Sammy;;;;UK_Wilson_Sammy.jpeg;m;04.04.1953;no;Sammy;Wilson;DUP;Democratic Unionist Party;UK;NA;NA;;NA;;TRUE;05.05.2005;NA;TRUE
+4809;UK_Winter_Beth;bethwintermp;bethwintermp;no;UK_Winter_Beth.jpeg;f;04.10.1974;no;Beth;Winter;Lab;Labour;UK;0;NA;True;0;False;TRUE;12.12.2019;30.05.2024;TRUE
+390;UK_Winterton_Rosie;;;;UK_Winterton_Rosie.jpeg;f;10.08.1958;no;Rosie;Winterton;Lab;Labour;UK;NA;NA;;NA;;TRUE;01.05.1997;30.05.2024;TRUE
+1440;UK_Wishart_Pete;petewishartmp;petewishartsnp;new_name;UK_Wishart_Pete.jpeg;m;09.03.1962;no;Pete;Wishart;SNP;Scottish National Party;UK;12;12;True;0;True;TRUE;07.06.2001;NA;TRUE
+4384;UK_Wood_Mike;mikejwood;mikejwood;no;UK_Wood_Mike.jpeg;m;03.03.1946;no;Mike;Wood;Con;Conservative;UK;92;92;True;0;True;TRUE;07.05.2015;NA;TRUE
+4429;UK_Wragg_William;william.wragg;william.wragg;no;UK_Wragg_William.jpeg;m;11.12.1987;no;William;Wragg;Con;Conservative;UK;11;11;True;0;True;TRUE;07.05.2015;30.05.2024;TRUE
+1560;UK_Wright_Jeremy;jeremy.wright01;jeremy.wright01;no;UK_Wright_Jeremy.jpeg;m;24.10.1972;no;Jeremy;Wright;Con;Conservative;UK;164;164;True;0;True;TRUE;05.05.2005;NA;TRUE
+4598;UK_Yasin_Mohammad;yasinforbedford;yasinforbedford;no;UK_Yasin_Mohammad.jpeg;m;01.01.1971;yes;Mohammad;Yasin;Lab;Labour;UK;103;103;True;0;True;TRUE;08.06.2017;NA;TRUE
+4825;UK_Young_Jacob;jacobyoungmp;jacobyoungmp;no;UK_Young_Jacob.jpeg;m;02.02.1993;no;Jacob;Young;Con;Conservative;UK;578;578;True;0;True;TRUE;12.12.2019;30.05.2024;TRUE
+4113;UK_Zahawi_Nadhim;nadhimzahawi.mp;;private;UK_Zahawi_Nadhim.jpeg;m;02.06.1967;yes;Nadhim;Zahawi;Con;Conservative;UK;NA;NA;;NA;;TRUE;06.05.2010;30.05.2024;TRUE
+4382;UK_Zeichner_Daniel;;;;UK_Zeichner_Daniel.jpeg;m;09.11.1956;no;Daniel;Zeichner;Lab;Labour;UK;NA;NA;;NA;;TRUE;07.05.2015;NA;TRUE

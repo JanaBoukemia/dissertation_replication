@@ -1,0 +1,437 @@
+StartDate,Status,Progress,Duration..in.seconds.,Finished,ResponseId,UserLanguage,Einwilligung,Geschlecht,Alter,b_ser_pi_fem_1,b_ser_pi_prof_1,b_ser_pi_symp._1,b_smile_pi_fem_1,b_smile_pi_prof_1,b_smile_pi_symp._1,b_teeth_pi_fem_1,b_teeth_pi_prof_1,b_teeth_pi_symp._1,b_ser_bl_fem_1,b_ser_bl_prof_1,b_ser_bl_symp._1,b_smile_bl_fem_1,b_smile_bl_prof_1,b_smile_bl_symp_1,b_teeth_bl_fem_1,b_teeth_bl_prof_1,b_teeth_bl_symp._1,fpriv_smile_pi_fem_1,fpriv_smile_pi_prof_1,fpriv_smile_pi_symp._1,fpriv_teeth_pi_fem_1,fpriv_teeth_pi_prof_1,fpriv_teeth_pi_symp._1,fpriv_smile_bl_fem_1,fpriv_smile_bl_prof_1,fpriv_smile_bl_symp._1,b_smile_sh_fem_1,b_smile_sh_prof_1,b_smile_sh_symp._1,fprof_ser_pi_fem_1,fprof_ser_pi_prof_1,fprof_ser_pi_symp_1,fprof_teeth_pi_fem_1,fprof_teeth_pi_prof_1,fprof_teeth_pi_symp_1,fprof_teeth_bl_fem_1,fprof_teeth_bl_prof_1,fprof_teeth_bl_symp_1,bprof_ser_pi_fem._1,bprof_ser_pi_prof_1,bprof_ser_pi_symp._1,bprof_teeth_pi_fem_1,bprof_teeth_pi_prof._1,bprof_teeth_pi_symp_1,bprof_smile_bl_fem_1,bprof_smile_bl_prof._1,bprof_smile_bl_symp._1,bprof_ser_su_fem_1,bprof_ser_su_prof._1,bprof_ser_su_symp._1,mprof_ser_su_fem_1,mprof_ser_su_prof_1,mprof_ser_su_symp_1
+Start Date,Response Type,Progress,Duration (in seconds),Finished,P0001,User Language,"Wilkommen zu dieser Umfrage!
+
+Mit Ihrer Teilnahme leisten Sie einen wichtigen Beitrag zu dieser Studie. Herzlichen Dank! 
+
+
+
+Bevor Sie sich für die Teilnahme an dieser Studie entscheiden, ist es wichtig, dass Sie verstehen, warum die Forschung durchgeführt wird und was sie beinhaltet. Bitte nehmen Sie sich die Zeit, die folgenden Informationen sorgfältig zu lesen. 
+
+
+
+Was wird untersucht und wie? 
+
+Die Umfrage wird von Forschenden der Universität Basel durchgeführt und vom Schweizerischen Nationalfonds finanziert. In dieser Umfrage untersuchen wir, wie Menschen verschiedene visuelle Darstellungsweisen von Politikerinnen wahrnehmen.
+
+
+
+Wer kann teilnehmen? 
+
+Teilnehmen können Einwohner und Einwohnerinnen aus Deutschland, die mindestens 18 Jahre alt sind und fließend Deutsch sprechen 
+
+
+
+Was muss ich tun, um teilzunehmen? 
+
+Die Teilnahme besteht ausschließlich darin, eine Online-Umfrage auszufüllen. Sie sollten die Fragen sorgfältig lesen und durch das Anklicken von Kästchen beantworten. Wenn Sie nicht antworten möchten, können Sie die Antwort überspringen. Eine Pflicht zur Beantwortung einzelner Fragen besteht nicht. 
+
+
+
+Wie viel Zeit muss ich investieren? 
+
+Die Teilnahme dauert etwa 7 Minuten. 
+
+
+
+Erhalte ich eine Entschädigung für die Teilnahme?
+
+Teilnehmende werden durch Prolific entschädigt. Nach dem Beenden der Umfrage werden Sie zu Prolific weitergeleitet.
+
+
+
+Welche möglichen Nachteile und Risiken gibt es? 
+
+Mit der Teilnahme sind keine Risiken oder Nachteile verbunden. Die Fragen lösen weder physisches noch psychisches Unbehagen aus. Sollten technische Probleme auftreten oder Sie die Umfrage abbrechen, werden unvollständige Fragebögen gelöscht. Es besteht jederzeit die Möglichkeit, die Teilnahme zu beenden oder Ihre Einwilligung zu widerrufen. 
+
+
+
+Wofür werden meine Daten verwendet? 
+
+Ihre Angaben werden ausschließlich für wissenschaftliche Zwecke verwendet. Die Ergebnisse können in wissenschaftlichen Publikationen, Vorträgen oder auf Tagungen präsentiert werden. Dabei werden ausschließlich vollständig anonyme Daten verwendet und es werden keinerlei personenbezogene Informationen veröffentlicht. 
+
+
+
+Wo sind meine Daten sicher aufbewahrt und für wie lange? 
+
+Die Daten werden auf einer sicheren Serverumgebung der Universität Basel (Switchdrive) gespeichert. Die Speicherung erfolgt ausschließlich in anonymer Form. Ungültige oder unvollständige Datensätze (z. B. durch Abbruch der Umfrage) werden nach einem kurzen technischen Review gelöscht.
+
+
+
+Kann ich die Teilnahme verweigern oder abbrechen? 
+
+Ja. Die Teilnahme ist freiwillig. Sie können jederzeit ohne Angabe von Gründen abbrechen, ohne dass Ihnen daraus Nachteile entstehen.
+
+
+
+Wen kann ich kontaktieren, wenn ich nicht mehr teilnehmen möchte?
+
+Wenn Sie Ihre Teilnahme beenden oder Ihre Daten löschen lassen möchten, wenden Sie sich bitte an direkt an [removed] Sie werden nach Ihrer Prolific-ID gefragt, danach werden Ihre Daten gelöscht. 
+
+
+
+Wer finanziert die Studie? 
+
+Die Studie wird vom Schweizerischen Nationalfonds finanziert. Es bestehen keine finanziellen Interessen Dritter.
+
+
+
+Hiermit bestätige ich, dass ich mindestens 18 Jahre alt bin, die Informationen gelesen habe und an dieser Studie teilnehmen möchte.",Geben Sie bitte Ihr Geschlecht an.,"Bitte geben Sie an, in welchem Jahr Sie geboren sind.","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch).","Wie wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 0 (maskulin) bis 7 (feminin).","Wie professionell wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht professionell) bis 7 (sehr professionell).","Wie sympathisch wirkt die gezeigte Politikerin auf Sie?
+
+Bitte benutzen Sie die Skala von 1 (überhaupt nicht sympathisch) bis 7 (sehr sympathisch)."
+28.11.2025 10:30,Survey Preview,100,332,True,P0002,EN,Nein,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+01.12.2025 18:20,IP Address,100,217,True,P0003,EN,Ja,Männlich,2005,5,4,4,5,3,3,2,4,4,2,5,3,1,1,1,5,2,6,6,2,6,,,,3,3,6,,,,,,,2,4,3,,,,3,2,3,2,4,4,2,3,5,,,,,,
+02.12.2025 12:09,IP Address,100,722,True,P0004,EN,Ja,Männlich,1991,7,4,5,7,5,7,7,4,5,5,5,4,7,4,4,7,4,5,6,5,5,7,7,7,6,7,7,7,5,4,,,,7,7,7,,,,7,2,7,7,4,5,6,5,6,6,5,6,5,7,6
+02.12.2025 17:24,IP Address,100,147,True,P0005,DE,Ja,Männlich,2006,3,4,4,,,,,,,,,,,,,,,,,,,,,,3,4,7,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 17:27,IP Address,100,57,True,P0006,DE,Ja,Weiblich,2006,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 17:29,IP Address,100,51,True,P0007,DE,Ja,Weiblich,2004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 17:47,IP Address,100,344,True,P0008,DE,Ja,Weiblich,1997,6,5,6,5,6,6,6,6,6,,6,4,6,6,7,6,5,5,5,5,5,6,5,6,6,6,7,6,5,,,,,7,7,7,,,,4,4,4,5,4,5,6,6,5,6,5,6,4,6,4
+02.12.2025 18:16,IP Address,100,367,True,P0009,EN,Ja,Männlich,1998,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 20:45,IP Address,100,1452,True,P0010,DE,Ja,Weiblich,1998,6,5,6,6,6,6,6,6,6,5,7,6,7,6,6,6,6,6,6,6,7,6,6,7,6,7,6,6,6,6,,,,7,6,6,,,,6,6,6,6,6,6,6,7,6,6,6,6,6,6,6
+03.12.2025 09:35,IP Address,100,575,True,P0011,EN,Ja,Weiblich,1986,5,6,5,6,5,6,5,5,5,6,7,5,6,6,7,6,5,6,5,5,4,5,4,4,5,6,7,5,5,5,,,,7,6,6,,,,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+03.12.2025 13:19,Survey Preview,100,676,True,P0012,DE,Ja,Männlich,1986,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,,,,4,4,4,,,,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+03.12.2025 13:33,Survey Preview,100,455,True,P0013,EN,Ja,Männlich,1995,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,,,,4,4,4,,,,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+02.12.2025 11:10,IP Address,1,23190,False,P0014,EN,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 17:42,IP Address,6,1905,False,P0015,EN,Ja,Weiblich,2002,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+02.12.2025 14:47,IP Address,97,21487,False,P0016,EN,Ja,Männlich,1992,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+03.12.2025 08:49,IP Address,99,231,False,P0017,EN,Ja,Männlich,2000,,,,6,4,5,6,5,5,,,,,,,6,5,5,,,,5,5,5,4,6,5,,,,,,,,,,,,,5,6,5,,,,,,,,,,,,
+04.12.2025 11:21,IP Address,100,119,True,P0018,DE,Ja,Weiblich,2001,1,1,1,6,1,1,7,6,6,1,1,1,1,1,5,1,3,3,2,3,3,6,5,2,7,7,7,7,1,1,,,,5,6,6,,,,6,7,2,1,1,1,7,2,3,1,1,1,7,7,7
+04.12.2025 11:21,IP Address,100,250,True,P0019,DE,Ja,Weiblich,1998,5,5,5,6,6,6,6,5,6,5,5,3,6,5,6,6,6,7,5,6,7,6,5,6,5,5,5,6,6,7,,,,6,5,6,,,,6,6,5,6,6,5,6,6,5,5,6,6,5,6,6
+04.12.2025 11:21,IP Address,100,301,True,P0020,EN,Ja,Weiblich,2001,5,3,3,7,5,5,6,3,5,7,3,3,6,4,5,6,3,5,5,6,4,5,6,6,4,6,5,6,4,5,,,,5,7,6,,,,6,6,3,6,4,3,6,5,5,5,6,6,2,6,2
+04.12.2025 11:21,IP Address,100,302,True,P0021,EN,Ja,Weiblich,1997,7,5,4,7,6,7,7,5,7,7,6,4,7,5,4,7,5,5,7,6,5,7,5,7,7,6,5,7,6,7,,,,7,6,6,,,,7,7,3,7,7,4,7,5,3,7,7,4,5,7,2
+04.12.2025 11:21,IP Address,100,314,True,P0022,DE,Ja,Weiblich,1996,4,3,4,4,3,5,5,3,5,4,4,4,5,3,5,5,5,5,5,4,4,5,4,5,5,5,5,4,3,5,,,,5,4,6,,,,6,5,3,6,5,5,5,5,4,5,5,4,5,6,4
+04.12.2025 11:21,IP Address,100,315,True,P0023,DE,Ja,Männlich,2001,6,4,4,6,4,5,6,4,5,4,4,2,5,4,4,6,4,5,5,4,4,4,6,6,5,7,6,7,4,6,,,,6,6,6,,,,7,5,5,6,5,5,7,3,5,5,6,5,3,7,4
+04.12.2025 11:21,IP Address,100,311,True,P0024,EN,Ja,Weiblich,1998,6,4,4,6,5,6,7,5,7,3,2,2,7,7,7,7,6,7,5,4,4,7,6,7,7,7,7,7,7,7,,,,7,6,7,,,,5,4,4,7,5,7,4,7,7,4,7,7,5,7,4
+04.12.2025 11:21,IP Address,100,323,True,P0025,DE,Ja,Männlich,2001,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,5,6,6,6,5,6,5,6,6,5,6,6,6,6,,,,6,6,5,,,,6,6,6,6,6,6,6,6,6,5,5,6,5,6,5
+04.12.2025 11:21,IP Address,100,325,True,P0026,DE,Ja,Weiblich,1999,7,5,5,6,6,6,6,6,6,6,5,3,6,6,6,7,6,6,6,5,5,7,6,7,6,7,6,7,6,7,,,,6,7,6,,,,7,5,4,7,6,5,7,7,5,7,7,6,5,6,2
+04.12.2025 11:21,IP Address,100,313,True,P0027,DE,Ja,Weiblich,1999,5,4,5,4,3,3,5,5,5,3,2,2,3,3,3,4,4,4,5,4,5,6,5,6,5,5,5,4,4,4,,,,6,6,6,,,,6,5,6,6,5,5,6,5,5,5,6,5,5,6,4
+04.12.2025 11:21,IP Address,100,323,True,P0028,EN,Ja,Weiblich,2002,6,5,3,6,6,5,6,6,5,6,4,4,6,6,6,6,6,6,5,3,3,5,6,3,6,3,3,6,5,2,,,,6,6,4,,,,6,6,6,6,6,6,6,6,6,6,6,4,5,6,4
+04.12.2025 11:21,IP Address,100,337,True,P0029,EN,Ja,Weiblich,2002,7,1,6,7,1,7,7,3,7,6,2,6,5,3,5,6,4,6,5,4,4,6,4,6,4,5,5,6,5,5,,,,5,4,5,,,,6,2,6,7,2,7,7,2,7,5,5,6,5,7,6
+04.12.2025 11:21,IP Address,100,340,True,P0030,EN,Ja,Männlich,2004,5,5,4,6,6,6,6,6,6,5,6,5,6,6,4,6,6,5,6,5,5,5,5,5,5,6,6,6,6,6,,,,5,7,6,,,,6,6,6,6,6,6,6,6,6,5,7,6,4,6,6
+04.12.2025 11:21,IP Address,100,356,True,P0031,DE,Ja,Weiblich,1999,5,5,4,6,4,4,6,5,5,5,4,3,5,5,4,5,5,4,5,5,6,6,4,5,6,4,4,6,5,4,,,,6,5,4,,,,6,5,4,6,5,5,6,6,6,6,6,5,6,6,4
+04.12.2025 11:21,IP Address,100,372,True,P0032,DE,Ja,Weiblich,2001,6,3,3,6,4,6,6,2,6,6,5,5,5,5,4,6,3,6,6,4,2,4,4,4,3,3,4,4,6,7,,,,6,2,6,,,,6,2,3,6,3,6,6,5,6,4,6,7,4,7,2
+04.12.2025 11:21,IP Address,100,379,True,P0033,DE,Ja,Weiblich,2001,6,4,5,6,3,6,6,3,6,4,6,5,6,4,7,7,3,7,5,3,3,5,5,6,6,7,7,5,5,6,,,,6,4,6,,,,6,4,4,6,3,5,6,6,6,5,6,6,3,6,2
+04.12.2025 11:21,IP Address,100,388,True,P0034,DE,Ja,Weiblich,2000,6,6,7,6,6,7,6,5,7,6,6,5,7,6,6,6,6,7,6,5,5,6,5,6,6,7,6,6,6,6,,,,6,7,7,,,,6,6,5,6,6,7,6,6,6,6,6,7,5,7,5
+04.12.2025 11:21,IP Address,100,402,True,P0035,EN,Ja,Männlich,2002,6,2,4,6,2,4,6,1,4,4,1,4,6,2,4,6,2,4,6,2,4,6,2,4,6,2,4,6,4,4,,,,6,2,4,,,,6,2,4,6,2,4,6,2,4,6,4,4,6,4,4
+04.12.2025 11:21,IP Address,100,468,True,P0036,DE,Ja,Weiblich,2000,6,4,5,6,4,6,6,4,6,6,5,5,6,4,6,6,5,6,6,5,4,6,4,6,6,6,6,6,5,6,,,,6,6,6,,,,6,5,5,6,5,6,6,6,6,6,5,5,5,6,4
+04.12.2025 11:21,IP Address,100,491,True,P0037,DE,Ja,Weiblich,2002,5,4,3,5,2,5,6,3,6,5,6,3,5,6,6,6,2,7,6,3,4,5,5,7,5,6,7,5,6,7,,,,5,6,7,,,,5,5,3,6,6,6,5,6,4,5,6,6,5,7,2
+04.12.2025 11:21,IP Address,100,571,True,P0038,DE,Ja,Weiblich,2001,4,4,4,4,3,2,5,3,5,4,5,4,4,4,4,5,4,5,4,3,3,4,3,4,5,5,4,5,4,4,,,,6,3,4,,,,5,4,4,5,3,4,5,4,5,4,3,4,4,5,4
+03.12.2025 14:16,IP Address,91,267,False,P0039,DE,Ja,Weiblich,1994,6,6,6,6,4,6,6,5,6,6,5,4,6,5,6,5,5,5,,,,6,5,6,5,5,6,6,6,6,,,,7,6,5,,,,6,5,5,6,6,5,6,6,5,4,6,5,3,6,3
+04.12.2025 11:22,IP Address,6,27,False,P0040,EN,Ja,Männlich,2001,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+04.12.2025 11:21,IP Address,99,384,False,P0041,DE,Ja,Männlich,2002,5,6,4,5,4,6,6,5,6,5,6,4,5,5,5,5,5,6,3,5,3,5,6,5,4,6,4,5,6,5,,,,5,6,5,,,,5,6,4,6,6,6,5,7,5,5,7,5,2,7,3
+04.12.2025 11:22,IP Address,80,347,False,P0042,EN,Ja,Weiblich,1999,5,4,3,5,4,5,6,3,5,5,3,2,6,4,5,5,4,5,5,5,5,6,5,5,5,6,5,,,,,,,,,,,,,6,3,3,7,2,6,5,3,5,3,3,4,,,
+06.12.2025 11:45,IP Address,99,500,False,P0043,DE,Ja,Weiblich,1994,6,6,5,6,6,7,6,5,7,3,5,3,5,6,6,6,6,6,5,5,6,6,5,6,4,5,5,6,5,5,,,,6,5,6,,,,6,5,5,5,5,6,6,6,4,4,6,6,4,6,4
+11.12.2025 21:46,IP Address,96,160,False,P0044,DE,Ja,Männlich,1999,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,,,,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+15.12.2025 10:12,IP Address,86,4310,False,P0045,DE,Ja,Weiblich,1990,4,4,4,4,4,4,4,4,4,,,,4,4,4,4,4,4,,,,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,,,,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+22.12.2025 10:36,IP Address,100,2601,True,P0046,DE,Ja,Männlich,1999,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,,,,4,4,4,4,4,4,4,4,4
+22.12.2025 11:25,IP Address,100,279,True,P0047,DE,Ja,Weiblich,1998,6,5,6,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,6,6,5,5,6,5,5,6,5,5,7,5
+22.12.2025 11:26,IP Address,100,214,True,P0048,DE,Ja,Weiblich,1976,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,6,5,6,6,4,6,6,5,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,6,4,6,7,4
+22.12.2025 11:26,IP Address,100,243,True,P0049,DE,Ja,Männlich,1998,5,3,3,5,3,3,7,3,5,2,2,2,6,4,4,6,4,5,4,5,3,6,4,6,5,3,2,5,3,5,3,4,2,5,3,5,6,5,5,5,2,3,6,4,3,4,2,5,3,3,2,5,5,4
+22.12.2025 11:27,IP Address,100,333,True,P0050,DE,Ja,Männlich,2002,5,5,4,5,4,4,5,4,4,6,4,5,6,4,4,6,5,6,5,5,3,5,5,4,5,5,5,6,4,5,5,6,5,6,5,5,5,6,5,6,4,5,6,4,4,6,4,4,6,4,4,6,7,5
+22.12.2025 11:26,IP Address,100,383,True,P0051,DE,Ja,Männlich,2001,6,6,5,6,4,6,7,4,7,5,5,3,6,5,5,6,5,7,5,7,3,6,5,6,5,6,5,5,4,5,6,6,3,5,5,5,6,5,6,6,5,4,6,5,6,6,4,6,6,4,5,5,7,5
+22.12.2025 11:29,IP Address,100,206,True,P0052,DE,Ja,Männlich,1997,6,5,5,6,4,6,6,4,7,6,5,5,6,6,6,6,5,6,5,4,4,5,4,4,5,4,4,6,4,7,5,5,4,6,5,6,6,7,5,5,5,5,7,4,6,6,4,6,5,4,3,5,7,4
+22.12.2025 11:26,IP Address,100,373,True,P0053,DE,Ja,Männlich,1984,6,6,5,6,6,6,6,6,6,6,6,5,7,6,7,6,6,7,6,6,5,6,6,6,6,6,5,6,6,6,6,6,6,6,6,6,6,6,7,6,5,5,6,4,5,6,6,5,6,6,5,6,5,4
+22.12.2025 11:28,IP Address,100,306,True,P0054,DE,Ja,Weiblich,1996,7,1,5,7,2,7,7,3,6,7,2,5,7,6,6,7,3,6,5,5,5,6,5,5,6,6,6,7,4,7,7,7,6,7,6,6,7,7,7,7,2,7,7,4,7,7,4,7,7,3,6,7,7,7
+22.12.2025 11:28,IP Address,100,320,True,P0055,DE,Ja,Männlich,1987,4,3,4,4,3,4,4,3,4,4,3,4,4,3,4,4,3,4,4,4,4,4,3,4,4,3,4,4,4,4,4,5,5,4,4,4,4,5,5,4,3,4,4,3,4,4,3,4,4,4,4,4,5,4
+22.12.2025 11:26,IP Address,100,446,True,P0056,DE,Ja,Männlich,1986,6,4,4,6,5,6,6,4,5,5,4,4,5,5,5,6,5,5,3,4,4,3,5,5,3,4,4,5,5,6,5,6,5,5,6,5,4,6,5,6,6,5,6,5,4,6,6,5,5,5,4,4,6,4
+22.12.2025 11:25,IP Address,100,516,True,P0057,DE,Ja,Weiblich,1996,5,5,5,2,3,3,3,3,3,5,5,5,3,3,3,3,3,3,5,5,5,5,5,6,5,5,5,3,3,3,3,5,5,5,5,5,5,6,6,3,5,6,3,3,3,5,5,5,3,3,3,3,5,3
+22.12.2025 11:30,IP Address,100,246,True,P0058,DE,Ja,Weiblich,1982,7,6,5,7,5,7,7,5,6,4,5,3,6,6,7,7,6,7,5,4,4,7,6,7,7,4,5,5,4,4,4,3,3,7,6,7,6,6,6,7,6,7,7,5,7,7,6,7,5,4,3,2,5,4
+22.12.2025 11:30,IP Address,100,258,True,P0059,DE,Ja,Weiblich,1983,7,4,2,6,4,4,7,4,3,5,5,1,7,4,5,7,4,3,5,6,4,6,5,7,4,6,2,7,3,4,4,6,3,6,6,6,6,6,6,6,5,4,7,5,4,6,5,4,5,5,2,4,7,5
+22.12.2025 11:29,IP Address,100,326,True,P0060,DE,Ja,Männlich,1975,7,7,7,7,6,7,7,6,7,7,6,6,7,6,7,7,6,7,7,7,5,7,7,6,7,6,6,7,6,6,7,6,5,7,7,6,7,7,6,7,6,7,7,5,7,7,6,7,7,6,6,7,7,5
+22.12.2025 11:29,IP Address,100,374,True,P0061,DE,Ja,Weiblich,1979,6,5,4,7,5,6,7,5,6,4,4,3,6,5,6,7,6,7,4,4,4,5,5,6,4,4,2,6,6,5,6,3,4,7,5,5,6,6,5,5,6,4,5,6,6,5,6,4,5,6,4,2,6,5
+22.12.2025 11:31,IP Address,100,224,True,P0062,DE,Ja,Männlich,1998,5,4,4,5,4,5,5,4,5,5,4,3,5,4,4,5,4,5,5,4,4,5,4,5,5,4,4,5,4,5,4,4,5,5,4,5,5,4,5,5,4,4,5,4,5,5,4,5,5,4,3,5,4,5
+22.12.2025 11:29,IP Address,100,338,True,P0063,DE,Ja,Männlich,1989,6,4,6,6,5,5,6,5,5,5,7,5,7,5,5,6,3,5,6,3,4,6,5,5,7,5,5,7,3,5,6,5,5,6,5,5,5,5,4,7,5,5,6,5,5,6,4,4,6,5,6,4,6,5
+22.12.2025 11:28,IP Address,100,431,True,P0064,DE,Ja,Männlich,1991,5,3,4,5,2,4,5,4,4,5,3,3,5,4,4,5,3,5,5,3,4,5,3,4,5,3,4,5,3,4,5,4,5,5,3,4,4,5,5,6,1,4,6,1,4,5,2,3,6,2,3,3,3,4
+22.12.2025 11:31,IP Address,100,310,True,P0065,DE,Ja,Männlich,1986,7,2,5,7,2,6,7,1,6,7,2,5,7,3,7,7,2,5,6,4,4,6,4,6,6,4,4,6,4,5,6,2,5,6,3,5,6,5,5,7,2,6,7,2,5,6,2,5,7,2,6,5,5,2
+22.12.2025 11:30,IP Address,100,408,True,P0066,DE,Ja,Männlich,2001,5,5,3,5,4,5,5,5,4,5,5,2,5,5,3,5,4,4,5,4,3,5,4,6,4,4,2,5,5,5,5,5,3,5,5,4,5,5,5,5,3,3,5,4,4,5,4,3,5,3,3,5,5,4
+22.12.2025 11:29,IP Address,100,475,True,P0067,DE,Ja,Männlich,2005,5,3,4,5,3,4,6,3,5,5,4,3,5,4,5,6,3,4,4,3,3,6,5,5,5,3,5,6,5,5,4,5,4,6,6,5,6,5,6,6,6,5,6,6,5,6,5,5,5,5,4,5,6,5
+22.12.2025 11:31,IP Address,100,407,True,P0068,DE,Ja,Männlich,1968,6,2,5,6,3,5,6,3,6,5,3,4,6,3,5,5,4,5,5,5,5,6,5,6,6,5,5,6,4,5,5,5,5,6,5,5,5,6,5,6,3,5,6,2,4,6,2,4,5,3,4,4,6,4
+22.12.2025 11:33,IP Address,100,297,True,P0069,DE,Ja,Männlich,1996,7,6,5,7,6,6,7,6,6,6,6,5,7,6,6,7,6,6,6,6,4,7,6,5,6,6,4,7,6,6,6,5,3,6,5,5,7,6,5,7,5,5,7,6,6,7,5,6,6,4,3,6,6,5
+22.12.2025 11:36,IP Address,100,198,True,P0070,DE,Ja,Männlich,1981,6,3,4,6,5,5,6,3,5,6,5,3,6,3,4,6,3,4,5,5,5,6,4,5,5,4,4,6,3,5,6,5,4,6,5,4,6,5,5,6,2,5,6,2,4,6,3,5,6,2,3,6,5,5
+22.12.2025 11:32,IP Address,100,480,True,P0071,DE,Ja,Männlich,1991,6,4,4,6,4,5,6,4,6,6,4,5,6,4,6,6,4,6,5,4,4,5,4,5,5,4,4,6,4,5,6,4,4,6,4,4,6,5,5,6,3,4,5,3,4,6,3,4,5,3,4,5,6,4
+22.12.2025 11:34,IP Address,100,343,True,P0072,DE,Ja,Männlich,1982,6,5,6,6,5,6,6,5,7,6,5,4,5,6,5,6,5,6,5,6,4,6,5,7,6,5,5,6,5,7,6,6,4,6,6,5,6,6,6,6,5,6,6,5,6,6,6,5,5,6,4,6,7,5
+22.12.2025 11:34,IP Address,100,375,True,P0073,DE,Ja,Weiblich,1962,7,3,3,7,3,3,7,3,3,7,2,2,7,3,3,7,3,3,6,4,3,6,4,5,6,4,5,7,2,2,6,4,3,6,4,4,6,5,5,7,1,1,7,1,1,7,2,2,7,1,1,5,5,5
+22.12.2025 11:37,IP Address,100,192,True,P0074,DE,Ja,Männlich,1999,6,6,6,6,5,6,6,5,5,6,6,6,6,6,6,6,5,6,6,6,6,6,6,6,6,5,5,6,6,6,4,6,6,6,6,6,6,7,5,6,3,5,6,5,5,5,5,5,6,4,5,7,7,5
+22.12.2025 11:34,IP Address,100,424,True,P0075,DE,Ja,Männlich,1998,7,2,4,7,2,6,7,2,6,6,2,4,7,3,5,7,2,6,6,5,4,6,2,6,6,5,4,7,2,6,6,5,4,6,5,5,6,6,5,6,3,4,6,3,5,6,2,4,6,4,4,6,5,4
+22.12.2025 11:38,IP Address,100,245,True,P0076,DE,Ja,Männlich,1975,6,5,6,6,5,6,6,5,6,6,5,6,6,5,6,6,5,6,5,5,6,5,5,6,6,5,6,6,5,6,4,5,6,6,5,6,6,6,6,6,5,6,6,5,6,6,6,6,5,5,6,6,6,6
+22.12.2025 11:37,IP Address,100,345,True,P0077,DE,Ja,Weiblich,1994,7,4,4,7,5,5,7,4,5,7,4,3,7,5,5,7,5,5,7,4,4,6,4,7,6,4,4,7,5,4,7,5,4,7,6,5,7,7,6,7,4,4,7,5,5,7,5,4,7,4,3,7,7,7
+22.12.2025 11:41,IP Address,100,157,True,P0078,DE,Ja,Männlich,1991,7,4,5,7,4,5,7,4,5,7,5,5,7,4,5,7,5,5,6,5,5,5,5,5,6,5,5,7,5,6,7,5,5,6,5,6,7,7,6,7,6,5,7,6,6,7,4,5,7,6,5,5,7,5
+22.12.2025 11:39,IP Address,100,323,True,P0079,DE,Ja,Männlich,1992,6,4,5,5,3,5,6,3,6,4,3,2,6,4,5,5,3,4,6,3,5,6,4,6,6,4,5,5,4,4,6,5,5,6,5,6,6,6,5,5,2,3,5,3,4,5,5,5,6,4,5,5,6,5
+22.12.2025 11:34,IP Address,100,654,True,P0080,DE,Ja,Männlich,2005,7,3,6,7,3,7,7,3,7,7,3,6,7,3,7,7,3,7,6,7,5,7,7,7,5,7,5,7,3,7,6,7,5,6,7,5,6,7,6,7,3,6,7,3,7,7,3,7,7,3,7,5,7,6
+22.12.2025 11:42,IP Address,100,220,True,P0081,DE,Ja,Männlich,1985,5,5,5,6,5,6,5,5,6,4,5,4,6,5,6,6,6,7,6,5,6,5,5,6,5,5,6,6,5,6,5,6,5,6,5,6,4,5,5,5,5,5,6,5,6,6,5,6,6,5,5,5,7,5
+22.12.2025 11:41,IP Address,100,277,True,P0082,DE,Ja,Männlich,1994,5,4,4,5,4,6,6,5,6,5,4,5,5,5,5,6,5,6,5,4,4,6,5,6,5,4,5,5,4,6,5,5,4,5,5,5,6,6,6,6,5,5,6,5,6,6,5,5,5,4,3,6,7,5
+22.12.2025 11:40,IP Address,100,404,True,P0083,DE,Ja,Männlich,1990,7,4,6,7,4,6,7,4,6,7,4,5,7,4,6,7,4,6,7,5,5,7,4,6,7,5,5,7,4,6,7,5,6,7,5,6,7,6,6,7,4,6,7,4,6,7,5,6,7,4,5,7,6,5
+22.12.2025 11:42,IP Address,100,308,True,P0084,DE,Ja,Männlich,2003,6,3,4,6,3,5,6,2,5,6,3,2,6,4,5,6,3,5,6,3,3,6,3,5,6,3,3,6,3,5,6,3,5,6,4,5,6,6,5,6,4,4,6,3,4,6,4,5,6,2,5,6,5,4
+22.12.2025 11:42,IP Address,100,275,True,P0085,DE,Ja,Männlich,1987,3,1,1,4,1,4,5,3,5,5,3,5,5,5,3,7,2,5,7,5,5,5,3,6,5,4,3,4,6,3,7,6,5,7,7,3,5,5,5,6,1,3,7,1,2,7,1,4,4,5,3,6,7,5
+22.12.2025 11:42,IP Address,100,280,True,P0086,DE,Ja,Männlich,1994,6,5,4,6,4,5,6,4,5,5,5,3,6,5,5,5,4,5,5,5,4,6,4,5,5,5,3,6,4,4,5,4,3,5,5,4,5,5,4,6,4,4,5,3,4,4,3,3,4,3,3,4,5,4
+22.12.2025 11:42,IP Address,100,320,True,P0087,DE,Ja,Männlich,1983,7,3,4,7,3,4,7,3,4,7,3,5,7,3,4,7,3,4,7,6,6,7,6,6,7,6,6,7,4,5,7,6,6,7,5,5,7,7,6,7,3,4,7,3,4,7,3,4,7,3,4,6,7,6
+22.12.2025 11:41,IP Address,100,401,True,P0088,DE,Ja,Weiblich,1975,6,3,3,6,3,3,6,5,3,6,5,4,7,4,4,7,5,5,6,5,5,5,4,5,6,5,5,7,5,4,5,4,4,6,5,5,7,6,6,5,4,5,7,5,5,6,5,5,7,5,5,6,5,5
+22.12.2025 11:41,IP Address,100,386,True,P0089,DE,Ja,Männlich,2001,6,6,4,6,6,5,6,6,6,6,4,3,7,6,6,6,5,6,5,6,4,6,6,6,5,6,4,6,6,6,6,6,3,6,6,4,6,6,6,6,5,4,6,5,6,6,5,5,6,4,3,5,7,6
+22.12.2025 11:42,IP Address,100,440,True,P0090,DE,Ja,Männlich,1993,5,5,5,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5,5,5,5,3,3,3,3,3,3,5,5,5,5,5,5,5,5,3,4,6,5,5,5,5,5,5,5,5,5,6,5,5,5,3,3,3
+22.12.2025 11:42,IP Address,100,504,True,P0091,DE,Ja,Männlich,1986,6,5,5,5,5,4,6,4,6,5,4,1,5,5,5,5,5,7,5,6,3,5,5,7,3,5,3,6,4,5,4,4,2,5,5,4,4,6,5,5,5,4,5,5,5,5,6,4,5,4,3,3,7,3
+22.12.2025 11:39,IP Address,100,663,True,P0092,DE,Ja,Männlich,1990,5,2,5,6,3,6,6,3,5,4,5,2,6,3,6,7,3,6,3,2,5,6,3,5,6,5,4,6,3,6,6,2,3,5,3,5,6,5,3,6,3,5,6,2,5,5,5,6,5,3,3,5,6,5
+22.12.2025 11:49,IP Address,100,195,True,P0093,DE,Ja,Männlich,1993,4,5,5,4,5,5,4,5,5,4,4,3,6,6,7,6,5,6,3,3,2,5,5,7,4,5,5,4,4,4,5,6,3,4,3,3,6,6,7,5,3,5,5,5,6,4,3,3,4,5,3,2,3,3
+22.12.2025 11:43,IP Address,100,568,True,P0094,DE,Ja,Weiblich,1992,5,6,6,7,6,7,6,6,7,5,7,6,7,7,7,6,6,7,5,6,5,7,6,7,7,7,7,7,7,7,7,7,5,6,7,7,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,7,7
+22.12.2025 11:40,IP Address,100,805,True,P0095,DE,Ja,Weiblich,1959,6,4,6,7,5,7,6,5,6,4,3,2,6,4,7,6,4,6,3,3,2,5,5,5,3,5,1,4,4,4,3,5,1,5,5,5,4,5,4,5,3,3,5,4,4,5,4,3,4,2,2,5,6,4
+22.12.2025 11:48,IP Address,100,329,True,P0096,DE,Ja,Männlich,1963,5,5,4,7,6,6,7,6,6,6,6,5,6,6,5,7,6,6,6,6,5,7,6,6,6,6,4,6,6,6,4,6,5,6,6,5,7,7,7,6,6,5,6,6,5,6,5,5,6,6,4,6,7,6
+22.12.2025 11:48,IP Address,100,316,True,P0097,DE,Ja,Männlich,1999,6,5,4,6,5,5,6,4,5,6,5,4,6,4,5,6,6,7,6,4,5,6,5,7,6,5,6,6,5,6,5,4,3,5,5,5,5,5,5,6,5,5,6,4,6,6,4,5,6,4,5,5,6,5
+22.12.2025 11:51,IP Address,100,230,True,P0098,DE,Ja,Männlich,1996,5,5,5,5,5,5,6,3,5,6,5,5,6,5,5,5,5,5,5,5,5,5,5,5,5,3,3,5,5,5,5,4,4,5,4,4,5,5,4,6,5,5,5,4,4,5,5,5,5,5,5,5,6,5
+22.12.2025 11:45,IP Address,100,651,True,P0099,DE,Ja,Männlich,1997,7,3,4,7,3,6,7,4,6,6,3,3,7,5,6,7,4,7,6,3,6,6,3,6,6,3,5,6,4,6,6,4,4,7,6,6,6,7,6,7,2,3,7,3,6,7,3,5,6,3,4,5,7,5
+22.12.2025 11:53,IP Address,100,230,True,P0100,DE,Ja,Weiblich,1992,3,3,4,4,3,5,4,3,5,4,3,1,4,3,4,4,4,6,4,3,3,4,2,5,4,3,2,4,5,4,5,3,5,4,3,4,4,6,6,4,6,4,4,5,5,4,5,4,4,5,3,3,7,4
+22.12.2025 11:43,IP Address,100,915,True,P0101,DE,Ja,Männlich,1992,7,5,6,7,5,6,7,5,7,7,5,5,7,6,6,7,6,6,6,7,4,7,5,6,6,7,4,7,5,6,5,7,5,6,7,5,7,7,6,7,4,5,7,5,6,7,5,5,7,5,6,4,7,4
+22.12.2025 11:55,IP Address,100,234,True,P0102,DE,Ja,Männlich,1994,7,1,1,7,2,3,7,2,2,7,2,3,7,3,3,7,1,3,6,5,5,7,5,6,7,5,5,7,3,3,7,5,5,7,7,6,7,7,7,7,3,4,7,2,5,7,3,4,7,2,6,7,7,7
+22.12.2025 11:53,IP Address,100,337,True,P0103,DE,Ja,Weiblich,2000,6,7,5,6,6,7,6,6,7,6,6,2,6,6,7,6,6,7,6,4,3,6,6,7,5,3,2,6,6,7,6,6,3,6,6,7,6,7,7,6,7,7,6,7,7,6,5,4,6,6,1,6,6,5
+22.12.2025 11:56,IP Address,100,238,True,P0104,DE,Ja,Männlich,1993,6,2,5,6,3,6,6,3,6,6,3,5,6,3,6,6,3,6,5,5,5,6,3,6,6,4,5,6,3,6,5,6,3,6,5,5,5,6,5,6,3,4,6,3,6,6,3,5,6,2,5,5,6,4
+22.12.2025 11:56,IP Address,100,256,True,P0105,DE,Ja,Männlich,2000,6,5,5,6,4,6,6,5,7,6,5,4,7,6,6,6,6,6,6,6,5,7,6,7,6,6,6,7,7,7,5,6,5,7,6,6,7,6,6,6,7,6,6,5,5,6,6,6,5,5,5,6,7,5
+22.12.2025 11:56,IP Address,100,371,True,P0106,DE,Ja,Männlich,1991,6,5,6,7,5,7,7,5,7,5,4,4,7,6,7,7,4,7,5,5,3,6,6,6,6,6,5,7,5,7,5,5,5,7,6,7,7,6,6,7,5,6,7,5,7,7,6,6,7,3,4,5,7,5
+22.12.2025 11:53,IP Address,100,519,True,P0107,DE,Ja,Männlich,1985,7,6,7,7,6,6,7,7,7,6,6,7,7,5,7,6,6,7,7,7,7,6,6,7,7,7,7,6,6,7,7,7,7,7,7,7,7,7,7,6,7,7,7,5,7,7,5,7,6,6,7,5,7,7
+22.12.2025 11:57,IP Address,100,430,True,P0108,DE,Ja,Weiblich,1999,5,5,3,5,3,3,5,3,5,5,4,3,5,3,4,5,5,5,6,5,4,5,4,5,5,3,5,6,5,5,5,5,2,5,5,5,5,5,3,5,3,3,5,3,5,5,2,2,5,3,3,3,6,2
+22.12.2025 12:00,IP Address,100,277,True,P0109,DE,Ja,Männlich,1993,7,4,6,7,4,7,7,4,7,5,5,3,6,5,6,7,4,7,5,5,4,5,5,6,5,5,4,6,5,6,3,6,3,5,5,4,5,5,5,7,4,6,7,4,7,6,5,5,5,5,4,3,6,3
+22.12.2025 12:02,IP Address,100,227,True,P0110,DE,Ja,Männlich,1997,6,4,3,6,3,5,6,3,4,6,3,2,6,3,4,6,3,4,6,5,3,6,4,5,6,4,4,6,3,5,6,4,4,6,5,4,6,6,4,6,3,3,6,4,5,6,3,5,6,3,4,6,6,4
+22.12.2025 12:02,IP Address,100,262,True,P0111,DE,Ja,Männlich,1984,6,5,4,6,5,6,6,5,6,6,5,4,6,5,6,6,5,6,6,6,4,6,6,6,6,6,6,6,5,6,6,6,4,6,6,6,6,7,6,6,5,5,6,4,6,6,5,6,6,5,5,6,7,6
+22.12.2025 12:01,IP Address,100,355,True,P0112,DE,Ja,Männlich,1977,4,3,3,5,4,4,5,4,4,4,3,3,5,4,4,5,3,4,4,3,4,5,3,3,4,3,4,4,3,3,4,4,2,4,3,3,4,4,4,4,2,4,5,3,3,5,4,3,4,3,3,5,5,4
+22.12.2025 11:59,IP Address,100,542,True,P0113,DE,Ja,Männlich,1982,6,4,6,7,5,6,7,5,6,6,5,5,7,4,6,7,5,7,5,6,5,6,4,5,5,6,5,7,5,7,6,6,5,7,5,5,6,6,5,7,4,5,6,4,5,6,4,6,6,4,5,5,7,5
+22.12.2025 12:04,IP Address,100,278,True,P0114,DE,Ja,Männlich,2006,6,5,3,6,5,7,6,5,5,6,4,1,6,5,6,6,6,6,5,2,1,6,5,6,6,5,2,6,5,5,5,3,2,6,3,4,6,5,5,5,6,2,5,6,2,6,7,3,5,3,1,5,6,4
+22.12.2025 12:05,IP Address,100,269,True,P0115,DE,Ja,Männlich,1993,6,4,4,5,5,5,6,3,5,4,5,4,6,5,5,6,4,6,5,5,4,5,4,5,5,5,4,5,5,5,5,5,4,5,5,5,5,6,6,6,5,4,6,4,5,6,6,4,5,5,4,4,6,4
+22.12.2025 12:05,IP Address,100,280,True,P0116,DE,Ja,Männlich,1979,5,4,4,5,4,5,5,4,4,5,4,3,5,3,5,5,4,5,5,5,4,6,5,6,6,5,3,6,4,6,5,5,4,6,5,5,6,6,5,5,4,4,6,4,4,5,3,3,5,3,4,5,6,5
+22.12.2025 12:01,IP Address,100,521,True,P0117,DE,Ja,Männlich,2003,3,3,4,4,2,3,4,3,5,3,2,2,4,2,4,4,3,5,2,3,3,3,4,6,3,3,4,4,3,5,4,4,4,6,5,5,4,4,5,3,3,2,4,3,5,7,2,4,3,3,2,3,4,3
+22.12.2025 12:03,IP Address,100,435,True,P0118,DE,Ja,Männlich,1989,3,4,3,3,3,3,2,3,3,3,2,2,3,4,3,2,3,3,3,3,3,2,3,3,3,4,3,4,3,3,4,4,3,4,5,4,3,5,4,3,3,3,3,3,3,2,3,3,2,2,3,4,4,3
+22.12.2025 12:05,IP Address,100,439,True,P0119,DE,Ja,Männlich,1998,6,3,4,6,5,6,7,5,6,5,5,3,6,6,6,7,5,6,5,5,4,6,5,5,5,4,3,6,5,5,5,4,3,6,4,5,5,6,5,6,3,3,6,6,4,6,4,4,6,5,5,5,6,5
+22.12.2025 12:00,IP Address,100,877,True,P0120,DE,Ja,Männlich,2006,7,5,5,7,5,6,7,5,7,6,6,4,7,5,7,7,5,6,6,6,6,6,6,6,6,6,6,7,6,6,6,6,5,6,6,6,6,6,6,6,5,6,6,5,6,7,5,6,6,4,5,5,7,6
+22.12.2025 12:11,IP Address,100,242,True,P0121,DE,Ja,Männlich,1995,6,3,4,6,4,6,6,4,6,5,5,3,6,4,6,6,4,6,4,4,3,5,4,5,3,5,3,6,4,6,3,5,2,5,5,4,5,5,4,5,5,3,6,4,4,5,5,4,5,3,4,4,5,4
+22.12.2025 12:04,IP Address,100,702,True,P0122,DE,Ja,Männlich,1991,5,5,5,5,5,5,6,5,6,5,5,3,6,4,5,6,4,6,5,5,3,6,5,5,5,6,3,6,5,6,5,6,4,5,6,5,6,6,6,6,4,5,6,5,7,6,5,5,6,5,6,6,6,3
+22.12.2025 12:11,IP Address,100,423,True,P0123,DE,Ja,Männlich,2006,7,2,5,7,3,6,7,3,6,7,3,5,7,5,6,7,5,6,7,3,5,7,3,6,7,3,5,7,5,6,7,5,6,7,5,6,7,5,6,7,4,5,7,4,5,6,4,5,6,5,5,7,6,6
+22.12.2025 11:56,IP Address,100,1389,True,P0124,DE,Ja,Männlich,1996,5,4,4,4,3,4,3,5,4,5,4,4,5,4,4,5,4,4,5,3,5,3,3,4,5,4,4,5,4,4,5,4,4,5,5,4,5,4,4,5,4,4,3,3,3,5,4,4,5,4,5,4,5,4
+22.12.2025 12:15,IP Address,100,269,True,P0125,DE,Ja,Männlich,2005,7,7,5,7,3,6,6,5,7,7,2,7,6,7,6,7,5,7,5,3,6,7,6,7,6,7,6,6,6,7,6,7,6,6,7,5,7,3,6,7,5,6,7,1,6,7,2,7,7,5,6,3,7,3
+22.12.2025 12:16,IP Address,100,224,True,P0126,DE,Ja,Männlich,1992,6,4,4,6,4,5,6,4,5,6,4,4,6,5,5,6,5,5,5,4,4,6,4,5,5,4,4,6,5,5,5,5,4,6,5,5,6,5,5,7,5,5,5,5,5,7,5,5,7,5,5,6,5,4
+22.12.2025 12:14,IP Address,100,442,True,P0127,DE,Ja,Weiblich,1996,6,4,4,6,6,6,6,5,7,5,5,4,6,6,7,6,6,7,6,6,5,6,6,7,6,6,6,6,6,7,6,5,4,7,6,7,5,5,5,6,6,6,6,5,5,5,5,4,5,6,3,6,6,6
+22.12.2025 12:16,IP Address,100,315,True,P0128,DE,Ja,Männlich,1994,6,5,4,6,5,6,5,3,4,6,5,3,6,3,5,6,5,6,6,5,6,6,3,7,6,5,5,6,4,5,7,5,6,6,5,5,7,6,7,6,3,5,6,3,5,6,4,3,6,5,2,6,7,5
+22.12.2025 12:18,IP Address,100,243,True,P0129,DE,Ja,Männlich,1985,6,4,6,7,5,6,7,4,6,5,5,2,7,5,7,6,3,6,4,3,3,4,3,5,5,2,3,7,5,5,3,5,3,5,5,5,5,5,5,6,6,6,5,6,5,6,5,5,6,5,3,3,6,3
+22.12.2025 12:17,IP Address,100,269,True,P0130,DE,Ja,Männlich,2002,6,5,6,6,4,6,6,5,6,6,4,6,6,5,6,6,4,6,6,6,6,6,4,6,6,6,5,6,4,6,6,5,6,6,5,6,6,6,6,6,2,5,6,2,6,6,3,6,6,3,6,5,6,5
+22.12.2025 12:14,IP Address,100,506,True,P0131,DE,Ja,Weiblich,1995,6,6,5,7,5,7,7,6,7,5,7,4,7,7,7,7,6,7,7,6,5,7,6,7,7,7,6,7,7,7,7,4,4,7,7,7,7,7,7,7,6,5,7,6,7,7,6,5,5,4,4,5,6,6
+22.12.2025 12:20,IP Address,100,229,True,P0132,DE,Ja,Männlich,1997,5,3,3,5,4,5,5,2,5,5,3,3,5,4,5,5,3,4,5,5,5,5,5,5,5,5,5,5,3,4,5,6,6,6,6,6,5,6,5,5,3,3,5,3,3,5,3,3,5,3,4,5,6,6
+22.12.2025 12:15,IP Address,100,566,True,P0133,DE,Ja,Männlich,1988,5,5,5,5,5,5,5,5,5,5,4,4,4,3,3,5,6,5,3,4,3,3,5,5,3,5,2,3,6,3,3,5,3,5,5,5,3,6,4,3,5,3,5,5,5,4,4,4,7,3,4,2,6,5
+22.12.2025 12:25,IP Address,100,240,True,P0134,DE,Ja,Männlich,1974,5,3,5,5,3,5,5,3,5,5,3,5,5,3,5,5,3,5,5,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5,5,5,5,5,5,5,3,5,5,4,5,5,3,5,5,5,5,5,5,5
+22.12.2025 12:24,IP Address,100,350,True,P0135,DE,Ja,Weiblich,1983,5,5,4,5,5,6,6,6,7,5,5,4,6,6,6,6,5,6,5,4,5,5,5,5,5,5,4,5,6,5,5,4,5,6,6,6,5,6,6,5,5,6,6,6,6,6,6,6,5,6,6,5,6,5
+22.12.2025 12:20,IP Address,100,602,True,P0136,DE,Ja,Männlich,1989,5,3,4,5,3,6,5,3,6,5,3,4,5,3,6,5,3,6,5,6,5,5,6,5,5,5,3,5,3,6,5,6,4,5,5,5,5,6,5,6,4,5,6,4,6,6,5,5,5,4,5,5,7,5
+22.12.2025 12:23,IP Address,100,422,True,P0137,DE,Ja,Männlich,1964,3,2,2,4,2,4,5,2,5,3,2,2,3,1,2,4,2,3,3,5,3,5,4,5,2,3,3,5,3,4,2,4,3,3,4,3,5,5,5,3,1,2,5,1,2,4,3,2,2,1,2,3,4,3
+22.12.2025 12:24,IP Address,100,400,True,P0138,DE,Ja,Männlich,1960,5,1,3,6,2,5,6,1,5,4,2,3,5,2,5,6,1,5,2,5,3,3,3,4,3,3,3,5,1,5,3,3,3,5,5,5,5,6,5,5,2,5,5,2,3,5,1,3,3,1,2,3,6,4
+22.12.2025 12:25,IP Address,100,398,True,P0139,DE,Ja,Männlich,1996,6,4,4,6,5,5,6,5,6,6,5,3,6,5,5,6,4,5,6,5,3,6,6,6,6,5,4,6,4,6,6,5,4,6,5,5,6,6,5,6,5,4,6,5,5,6,5,6,6,5,4,6,6,5
+22.12.2025 12:25,IP Address,100,400,True,P0140,DE,Ja,Weiblich,2001,5,3,4,5,4,5,5,6,4,3,5,4,5,3,5,5,4,6,5,5,5,5,5,6,5,5,6,5,5,5,5,4,5,5,6,4,3,5,5,5,4,4,4,4,5,5,4,6,5,3,5,4,6,4
+22.12.2025 12:25,IP Address,100,501,True,P0141,DE,Ja,Männlich,1993,5,4,3,6,3,5,6,3,5,6,4,5,5,3,6,6,3,5,4,4,5,5,4,6,3,5,2,4,3,4,5,4,3,6,5,5,5,5,5,5,3,5,6,2,5,4,3,4,5,2,3,3,6,4
+22.12.2025 12:28,IP Address,100,316,True,P0142,DE,Ja,Weiblich,1960,6,5,4,6,4,5,6,5,4,6,4,4,6,4,6,6,5,5,5,4,4,6,5,5,6,4,4,6,4,5,4,5,3,5,5,3,6,6,5,6,5,4,6,5,6,6,4,5,6,3,5,3,5,2
+22.12.2025 12:33,IP Address,100,180,True,P0143,DE,Ja,Männlich,2000,6,1,2,6,2,4,6,2,4,6,3,2,6,3,4,6,3,5,6,4,4,6,4,4,5,3,4,6,2,4,6,4,4,6,4,4,6,6,5,6,2,3,6,1,4,6,2,4,5,1,2,5,6,3
+22.12.2025 12:29,IP Address,100,422,True,P0144,DE,Ja,Männlich,2001,5,3,4,4,5,4,4,4,5,5,4,3,5,3,5,5,3,6,3,5,3,5,5,6,3,4,4,5,3,6,5,5,3,5,5,5,6,6,6,5,5,5,6,5,5,6,3,5,3,5,3,5,6,4
+22.12.2025 12:31,IP Address,100,345,True,P0145,DE,Ja,Männlich,2005,6,4,5,6,4,5,6,4,6,5,4,4,6,4,5,6,4,6,4,5,4,5,4,6,5,5,4,6,4,5,5,5,4,4,5,5,4,6,4,5,4,4,5,4,4,6,4,5,5,4,4,5,6,4
+22.12.2025 12:32,IP Address,100,368,True,P0146,DE,Ja,Weiblich,2001,5,3,4,7,6,7,7,5,7,4,3,3,7,4,7,7,5,7,5,6,3,6,5,6,3,5,4,7,5,7,6,5,4,6,6,5,6,6,6,7,3,7,7,6,7,5,4,4,5,5,4,5,7,4
+22.12.2025 12:33,IP Address,100,382,True,P0147,DE,Ja,Weiblich,1988,3,7,4,3,7,6,4,7,7,2,7,3,2,7,6,3,7,7,3,5,4,4,5,6,2,4,4,4,7,7,3,7,4,3,7,7,4,7,7,3,7,6,3,6,6,3,7,5,3,7,6,4,7,6
+22.12.2025 12:36,IP Address,100,254,True,P0148,DE,Ja,Männlich,1983,7,4,6,7,4,7,7,4,7,7,4,6,7,4,7,7,4,7,5,3,4,6,6,7,6,3,5,7,4,6,6,7,7,6,6,6,3,7,7,7,4,6,7,4,6,7,4,6,7,4,5,2,7,5
+22.12.2025 12:37,IP Address,100,332,True,P0149,DE,Ja,Weiblich,2005,6,3,4,6,4,6,7,3,6,6,5,4,6,5,6,6,4,6,6,4,3,6,4,6,6,3,4,6,5,5,6,4,3,7,5,5,6,7,6,6,5,5,7,5,5,6,5,5,6,5,4,6,6,5
+22.12.2025 12:37,IP Address,100,371,True,P0150,DE,Ja,Non-binär,1979,5,6,5,7,5,5,5,5,5,4,7,4,6,6,5,5,7,5,4,6,5,6,4,5,4,6,6,5,7,5,5,7,5,5,6,5,4,7,4,5,7,5,4,6,5,5,7,4,4,7,4,4,7,4
+22.12.2025 12:41,IP Address,100,217,True,P0151,DE,Ja,Männlich,1994,5,2,3,5,2,3,4,1,2,3,3,2,4,3,3,4,3,2,5,3,3,5,3,5,4,3,4,5,2,2,4,2,2,5,3,3,4,5,4,4,1,3,5,3,4,4,2,3,4,2,1,4,5,4
+22.12.2025 12:34,IP Address,100,869,True,P0152,DE,Ja,Männlich,1989,6,4,5,6,5,6,6,5,6,5,4,4,6,5,6,6,5,6,4,3,5,5,4,6,3,3,5,6,4,5,5,6,3,5,6,4,6,6,6,5,3,5,5,4,5,5,4,5,6,4,5,5,6,4
+22.12.2025 12:43,IP Address,100,368,True,P0153,DE,Ja,Männlich,1990,2,2,3,2,5,4,3,3,5,2,3,2,3,2,5,3,5,3,3,5,2,5,3,5,2,6,2,2,3,5,3,6,5,2,6,3,2,7,1,4,5,2,2,2,4,2,4,3,2,5,1,1,7,1
+22.12.2025 12:16,IP Address,100,2023,True,P0154,DE,Ja,Männlich,1951,6,4,4,6,4,5,6,4,4,6,6,4,6,4,5,6,4,5,6,4,5,5,4,6,5,4,4,6,4,4,5,4,4,5,5,5,6,5,5,5,5,4,5,4,4,5,4,4,6,4,5,5,6,5
+22.12.2025 12:45,IP Address,100,413,True,P0155,DE,Ja,Weiblich,2005,4,3,3,3,4,2,5,3,4,3,5,3,6,3,6,6,3,5,4,2,4,6,2,4,5,3,4,5,3,4,3,2,3,5,5,4,6,4,4,5,5,5,5,5,3,5,5,5,5,5,4,4,6,5
+22.12.2025 12:42,IP Address,100,597,True,P0156,DE,Ja,Männlich,1964,6,5,4,6,5,5,6,4,5,6,5,4,6,5,5,6,5,5,6,5,5,6,4,5,6,5,5,6,6,5,6,5,5,6,5,5,6,6,5,6,5,5,6,5,4,6,5,5,6,5,4,6,6,5
+22.12.2025 12:49,IP Address,100,243,True,P0157,DE,Ja,Männlich,1996,5,4,4,6,4,5,6,4,5,5,4,2,6,5,5,6,4,5,5,5,3,5,4,5,5,4,3,5,6,5,6,5,3,6,5,5,6,6,6,5,3,3,5,3,3,5,3,3,5,4,2,5,7,4
+22.12.2025 12:51,IP Address,100,219,True,P0158,DE,Ja,Männlich,1987,5,4,5,5,4,5,6,4,6,5,4,5,6,5,5,6,4,6,5,5,4,5,5,5,5,5,4,6,4,4,4,4,4,6,5,5,6,6,6,6,3,4,5,4,4,6,4,5,5,4,4,5,6,4
+22.12.2025 12:48,IP Address,100,425,True,P0159,DE,Ja,Weiblich,2003,7,7,5,7,6,5,7,7,5,7,7,5,6,7,5,6,7,5,6,7,5,6,7,6,6,7,5,7,7,6,6,7,5,6,7,6,6,7,6,7,7,6,7,7,7,7,7,7,7,7,6,6,7,6
+22.12.2025 12:51,IP Address,100,259,True,P0160,DE,Ja,Weiblich,1994,6,4,5,6,3,5,7,3,5,6,3,3,6,4,4,7,6,7,5,5,6,5,3,5,5,4,5,6,6,6,5,6,5,5,6,5,6,6,6,5,5,5,6,5,6,6,5,7,6,5,4,4,6,3
+22.12.2025 12:52,IP Address,100,317,True,P0161,DE,Ja,Weiblich,1997,7,4,4,7,5,5,7,5,4,6,4,4,7,5,5,7,5,5,6,4,4,7,6,5,6,6,5,7,5,4,7,4,3,7,4,3,7,6,5,7,6,7,6,6,7,7,4,4,6,5,5,7,5,4
+22.12.2025 12:55,IP Address,100,260,True,P0162,DE,Ja,Männlich,2001,5,2,4,5,2,4,5,2,4,5,2,5,5,2,4,5,2,5,5,3,4,5,4,4,5,4,4,5,2,4,5,3,4,5,4,4,6,4,3,5,2,4,5,2,4,5,2,4,5,2,5,5,5,4
+22.12.2025 12:30,IP Address,100,1898,True,P0163,DE,Ja,Männlich,1989,7,4,5,7,5,5,7,5,5,7,5,5,7,5,5,7,5,5,7,5,5,7,5,5,7,5,4,7,5,5,7,5,5,7,4,6,7,6,6,7,5,5,7,4,5,7,5,5,7,4,5,7,5,5
+22.12.2025 12:56,IP Address,100,377,True,P0164,DE,Ja,Männlich,1988,5,4,4,5,4,6,6,4,6,4,4,4,6,4,6,6,4,6,4,5,3,5,5,6,4,5,4,6,4,6,4,4,2,5,5,5,5,5,5,4,4,3,4,3,4,5,4,5,3,3,3,4,5,3
+22.12.2025 13:00,IP Address,100,233,True,P0165,DE,Ja,Männlich,2000,5,3,5,5,3,5,5,2,2,6,3,5,5,3,3,5,3,4,4,5,2,5,2,2,5,2,2,5,4,6,5,2,2,5,3,2,5,6,3,6,2,2,6,2,2,5,3,5,5,3,4,4,6,4
+22.12.2025 12:58,IP Address,100,377,True,P0166,DE,Ja,Männlich,2001,5,4,3,6,4,6,6,3,4,5,3,3,6,4,5,6,4,6,3,3,3,4,3,4,5,4,3,5,5,5,5,5,4,5,3,4,4,6,5,5,3,4,5,2,3,5,4,4,4,3,3,2,5,4
+22.12.2025 12:55,IP Address,100,526,True,P0167,DE,Ja,Weiblich,1991,6,5,5,6,5,5,6,5,6,5,5,3,6,5,6,6,5,6,5,4,3,6,5,5,5,4,3,5,5,5,5,4,4,6,6,4,5,6,4,6,6,5,6,5,5,6,5,5,6,5,6,5,7,3
+22.12.2025 13:02,IP Address,100,332,True,P0168,DE,Ja,Weiblich,2003,5,4,6,6,4,6,6,4,6,6,5,6,6,4,6,6,4,6,6,5,6,6,5,6,6,5,6,6,4,5,6,4,5,6,5,6,6,6,6,6,5,6,6,5,6,6,5,6,6,5,5,4,6,5
+22.12.2025 13:01,IP Address,100,468,True,P0169,DE,Ja,Männlich,1965,6,5,6,5,5,6,6,5,6,5,5,5,5,5,5,5,5,6,5,5,5,6,6,6,3,5,3,5,5,5,3,5,3,5,6,5,5,5,5,5,2,3,6,5,6,5,5,5,6,5,5,5,6,5
+22.12.2025 12:43,IP Address,100,1589,True,P0170,DE,Ja,Männlich,1986,2,2,2,2,2,2,1,2,2,1,2,2,1,2,2,1,2,1,1,2,1,1,2,2,2,2,2,1,2,2,2,2,1,3,2,2,3,3,3,3,2,1,3,2,2,3,2,2,1,2,2,3,4,3
+22.12.2025 13:09,IP Address,100,256,True,P0171,DE,Ja,Männlich,1984,6,3,3,5,3,4,5,3,4,5,3,3,5,3,4,5,3,5,4,4,3,5,5,4,4,4,3,5,3,4,5,5,3,5,5,5,5,5,5,5,3,3,6,3,3,5,3,3,5,3,2,5,5,5
+22.12.2025 13:08,IP Address,100,366,True,P0172,DE,Ja,Weiblich,1995,5,4,4,4,4,4,5,3,4,6,5,4,6,5,5,6,5,4,4,4,4,4,5,4,4,4,4,4,4,4,5,5,4,7,5,4,3,5,4,4,5,4,4,5,5,6,4,3,4,4,4,4,4,3
+22.12.2025 13:12,IP Address,100,364,True,P0173,DE,Ja,Weiblich,1990,6,6,5,6,5,5,6,5,5,6,6,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,5,6,4
+22.12.2025 13:13,IP Address,100,434,True,P0174,DE,Ja,Weiblich,1982,6,4,3,5,3,6,5,3,7,5,4,2,5,5,4,6,4,6,4,4,3,5,4,4,5,5,4,6,5,5,4,6,2,5,6,4,6,6,6,5,5,3,6,5,5,6,5,3,5,6,3,5,7,4
+22.12.2025 13:22,IP Address,100,260,True,P0175,DE,Ja,Weiblich,1994,6,7,7,6,6,7,6,6,7,6,5,4,6,5,7,6,5,7,5,6,5,6,5,6,5,5,6,6,6,7,6,6,5,5,5,6,6,6,6,6,6,7,6,5,7,6,6,7,6,6,5,5,7,5
+22.12.2025 13:23,IP Address,100,362,True,P0176,DE,Ja,Männlich,2004,7,3,5,6,5,6,6,5,5,6,5,3,6,5,5,6,6,6,5,5,3,6,5,6,5,4,5,5,5,4,7,5,6,7,5,5,6,5,4,7,5,5,6,5,6,6,5,6,5,5,4,7,6,6
+22.12.2025 13:26,IP Address,100,286,True,P0177,DE,Ja,Männlich,1998,5,6,6,6,2,5,6,3,5,6,5,6,6,2,6,6,3,5,3,5,5,5,5,5,5,3,6,6,3,5,3,6,5,5,6,5,3,6,5,5,4,6,6,3,5,6,3,6,5,2,7,2,7,5
+22.12.2025 13:29,IP Address,100,353,True,P0178,DE,Ja,Weiblich,1963,7,5,6,7,4,6,7,4,7,6,5,6,6,5,7,7,5,6,6,5,6,6,5,6,5,5,6,6,5,7,6,6,6,6,5,7,5,7,7,6,6,6,6,6,6,7,6,7,6,6,7,5,6,6
+22.12.2025 13:31,IP Address,100,265,True,P0179,DE,Ja,Weiblich,1983,6,5,6,7,4,4,6,5,7,6,5,6,7,6,7,7,5,5,6,3,5,7,6,5,7,4,4,7,5,6,7,5,6,7,5,6,7,6,6,7,3,6,7,5,6,7,5,3,5,6,5,5,6,6
+22.12.2025 13:32,IP Address,100,226,True,P0180,DE,Ja,Weiblich,1998,6,5,6,6,6,6,6,5,5,4,4,4,6,6,6,6,5,6,5,6,5,6,6,7,5,5,5,5,7,6,3,6,5,5,6,5,5,7,7,7,6,6,6,6,6,5,6,5,4,5,3,5,6,6
+22.12.2025 13:28,IP Address,100,540,True,P0181,DE,Ja,Weiblich,1975,5,4,4,5,4,4,5,5,6,5,5,3,5,4,4,5,4,5,5,5,4,5,4,5,5,5,4,5,5,5,5,5,4,5,6,5,5,5,5,5,5,5,5,6,5,5,6,4,5,5,4,5,6,4
+22.12.2025 13:38,IP Address,100,165,True,P0182,DE,Ja,Männlich,2003,6,5,5,5,5,5,6,5,6,5,5,4,6,5,5,6,6,5,5,6,3,4,6,4,6,6,5,6,5,5,6,5,5,5,5,5,6,5,5,6,5,5,6,5,5,6,6,4,6,5,5,5,7,5
+22.12.2025 13:38,IP Address,100,376,True,P0183,DE,Ja,Weiblich,2000,6,4,5,6,4,6,6,5,6,5,4,4,6,4,6,5,5,6,5,5,4,5,6,6,5,4,4,6,5,6,6,6,6,6,5,5,5,6,5,5,5,6,6,5,6,4,5,5,5,5,4,3,5,4
+22.12.2025 13:46,IP Address,100,319,True,P0184,DE,Ja,Weiblich,1963,6,2,4,7,2,5,7,2,6,7,2,2,7,2,6,7,2,5,6,2,4,7,2,5,4,4,4,7,2,4,6,2,4,7,2,5,7,2,5,6,2,5,7,2,6,6,2,3,6,2,3,6,2,4
+22.12.2025 13:50,IP Address,100,379,True,P0185,DE,Ja,Männlich,1993,5,4,5,6,6,7,5,5,7,5,5,4,5,5,6,6,5,7,5,5,5,6,5,7,5,5,5,5,4,5,5,4,4,5,4,4,6,6,6,5,6,6,5,4,5,6,6,6,5,5,5,5,6,4
+22.12.2025 13:50,IP Address,100,377,True,P0186,DE,Ja,Weiblich,1989,6,4,5,6,5,6,6,4,6,6,5,5,6,4,7,6,5,7,6,5,5,6,5,6,6,5,5,6,4,6,6,5,4,6,5,6,6,6,6,5,4,4,6,4,6,6,5,7,6,6,5,5,6,5
+22.12.2025 13:52,IP Address,100,313,True,P0187,DE,Ja,Weiblich,1996,6,5,5,6,5,5,6,5,4,6,5,4,6,5,4,6,5,4,6,5,5,6,7,6,6,5,5,6,5,4,6,6,6,6,6,6,6,6,5,6,6,5,6,6,5,6,6,5,5,6,5,5,6,5
+22.12.2025 13:54,IP Address,100,269,True,P0188,DE,Ja,Weiblich,1997,7,5,6,7,5,7,7,5,6,7,5,4,7,5,7,7,5,7,6,6,4,7,5,7,6,6,3,7,4,6,7,6,5,7,7,5,7,6,6,7,5,5,7,5,6,7,6,6,7,5,6,5,6,3
+22.12.2025 13:51,IP Address,100,472,True,P0189,DE,Ja,Weiblich,1984,7,4,5,7,4,7,7,4,7,6,4,4,7,4,5,7,4,7,6,4,4,7,4,5,7,4,4,7,6,7,7,6,5,7,5,5,7,7,7,7,4,5,7,5,6,6,4,5,7,4,4,4,7,5
+22.12.2025 13:59,IP Address,100,444,True,P0190,DE,Ja,Weiblich,1977,5,3,3,5,4,5,5,4,5,4,4,2,5,4,5,6,3,4,4,5,3,3,4,5,3,5,3,5,5,5,4,6,3,5,6,5,5,6,5,5,3,3,5,3,4,5,3,2,5,4,2,4,6,5
+22.12.2025 14:04,IP Address,100,217,True,P0191,DE,Ja,Weiblich,1978,4,3,4,5,3,5,5,3,5,4,3,3,5,3,4,5,3,5,5,4,4,5,4,5,4,4,4,5,4,5,5,5,4,4,5,4,5,6,5,4,3,3,4,3,4,4,3,4,4,2,3,4,7,5
+22.12.2025 14:08,IP Address,100,370,True,P0192,DE,Ja,Weiblich,1999,6,5,6,6,5,6,6,5,6,6,6,6,6,6,7,6,6,6,5,5,5,5,5,6,5,5,5,6,6,6,5,5,5,5,5,6,5,6,6,6,6,6,6,5,6,6,6,6,6,6,5,5,5,5
+22.12.2025 14:07,IP Address,100,450,True,P0193,DE,Ja,Weiblich,2001,6,4,5,5,4,4,5,5,6,4,4,3,5,5,5,6,5,7,4,5,3,6,5,7,5,5,5,5,5,6,7,5,3,6,6,6,6,5,6,5,5,4,5,4,4,5,4,4,4,5,4,4,6,5
+22.12.2025 14:16,IP Address,100,373,True,P0194,DE,Ja,Weiblich,2004,5,2,1,5,1,1,5,1,1,5,2,1,5,1,1,5,1,2,4,3,1,4,3,1,4,4,1,5,2,2,3,1,1,6,2,1,6,5,1,5,1,2,4,1,1,5,1,1,5,1,1,5,6,2
+22.12.2025 14:28,IP Address,100,386,True,P0195,DE,Ja,Weiblich,1998,7,6,6,7,6,6,7,6,6,6,6,6,7,6,6,7,5,6,7,6,6,7,7,6,6,6,6,7,6,6,6,7,6,7,6,6,7,6,6,7,6,6,7,7,7,7,6,6,6,6,6,7,6,7
+22.12.2025 14:35,IP Address,100,229,True,P0196,DE,Ja,Weiblich,2002,5,5,5,6,5,6,6,5,6,5,5,5,6,6,6,6,5,6,5,5,5,5,5,5,4,4,4,5,5,5,5,5,5,6,6,6,4,4,3,5,5,5,6,5,5,6,5,5,5,4,4,5,6,5
+22.12.2025 14:27,IP Address,100,733,True,P0197,DE,Ja,Weiblich,1990,5,3,3,7,4,4,7,4,6,5,4,2,6,4,7,7,5,5,6,4,5,5,3,6,6,2,3,6,4,6,5,4,3,6,5,6,5,5,6,7,2,4,7,2,5,7,3,5,5,4,4,4,5,5
+22.12.2025 14:34,IP Address,100,363,True,P0198,DE,Ja,Weiblich,1981,6,3,3,7,2,3,6,3,3,6,3,3,7,3,3,6,3,3,6,3,3,6,2,2,6,2,2,7,3,3,6,4,4,6,3,3,6,3,3,6,2,2,6,3,3,6,2,2,7,3,3,6,3,3
+22.12.2025 14:53,IP Address,100,396,True,P0199,DE,Ja,Weiblich,2003,6,6,7,6,5,6,6,5,7,6,5,5,6,6,7,5,6,6,5,5,5,6,6,7,5,5,5,6,6,7,5,6,5,5,6,6,6,6,6,3,6,7,6,6,7,6,6,5,6,5,6,5,6,6
+22.12.2025 15:00,IP Address,100,573,True,P0200,DE,Ja,Weiblich,1994,6,6,5,6,6,6,6,6,6,6,6,4,6,6,6,6,6,7,6,6,6,6,6,7,6,6,5,6,6,6,6,6,3,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+22.12.2025 11:21,IP Address,16,21,False,P0201,DE,Ja,Weiblich,1997,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,5,4,4,4,4,,,,,,,,,,,,
+22.12.2025 11:20,IP Address,11,49,False,P0202,DE,Ja,Männlich,1998,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,4,4,,,,,,,,,,,,,,,
+22.12.2025 15:14,IP Address,100,592,True,P0203,DE,Ja,Weiblich,2000,5,6,6,5,5,7,7,6,7,4,5,4,6,4,7,7,5,7,6,5,5,6,6,6,5,5,6,5,5,6,5,6,4,6,7,6,6,7,7,6,6,7,6,6,5,6,5,6,5,4,4,4,5,4
+22.12.2025 15:22,IP Address,100,287,True,P0204,DE,Ja,Weiblich,1997,6,6,5,6,5,7,6,6,7,6,5,5,6,6,7,6,5,7,6,5,5,6,5,7,6,5,5,6,6,7,6,6,6,6,6,6,6,6,6,6,6,7,6,6,7,6,6,5,6,6,5,6,7,5
+22.12.2025 11:28,IP Address,6,206,False,P0205,DE,Ja,Männlich,1988,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+22.12.2025 15:35,IP Address,100,193,True,P0206,DE,Ja,Weiblich,2002,5,4,5,5,4,5,5,4,5,5,4,4,5,4,5,5,4,5,4,4,3,5,5,5,4,4,3,5,4,5,5,5,3,4,5,5,4,5,4,5,4,5,5,3,5,6,3,5,5,3,4,4,5,5
+22.12.2025 11:39,IP Address,16,116,False,P0207,DE,Ja,Männlich,1985,,,,,,,,,,,,,,,,,,,3,5,4,,,,3,5,4,,,,,,,,,,,,,,,,,,,,,,,,,,,
+22.12.2025 15:40,IP Address,100,320,True,P0208,DE,Ja,Weiblich,2005,5,2,5,5,3,5,6,2,6,3,3,3,6,3,6,5,4,5,6,3,5,6,2,6,6,3,5,5,3,5,5,3,3,5,5,5,3,6,6,6,3,3,6,2,5,5,5,3,5,6,2,3,6,5
+22.12.2025 15:50,IP Address,100,277,True,P0209,DE,Ja,Weiblich,1990,6,4,4,6,3,4,5,5,4,5,5,4,6,3,4,6,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,5,4,6,1,1,6,1,1,6,1,2,6,1,1,2,6,3
+22.12.2025 16:05,IP Address,100,302,True,P0210,DE,Ja,Weiblich,1967,6,3,4,6,3,4,7,5,7,3,3,1,7,5,7,7,4,7,4,5,3,7,7,7,5,5,5,7,3,6,4,6,2,6,6,6,7,7,7,7,1,2,4,2,4,5,3,3,5,2,2,2,5,2
+22.12.2025 16:11,IP Address,100,264,True,P0211,DE,Ja,Weiblich,2002,6,5,5,5,5,5,6,6,6,4,5,3,5,6,6,6,6,7,5,6,4,4,3,4,3,4,3,5,6,6,5,6,5,6,6,6,6,6,6,6,5,6,6,5,4,6,7,7,6,7,6,4,6,5
+22.12.2025 16:10,IP Address,100,382,True,P0212,DE,Ja,Weiblich,1995,5,4,3,6,5,6,5,5,6,4,3,2,6,5,5,6,4,6,5,6,5,6,5,6,5,4,4,6,3,6,5,5,3,6,5,5,6,6,6,5,5,4,5,5,6,6,5,4,6,4,3,5,6,4
+22.12.2025 16:14,IP Address,100,272,True,P0213,DE,Ja,Weiblich,1979,4,2,1,5,3,3,4,4,3,4,3,1,4,4,3,5,3,3,3,4,2,4,4,4,4,3,2,4,4,3,5,4,3,5,4,3,4,4,3,4,3,2,5,2,2,4,2,2,4,3,2,3,4,2
+22.12.2025 16:18,IP Address,100,358,True,P0214,DE,Ja,Weiblich,1990,7,5,5,7,4,6,7,5,5,7,4,6,7,5,6,7,5,6,5,5,5,5,5,5,5,4,4,7,7,6,7,6,6,7,6,6,7,6,6,7,7,7,7,7,7,7,6,6,5,6,6,7,7,5
+22.12.2025 16:09,IP Address,100,1040,True,P0215,DE,Ja,Weiblich,2004,5,5,4,6,5,6,6,5,5,5,5,4,6,6,7,6,5,6,5,6,4,6,6,6,5,6,4,6,5,7,5,5,5,6,6,6,6,6,5,6,5,5,6,5,6,6,5,6,6,5,5,6,6,6
+22.12.2025 16:34,IP Address,100,372,True,P0216,DE,Ja,Weiblich,1986,3,3,3,3,4,3,3,4,3,3,4,4,3,4,4,3,4,4,3,3,3,3,4,3,3,3,3,4,4,3,3,3,3,3,3,3,3,4,4,3,3,3,3,4,4,3,3,3,3,3,3,3,4,4
+22.12.2025 16:48,IP Address,100,335,True,P0217,DE,Ja,Weiblich,1966,7,4,4,7,5,5,7,4,4,7,3,4,7,4,5,7,5,5,7,5,4,7,6,5,7,5,5,7,5,5,7,5,5,7,5,5,7,6,6,7,4,4,7,4,5,7,4,3,6,4,4,7,6,5
+22.12.2025 16:39,IP Address,100,976,True,P0218,DE,Ja,Männlich,1994,6,5,3,6,5,7,6,5,7,6,5,3,7,5,7,6,6,7,6,5,5,6,5,6,4,6,5,6,5,6,6,5,3,6,6,5,7,7,7,7,4,5,6,6,5,6,4,5,6,6,4,4,7,4
+22.12.2025 16:57,IP Address,100,467,True,P0219,DE,Ja,Weiblich,1968,7,2,1,7,4,4,7,4,6,7,1,1,7,4,5,7,4,5,7,1,1,7,5,6,7,2,2,7,3,2,7,5,3,7,5,5,7,6,5,7,1,1,7,5,7,7,1,1,7,1,1,7,7,6
+22.12.2025 17:06,IP Address,100,571,True,P0220,DE,Ja,Weiblich,1954,5,4,4,6,5,6,5,6,6,6,6,5,6,6,6,6,6,6,6,6,6,6,6,6,4,4,4,6,6,6,6,6,5,5,6,6,6,7,6,5,5,5,6,5,6,6,5,6,6,6,6,6,7,6
+22.12.2025 17:26,IP Address,100,307,True,P0221,DE,Ja,Weiblich,1987,6,5,5,6,5,6,7,5,7,2,5,5,7,5,5,7,5,5,6,5,5,6,5,6,6,6,5,6,5,5,5,5,5,6,6,6,5,6,5,6,5,5,5,5,5,5,5,5,6,5,5,4,5,5
+22.12.2025 17:22,IP Address,100,583,True,P0222,DE,Ja,Weiblich,1979,6,6,6,6,6,7,6,6,7,5,5,4,6,6,7,6,6,7,4,3,3,5,5,6,4,5,4,6,6,6,6,6,5,6,5,5,6,6,6,5,5,5,6,6,5,5,5,4,5,5,6,5,6,6
+22.12.2025 17:29,IP Address,100,502,True,P0223,DE,Ja,Weiblich,2001,5,4,4,5,4,6,5,4,6,4,4,4,5,4,6,5,4,5,5,4,4,5,4,5,5,4,4,4,4,5,5,4,4,5,4,5,4,5,5,5,4,5,6,4,5,5,4,6,4,4,4,4,5,5
+22.12.2025 17:37,IP Address,100,347,True,P0224,DE,Ja,Weiblich,1994,6,5,5,6,5,7,6,5,6,4,4,4,6,5,6,7,4,5,5,6,6,6,7,7,4,6,5,7,4,7,3,5,4,4,5,4,6,6,7,5,4,5,5,4,6,4,4,5,5,5,7,3,7,3
+22.12.2025 17:42,IP Address,100,197,True,P0225,DE,Ja,Weiblich,1997,5,2,2,4,1,1,5,1,2,5,1,1,5,1,1,4,1,2,5,4,3,5,3,5,5,4,4,5,1,2,5,5,4,5,4,5,5,5,5,5,1,1,5,1,1,4,2,2,5,4,4,5,6,4
+22.12.2025 17:46,IP Address,100,164,True,P0226,DE,Ja,Weiblich,1997,5,1,1,5,1,1,5,1,1,4,1,2,4,1,2,5,1,1,5,4,3,5,4,4,5,5,4,4,1,1,5,5,5,5,4,5,5,5,5,5,1,1,5,1,1,4,1,1,4,1,1,4,6,5
+22.12.2025 17:45,IP Address,100,632,True,P0227,DE,Ja,Weiblich,1996,6,7,7,6,6,6,6,7,7,6,7,6,6,7,7,6,7,7,5,6,7,6,7,7,6,7,7,6,7,7,6,7,6,6,7,7,6,6,7,6,7,7,6,7,7,6,6,6,5,6,5,5,7,6
+22.12.2025 17:50,IP Address,100,385,True,P0228,DE,Ja,Weiblich,1987,6,3,7,5,5,5,6,5,7,6,2,6,5,5,5,5,5,5,5,3,4,7,6,6,6,6,4,6,3,6,5,5,4,6,6,4,5,6,4,6,6,6,7,5,7,5,5,5,6,2,7,5,6,4
+22.12.2025 17:55,IP Address,100,297,True,P0229,DE,Ja,Weiblich,1985,7,6,6,7,5,6,7,5,6,6,5,6,7,5,6,6,5,5,7,6,6,7,6,7,7,6,7,7,7,7,7,5,6,7,7,6,7,7,7,7,6,6,7,6,7,7,6,6,7,6,5,6,7,6
+22.12.2025 17:57,IP Address,100,403,True,P0230,DE,Ja,Weiblich,1999,5,5,4,5,5,4,5,3,5,4,5,4,5,5,5,5,5,5,5,3,3,4,5,5,4,4,3,5,4,5,6,4,4,6,4,4,5,5,4,4,5,4,5,4,5,5,4,5,4,4,5,4,6,4
+22.12.2025 18:06,IP Address,100,213,True,P0231,DE,Ja,Weiblich,2001,5,5,5,5,4,4,5,4,6,6,5,4,5,5,6,5,5,6,5,5,5,6,5,6,5,5,5,5,4,6,5,5,5,5,6,6,6,7,6,6,5,4,5,5,5,5,4,4,5,5,4,6,7,5
+22.12.2025 18:15,IP Address,100,272,True,P0232,DE,Ja,Weiblich,1995,4,4,3,5,4,6,5,5,6,5,4,3,5,5,5,5,6,6,4,3,4,5,5,6,4,3,3,6,6,6,4,4,4,4,4,4,5,5,5,6,6,6,5,4,4,5,6,6,6,6,6,4,6,5
+22.12.2025 18:16,IP Address,100,513,True,P0233,DE,Ja,Weiblich,1995,5,2,3,7,1,5,6,1,5,4,4,3,5,4,5,6,5,6,5,4,3,5,4,6,5,5,4,5,3,4,6,4,4,5,5,4,6,7,6,6,4,4,7,2,5,6,2,4,6,3,2,5,7,5
+22.12.2025 18:56,IP Address,100,298,True,P0234,DE,Ja,Weiblich,2004,7,7,7,7,6,6,7,6,7,7,7,7,7,6,7,7,6,7,7,7,5,7,5,7,7,7,5,7,6,7,7,6,6,7,6,5,7,5,5,7,6,7,7,7,7,7,7,7,7,6,5,7,7,6
+22.12.2025 19:05,IP Address,100,343,True,P0235,DE,Ja,Weiblich,1992,6,4,4,6,4,6,6,4,6,6,5,4,6,4,6,6,4,6,5,4,3,6,5,6,5,4,3,6,5,6,6,5,4,6,6,6,6,6,6,6,5,4,6,5,6,6,5,5,6,5,5,6,6,5
+22.12.2025 19:12,IP Address,100,209,True,P0236,DE,Ja,Weiblich,1999,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3,5,6,3
+22.12.2025 19:12,IP Address,100,514,True,P0237,DE,Ja,Weiblich,1977,3,2,1,3,3,5,6,2,5,3,3,1,2,2,5,2,2,5,2,2,2,2,5,6,2,5,3,3,5,6,2,3,1,5,5,6,5,6,6,4,2,5,5,2,5,2,2,1,2,2,2,2,6,5
+22.12.2025 19:26,IP Address,100,218,True,P0238,DE,Ja,Weiblich,1989,7,6,5,7,4,5,7,4,6,6,4,4,7,4,6,7,4,6,7,4,5,6,4,5,6,5,4,7,4,5,6,5,4,7,4,5,6,4,5,7,4,5,7,4,6,7,5,6,6,4,4,6,6,5
+22.12.2025 19:46,IP Address,100,221,True,P0239,DE,Ja,Non-binär,1992,6,6,6,6,6,6,6,6,6,6,6,5,6,6,6,6,6,7,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,6,6,6,6,6,7,6,6,5,6,6,5
+22.12.2025 19:58,IP Address,100,222,True,P0240,DE,Ja,Weiblich,1992,4,4,4,5,4,5,4,4,5,4,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,5,4,5,5,5,4,5,4,4,5,5,5,3,4,4,4,4,5,4,4,5,4,4,4,4,5,4
+22.12.2025 19:59,IP Address,100,234,True,P0241,DE,Ja,Weiblich,2003,4,5,3,6,6,6,6,5,5,3,4,2,7,6,6,7,6,6,5,4,3,7,7,7,4,4,4,6,6,6,3,2,2,6,6,5,5,6,5,6,3,5,6,3,4,5,3,4,6,3,4,5,6,5
+22.12.2025 20:02,IP Address,100,427,True,P0242,DE,Ja,Weiblich,1999,5,4,4,5,3,6,6,3,6,4,6,4,6,4,6,7,6,7,4,4,4,6,3,6,5,7,4,5,4,5,5,7,5,5,4,4,6,5,6,6,5,6,6,5,6,6,6,6,6,7,7,3,6,5
+22.12.2025 20:11,IP Address,100,397,True,P0243,DE,Ja,Weiblich,2004,6,4,4,6,5,5,6,4,5,4,3,3,5,5,6,6,4,5,4,3,3,5,5,5,5,4,4,5,5,5,5,5,3,5,6,5,5,5,6,5,4,3,6,5,6,5,5,5,5,5,4,5,5,4
+22.12.2025 20:19,IP Address,100,473,True,P0244,DE,Ja,Weiblich,1998,6,4,4,6,3,5,6,5,6,5,2,2,5,3,5,5,4,4,4,3,3,5,4,6,5,3,3,6,4,5,5,4,3,5,4,5,5,6,5,5,5,3,6,5,5,6,5,4,4,3,2,4,5,3
+22.12.2025 20:46,IP Address,100,285,True,P0245,DE,Ja,Weiblich,1995,6,5,5,6,5,5,6,5,5,6,5,5,6,5,5,6,4,5,6,5,4,6,5,5,6,6,5,6,5,5,6,6,5,6,6,5,6,6,5,6,6,6,6,6,5,6,6,5,6,5,5,6,6,5
+22.12.2025 22:17,IP Address,100,244,True,P0246,DE,Ja,Weiblich,1997,6,5,4,6,5,6,6,5,6,6,5,3,6,5,6,6,5,6,6,5,4,6,5,6,6,6,3,6,5,5,6,6,4,6,6,5,6,7,6,6,5,4,6,5,6,6,5,4,6,5,3,6,7,5
+22.12.2025 22:20,IP Address,100,195,True,P0247,DE,Ja,Weiblich,1995,6,5,4,7,5,5,6,5,5,6,5,4,7,4,6,7,4,6,6,5,5,6,5,5,6,5,4,7,5,5,5,5,3,6,6,5,6,6,5,6,5,5,6,5,4,6,5,4,5,5,4,5,6,5
+22.12.2025 22:55,IP Address,100,332,True,P0248,DE,Ja,Weiblich,1965,6,6,6,5,6,5,6,4,6,5,5,5,7,6,7,7,5,6,5,5,5,7,6,7,6,5,5,5,6,6,4,6,3,5,5,5,5,7,3,6,5,6,6,7,6,6,7,6,5,5,4,5,6,4
+22.12.2025 23:08,IP Address,100,551,True,P0249,DE,Ja,Weiblich,1993,5,3,4,5,5,7,5,5,5,3,3,2,5,5,5,6,4,5,5,5,2,7,6,7,4,3,1,7,5,7,2,5,1,7,7,6,6,7,7,5,5,3,5,5,6,6,5,2,5,5,3,5,7,4
+22.12.2025 23:13,IP Address,100,304,True,P0250,DE,Ja,Weiblich,1979,6,3,6,6,3,6,6,3,6,6,3,6,6,3,6,6,3,6,6,5,5,5,5,5,6,5,5,6,3,6,6,5,5,6,5,5,6,6,6,6,4,6,6,3,6,6,3,5,6,3,5,6,6,5
+22.12.2025 19:40,IP Address,97,346,False,P0251,DE,Ja,Weiblich,1991,5,5,4,4,4,4,5,5,4,5,5,4,5,5,4,5,5,4,5,5,4,5,5,4,4,4,4,5,5,4,4,4,4,5,5,4,5,5,4,5,5,4,5,5,4,5,5,4,4,4,4,5,5,4
+22.12.2025 23:48,IP Address,100,282,True,P0252,DE,Ja,Weiblich,1990,5,3,3,6,3,6,5,3,5,5,3,3,5,3,5,5,3,6,5,5,3,5,3,6,5,5,3,5,4,5,5,5,3,6,3,5,5,5,4,5,3,3,5,3,5,5,3,3,5,3,3,3,5,2
